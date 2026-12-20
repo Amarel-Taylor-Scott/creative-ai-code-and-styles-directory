@@ -1,0 +1,21 @@
+{
+  "schema_id": "universal.directory_updater_grid.v1",
+  "generation": 1,
+  "active_cell_id": "github_api_daily_v1",
+  "parameters": {
+    "per_query_limit": { "type": "integer_range", "low": 3, "active": 12, "high": 30 },
+    "max_description_chars": { "type": "integer_range", "low": 60, "active": 200, "high": 500 },
+    "max_topics_per_entry": { "type": "integer_range", "low": 1, "active": 6, "high": 15 },
+    "http_timeout_seconds": { "type": "integer_range", "low": 5, "active": 20, "high": 60 },
+    "json_indent_spaces": { "type": "integer_range", "low": 0, "active": 2, "high": 8 },
+    "table_preview_per_category": { "type": "integer_range", "low": 3, "active": 12, "high": 30 }
+  },
+  "categories": [
+    { "id": "game_design", "label": "Game Design & Engines", "queries": ["godot engine OR bevy OR phaser game", "game design AI procedural generation"] },
+    { "id": "ai_code", "label": "AI Code & Agent Harnesses", "queries": ["AI coding agent framework MCP", "LLM code orchestration harness"] },
+    { "id": "ai_animation", "label": "AI Animation & Motion", "queries": ["AI animation motion synthesis open source", "procedural character animation python"] },
+    { "id": "videos_as_code", "label": "Videos as Code & Editing", "queries": ["remotion OR fframes OR manim video code", "programmatic video editing skill ffmpeg"] },
+    { "id": "stick_figure_styles", "label": "Stick-Figure Animation & Styles", "queries": ["stick figure animation open source", "stickman video generator OR animator"] },
+    { "id": "visual_and_3d_styles", "label": "3D, 2D-to-3D & Visual Styles", "queries": ["TRELLIS OR TripoSR OR img2threejs 3D", "blender python procedural shader style"] }
+  ]
+}
