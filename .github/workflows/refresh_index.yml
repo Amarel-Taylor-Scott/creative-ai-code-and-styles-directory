@@ -20,6 +20,8 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 scripts/update_index.py
+      - name: Validate directory schema, CSV safety, and hygiene
+        run: python3 scripts/validate_directory.py
       - name: Commit updates if changed
         run: |
           if [ -n "$(git status --porcelain)" ]; then

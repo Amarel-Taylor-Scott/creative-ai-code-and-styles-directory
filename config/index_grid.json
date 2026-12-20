@@ -9,8 +9,24 @@
     "http_timeout_seconds": { "type": "integer_range", "low": 5, "active": 20, "high": 60 },
     "json_indent_spaces": { "type": "integer_range", "low": 0, "active": 2, "high": 8 },
     "table_preview_per_category": { "type": "integer_range", "low": 3, "active": 12, "high": 30 },
-    "min_stars": { "type": "integer_range", "low": 0, "active": 25, "high": 10000 }
+    "min_stars": { "type": "integer_range", "low": 0, "active": 25, "high": 10000 },
+    "link_check_delay_seconds": { "type": "float_range", "low": 0.0, "active": 0.25, "high": 5.0 },
+    "link_check_min_ok_status": { "type": "integer_range", "low": 200, "active": 200, "high": 299 },
+    "link_check_max_ok_status": { "type": "integer_range", "low": 200, "active": 399, "high": 399 },
+    "link_check_get_fallback_statuses": { "type": "choice", "values": [[403, 405, 501]], "active": [403, 405, 501] },
+    "csv_formula_prefixes": { "type": "choice", "values": [["=", "+", "-", "@", "\t", "\r"]], "active": ["=", "+", "-", "@", "\t", "\r"] },
+    "required_entry_keys": { "type": "choice", "values": [["repo", "url", "categories", "spdx_id"]], "active": ["repo", "url", "categories", "spdx_id"] },
+    "checked_text_files": { "type": "choice", "values": [["README.md", "index.json", "catalog.csv"]], "active": ["README.md", "index.json", "catalog.csv"] },
+    "forbidden_check_ngram_widths": { "type": "choice", "values": [[1, 2, 3]], "active": [1, 2, 3] }
   },
+  "forbidden_token_sha256": [
+    { "label": "brand_token_a", "sha256": "87a22a7f8241982e3c236f2232fe52e3570f41a24a425b57030bd8da39edfec7" },
+    { "label": "brand_token_b", "sha256": "9645bb6df29bd605480eb866166cc5b1712e0a7510911dfc8a2818455edbd161" },
+    { "label": "brand_token_c", "sha256": "6ca743dc9b2d33c9262a1df8728509f85b89f90fabebb0ffa679cb2a400049e9" },
+    { "label": "brand_token_d", "sha256": "e279a3467af432a96f39d0520b62e60baeac053cb268a2890e1566c541c35f70" },
+    { "label": "brand_token_e", "sha256": "a2105da115858d15ee9eed17e6c79ca72f21feed355caaaa894281bdf46bf3e8" }
+  ],
+  "forbidden_substrings": [],
   "deny_substrings": ["some-many-books", "insightface", "cybersecurity", "berkshire", "redamon", "book-list"],
   "categories": [
     { "id": "game_design", "label": "Game Design & Engines", "queries": ["godot engine OR bevy OR phaser game", "game design AI procedural generation"] },
