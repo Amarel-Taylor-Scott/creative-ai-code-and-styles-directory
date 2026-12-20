@@ -71,4 +71,4 @@ Machine-readable JSON for zero-credential RAG/agents: `index.json` | Flat export
 - [MCP Servers Directory](https://github.com/Amarel-Taylor-Scott/mcp-servers-directory)
 - [AI Image & Video Models Directory](https://github.com/Amarel-Taylor-Scott/ai-image-video-models-directory)
 - [GitHub Radar](https://github.com/Amarel-Taylor-Scott/github-radar)
-- Teleion Labs Org Brain: [teleionlabs.com](https://teleionlabs.com/) | Benchmarks: [benchmarks.teleionlabs.com/portfolio/](https://benchmarks.teleionlabs.com/portfolio/) | Creator community: [luxeprompting.com](https://luxeprompting.com/)
+- Teleion Labs Org Brain: [teleionlabs.com](https://teleionlabs.com/) | Benchmarks: [benchmarks.teleionlabs.com/portfolio/](https://benchmarks.teleionlabs.com/portfolio/)

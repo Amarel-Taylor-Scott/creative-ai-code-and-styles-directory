@@ -150,7 +150,7 @@ def build_directory(root_dir: Path, grid: Dict[str, Any]) -> Dict[str, Any]:
         "- [MCP Servers Directory](https://github.com/Amarel-Taylor-Scott/mcp-servers-directory)",
         "- [AI Image & Video Models Directory](https://github.com/Amarel-Taylor-Scott/ai-image-video-models-directory)",
         "- [GitHub Radar](https://github.com/Amarel-Taylor-Scott/github-radar)",
-        "- Teleion Labs Org Brain: [teleionlabs.com](https://teleionlabs.com/) | Benchmarks: [benchmarks.teleionlabs.com/portfolio/](https://benchmarks.teleionlabs.com/portfolio/) | Creator community: [luxeprompting.com](https://luxeprompting.com/)",
+        "- Teleion Labs Org Brain: [teleionlabs.com](https://teleionlabs.com/) | Benchmarks: [benchmarks.teleionlabs.com/portfolio/](https://benchmarks.teleionlabs.com/portfolio/)",
     ]
     (root_dir / "README.md").write_text("\n".join(md) + "\n", encoding="utf-8")
     return {
