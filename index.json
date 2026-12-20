@@ -1,9 +1,9 @@
 {
   "schema_id": "universal.public_directory_index.v1",
   "repo": "Amarel-Taylor-Scott/creative-ai-code-and-styles-directory",
-  "updated_at": "2026-12-20T02:31:06.005389+00:00",
+  "updated_at": "2026-12-20T04:08:23.597709+00:00",
   "license": "MIT",
-  "total_repositories": 45,
+  "total_repositories": 68,
   "categories": [
     "game_design",
     "ai_code",
@@ -14,9 +14,11 @@
   ],
   "fetch_errors": [
     "stick_figure_styles:HTTPError",
+    "stick_figure_styles:HTTPError",
     "visual_and_3d_styles:HTTPError",
     "visual_and_3d_styles:HTTPError"
   ],
+  "preserved_from_previous": 1,
   "entries": [
     {
       "id": "godotengine/godot",
@@ -26,9 +28,10 @@
       ],
       "url": "https://github.com/godotengine/godot",
       "raw_readme_url": "https://raw.githubusercontent.com/godotengine/godot/master/README.md",
-      "stars": 122507,
-      "forks": 28043,
+      "stars": 122510,
+      "forks": 28045,
       "language": "C++",
+      "spdx_id": "MIT",
       "pushed_at": "2026-12-18",
       "topics": [
         "game-development",
@@ -49,9 +52,10 @@
       ],
       "url": "https://github.com/tt-a1i/archify",
       "raw_readme_url": "https://raw.githubusercontent.com/tt-a1i/archify/main/README.md",
-      "stars": 112443,
-      "forks": 7721,
+      "stars": 112463,
+      "forks": 7725,
       "language": "JavaScript",
+      "spdx_id": "Apache-2.0",
       "pushed_at": "2026-12-20",
       "topics": [
         "agent-skills",
@@ -68,13 +72,15 @@
       "id": "heygen-com/hyperframes",
       "repo": "heygen-com/hyperframes",
       "categories": [
+        "ai_animation",
         "videos_as_code"
       ],
       "url": "https://github.com/heygen-com/hyperframes",
       "raw_readme_url": "https://raw.githubusercontent.com/heygen-com/hyperframes/main/README.md",
-      "stars": 110620,
-      "forks": 10331,
+      "stars": 110659,
+      "forks": 10335,
       "language": "TypeScript",
+      "spdx_id": "Apache-2.0",
       "pushed_at": "2026-12-20",
       "topics": [
         "agent-skills",
@@ -88,6 +94,214 @@
       "verified_date": "2026-12-20"
     },
     {
+      "id": "3b1b/manim",
+      "repo": "3b1b/manim",
+      "categories": [
+        "ai_animation"
+      ],
+      "url": "https://github.com/3b1b/manim",
+      "raw_readme_url": "https://raw.githubusercontent.com/3b1b/manim/master/README.md",
+      "stars": 97924,
+      "forks": 8046,
+      "language": "Python",
+      "spdx_id": "MIT",
+      "pushed_at": "2026-09-09",
+      "topics": [
+        "3b1b-videos",
+        "animation",
+        "explanatory-math-videos",
+        "python"
+      ],
+      "description": "Animation engine for explanatory math videos",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "id": "OpenMontageInc/OpenMontage",
+      "repo": "OpenMontageInc/OpenMontage",
+      "categories": [
+        "ai_animation"
+      ],
+      "url": "https://github.com/OpenMontageInc/OpenMontage",
+      "raw_readme_url": "https://raw.githubusercontent.com/OpenMontageInc/OpenMontage/main/README.md",
+      "stars": 89780,
+      "forks": 12305,
+      "language": "Python",
+      "spdx_id": "AGPL-3.0",
+      "pushed_at": "2026-12-18",
+      "topics": [
+        "agent",
+        "agentic-ai",
+        "ai",
+        "claude",
+        "copilot",
+        "cursor"
+      ],
+      "description": "Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from scripting and animation to voiceovers, editing",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "id": "hugohe3/ppt-master",
+      "repo": "hugohe3/ppt-master",
+      "categories": [
+        "ai_animation"
+      ],
+      "url": "https://github.com/hugohe3/ppt-master",
+      "raw_readme_url": "https://raw.githubusercontent.com/hugohe3/ppt-master/main/README.md",
+      "stars": 85681,
+      "forks": 6595,
+      "language": "Python",
+      "spdx_id": "MIT",
+      "pushed_at": "2026-12-20",
+      "topics": [
+        "ai-agent",
+        "aippt",
+        "office",
+        "powerpoint",
+        "powerpoint-generation",
+        "ppt"
+      ],
+      "description": "AI turns documents or topics into real, native PowerPoint decks-with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "id": "animate-css/animate.css",
+      "repo": "animate-css/animate.css",
+      "categories": [
+        "ai_animation"
+      ],
+      "url": "https://github.com/animate-css/animate.css",
+      "raw_readme_url": "https://raw.githubusercontent.com/animate-css/animate.css/main/README.md",
+      "stars": 83152,
+      "forks": 15898,
+      "language": "CSS",
+      "spdx_id": "NOASSERTION",
+      "pushed_at": "2024-07-29",
+      "topics": [
+        "animation",
+        "css",
+        "css-animations",
+        "stylesheets"
+      ],
+      "description": "\ud83c\udf7f A cross-browser library of CSS animations. As easy to use as an easy thing.",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "id": "MisterBooo/LeetCodeAnimation",
+      "repo": "MisterBooo/LeetCodeAnimation",
+      "categories": [
+        "ai_animation"
+      ],
+      "url": "https://github.com/MisterBooo/LeetCodeAnimation",
+      "raw_readme_url": "https://raw.githubusercontent.com/MisterBooo/LeetCodeAnimation/master/README.md",
+      "stars": 76716,
+      "forks": 13818,
+      "language": "Java",
+      "spdx_id": "UNKNOWN",
+      "pushed_at": "2026-06-12",
+      "topics": [
+        "animation",
+        "leetcode",
+        "leetcode-c",
+        "leetcode-java",
+        "leetcode-solutions"
+      ],
+      "description": "Demonstrate all the questions on LeetCode in the form of animation.\uff08\u7528\u52a8\u753b\u7684\u5f62\u5f0f\u5448\u73b0\u89e3LeetCode\u9898\u76ee\u7684\u601d\u8def,\u5b8c\u6574\u5355\u6b65/\u56de\u770b/\u53d8\u901f/\u8bed\u97f3\u8bb2\u89e3\u5728 algomooc.com\uff09",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "id": "juliangarnier/anime",
+      "repo": "juliangarnier/anime",
+      "categories": [
+        "ai_animation"
+      ],
+      "url": "https://github.com/juliangarnier/anime",
+      "raw_readme_url": "https://raw.githubusercontent.com/juliangarnier/anime/master/README.md",
+      "stars": 76178,
+      "forks": 5202,
+      "language": "JavaScript",
+      "spdx_id": "MIT",
+      "pushed_at": "2026-12-16",
+      "topics": [
+        "animation",
+        "anime",
+        "canvas",
+        "css",
+        "javascript",
+        "javascript-library"
+      ],
+      "description": "JavaScript animation engine",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "id": "emilkowalski/skills",
+      "repo": "emilkowalski/skills",
+      "categories": [
+        "ai_animation"
+      ],
+      "url": "https://github.com/emilkowalski/skills",
+      "raw_readme_url": "https://raw.githubusercontent.com/emilkowalski/skills/main/README.md",
+      "stars": 66851,
+      "forks": 4067,
+      "language": "Markdown",
+      "spdx_id": "MIT",
+      "pushed_at": "2026-12-17",
+      "topics": [
+        "agent-skills",
+        "animation",
+        "claude-code",
+        "codex",
+        "cursor",
+        "design-engineering"
+      ],
+      "description": "Skills for Designers and Engineers.",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "id": "algorithm-visualizer/algorithm-visualizer",
+      "repo": "algorithm-visualizer/algorithm-visualizer",
+      "categories": [
+        "ai_animation"
+      ],
+      "url": "https://github.com/algorithm-visualizer/algorithm-visualizer",
+      "raw_readme_url": "https://raw.githubusercontent.com/algorithm-visualizer/algorithm-visualizer/master/README.md",
+      "stars": 49817,
+      "forks": 7688,
+      "language": "JavaScript",
+      "spdx_id": "MIT",
+      "pushed_at": "2024-06-09",
+      "topics": [
+        "algorithm",
+        "animation",
+        "data-structure",
+        "visualization"
+      ],
+      "description": ":fireworks:Interactive Online Platform that Visualizes Algorithms from Code",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "id": "ManimCommunity/manim",
+      "repo": "ManimCommunity/manim",
+      "categories": [
+        "ai_animation"
+      ],
+      "url": "https://github.com/ManimCommunity/manim",
+      "raw_readme_url": "https://raw.githubusercontent.com/ManimCommunity/manim/main/README.md",
+      "stars": 44540,
+      "forks": 3681,
+      "language": "Python",
+      "spdx_id": "MIT",
+      "pushed_at": "2026-12-17",
+      "topics": [
+        "animations",
+        "hacktoberfest",
+        "manim",
+        "math",
+        "python"
+      ],
+      "description": "A community-maintained Python framework for creating mathematical animations.",
+      "verified_date": "2026-12-20"
+    },
+    {
       "id": "Donchitos/Claude-Code-Game-Studios",
       "repo": "Donchitos/Claude-Code-Game-Studios",
       "categories": [
@@ -95,9 +309,10 @@
       ],
       "url": "https://github.com/Donchitos/Claude-Code-Game-Studios",
       "raw_readme_url": "https://raw.githubusercontent.com/Donchitos/Claude-Code-Game-Studios/main/README.md",
-      "stars": 43772,
-      "forks": 5799,
+      "stars": 43782,
+      "forks": 5800,
       "language": "Shell",
+      "spdx_id": "MIT",
       "pushed_at": "2026-11-09",
       "topics": [
         "ai-agents",
@@ -111,6 +326,53 @@
       "verified_date": "2026-12-20"
     },
     {
+      "id": "aseprite/aseprite",
+      "repo": "aseprite/aseprite",
+      "categories": [
+        "ai_animation"
+      ],
+      "url": "https://github.com/aseprite/aseprite",
+      "raw_readme_url": "https://raw.githubusercontent.com/aseprite/aseprite/main/README.md",
+      "stars": 41680,
+      "forks": 9764,
+      "language": "C++",
+      "spdx_id": "UNKNOWN",
+      "pushed_at": "2026-12-17",
+      "topics": [
+        "animated-sprites",
+        "animation",
+        "aseprite",
+        "c-plus-plus",
+        "cpp",
+        "draw"
+      ],
+      "description": "Animated sprite editor & pixel art tool (Windows, macOS, Linux)",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "id": "PhilJay/MPAndroidChart",
+      "repo": "PhilJay/MPAndroidChart",
+      "categories": [
+        "ai_animation"
+      ],
+      "url": "https://github.com/PhilJay/MPAndroidChart",
+      "raw_readme_url": "https://raw.githubusercontent.com/PhilJay/MPAndroidChart/master/README.md",
+      "stars": 38174,
+      "forks": 8949,
+      "language": "Kotlin",
+      "spdx_id": "Apache-2.0",
+      "pushed_at": "2026-10-09",
+      "topics": [
+        "android",
+        "chart",
+        "graph",
+        "java",
+        "mpandroidchart"
+      ],
+      "description": "A powerful \ud83d\ude80 Android chart view / graph view library, supporting line- bar- pie- radar- bubble- and candlestick charts as well as scaling, panning and animations.",
+      "verified_date": "2026-12-20"
+    },
+    {
       "id": "browser-use/video-use",
       "repo": "browser-use/video-use",
       "categories": [
@@ -121,6 +383,7 @@
       "stars": 32565,
       "forks": 3744,
       "language": "Python",
+      "spdx_id": "MIT",
       "pushed_at": "2026-10-08",
       "topics": [],
       "description": "Edit videos with coding agents",
@@ -134,9 +397,10 @@
       ],
       "url": "https://github.com/lemomo-ai/lemo-opuscar",
       "raw_readme_url": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/main/README.md",
-      "stars": 31139,
-      "forks": 4156,
+      "stars": 31150,
+      "forks": 4157,
       "language": "JavaScript",
+      "spdx_id": "NOASSERTION",
       "pushed_at": "2026-11-26",
       "topics": [
         "agent-skills",
@@ -150,6 +414,30 @@
       "verified_date": "2026-12-20"
     },
     {
+      "id": "GraphiteEditor/Graphite",
+      "repo": "GraphiteEditor/Graphite",
+      "categories": [
+        "ai_animation"
+      ],
+      "url": "https://github.com/GraphiteEditor/Graphite",
+      "raw_readme_url": "https://raw.githubusercontent.com/GraphiteEditor/Graphite/master/README.md",
+      "stars": 28293,
+      "forks": 1381,
+      "language": "Rust",
+      "spdx_id": "Apache-2.0",
+      "pushed_at": "2026-12-20",
+      "topics": [
+        "2d-graphics",
+        "animation",
+        "art",
+        "creative-coding",
+        "design",
+        "graphic-design"
+      ],
+      "description": "Community-built comprehensive 2D content creation appplication for graphic design, digital art, and interactive real-time motion graphics powered by a node-based procedural graphics engine",
+      "verified_date": "2026-12-20"
+    },
+    {
       "id": "Vincentwei1021/video-shotcraft",
       "repo": "Vincentwei1021/video-shotcraft",
       "categories": [
@@ -157,9 +445,10 @@
       ],
       "url": "https://github.com/Vincentwei1021/video-shotcraft",
       "raw_readme_url": "https://raw.githubusercontent.com/Vincentwei1021/video-shotcraft/main/README.md",
-      "stars": 27986,
+      "stars": 27994,
       "forks": 2540,
       "language": "TypeScript",
+      "spdx_id": "Apache-2.0",
       "pushed_at": "2026-12-17",
       "topics": [
         "agent-skills",
@@ -173,6 +462,30 @@
       "verified_date": "2026-12-20"
     },
     {
+      "id": "img2threejs/img2threejs",
+      "repo": "img2threejs/img2threejs",
+      "categories": [
+        "ai_animation"
+      ],
+      "url": "https://github.com/img2threejs/img2threejs",
+      "raw_readme_url": "https://raw.githubusercontent.com/img2threejs/img2threejs/main/README.md",
+      "stars": 23425,
+      "forks": 1994,
+      "language": "Python",
+      "spdx_id": "Apache-2.0",
+      "pushed_at": "2026-12-20",
+      "topics": [
+        "3d",
+        "ai-agents",
+        "claude-code",
+        "computer-graphics",
+        "generative",
+        "image-to-3d"
+      ],
+      "description": "Rebuild the object in a reference image as a code-only, procedural, quality-gated, animation-ready Three.js model. Token-efficient image-to-3D.",
+      "verified_date": "2026-12-20"
+    },
+    {
       "id": "JuneYaooo/rea-video",
       "repo": "JuneYaooo/rea-video",
       "categories": [
@@ -180,9 +493,10 @@
       ],
       "url": "https://github.com/JuneYaooo/rea-video",
       "raw_readme_url": "https://raw.githubusercontent.com/JuneYaooo/rea-video/main/README.md",
-      "stars": 20425,
-      "forks": 2883,
+      "stars": 20430,
+      "forks": 2886,
       "language": "Python",
+      "spdx_id": "Apache-2.0",
       "pushed_at": "2026-12-19",
       "topics": [
         "agent-skills",
@@ -203,9 +517,10 @@
       ],
       "url": "https://github.com/nexu-io/openmotion",
       "raw_readme_url": "https://raw.githubusercontent.com/nexu-io/openmotion/main/README.md",
-      "stars": 20381,
-      "forks": 2054,
+      "stars": 20387,
+      "forks": 2055,
       "language": "TypeScript",
+      "spdx_id": "Apache-2.0",
       "pushed_at": "2026-12-20",
       "topics": [
         "agent-skills",
@@ -226,9 +541,10 @@
       ],
       "url": "https://github.com/ahmedkhaleel2004/gitdiagram",
       "raw_readme_url": "https://raw.githubusercontent.com/ahmedkhaleel2004/gitdiagram/main/README.md",
-      "stars": 20351,
+      "stars": 20353,
       "forks": 1537,
       "language": "TypeScript",
+      "spdx_id": "MIT",
       "pushed_at": "2026-12-16",
       "topics": [
         "ai",
@@ -252,6 +568,7 @@
       "stars": 20257,
       "forks": 1497,
       "language": "C++",
+      "spdx_id": "UNKNOWN",
       "pushed_at": "2023-06-25",
       "topics": [
         "3d",
@@ -272,9 +589,10 @@
       ],
       "url": "https://github.com/kajisho5/ffmpeg-skill",
       "raw_readme_url": "https://raw.githubusercontent.com/kajisho5/ffmpeg-skill/main/README.md",
-      "stars": 17929,
-      "forks": 1362,
+      "stars": 17942,
+      "forks": 1364,
       "language": "Python",
+      "spdx_id": "MIT",
       "pushed_at": "2026-12-19",
       "topics": [
         "agent-skills",
@@ -295,9 +613,10 @@
       ],
       "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
       "raw_readme_url": "https://raw.githubusercontent.com/gamedev-skills/awesome-gamedev-agent-skills/main/README.md",
-      "stars": 16623,
-      "forks": 1772,
+      "stars": 16634,
+      "forks": 1774,
       "language": "Python",
+      "spdx_id": "Apache-2.0",
       "pushed_at": "2026-12-18",
       "topics": [
         "agent-skills",
@@ -321,6 +640,7 @@
       "stars": 14179,
       "forks": 1748,
       "language": "Python",
+      "spdx_id": "Apache-2.0",
       "pushed_at": "2026-12-04",
       "topics": [
         "ai",
@@ -340,9 +660,10 @@
       ],
       "url": "https://github.com/heroiclabs/nakama",
       "raw_readme_url": "https://raw.githubusercontent.com/heroiclabs/nakama/master/README.md",
-      "stars": 13908,
-      "forks": 1563,
+      "stars": 13909,
+      "forks": 1564,
       "language": "Go",
+      "spdx_id": "Apache-2.0",
       "pushed_at": "2026-12-19",
       "topics": [
         "backend",
@@ -363,9 +684,10 @@
       ],
       "url": "https://github.com/doorlessai/stickman-video-director",
       "raw_readme_url": "https://raw.githubusercontent.com/doorlessai/stickman-video-director/main/README.md",
-      "stars": 12742,
-      "forks": 2114,
+      "stars": 12746,
+      "forks": 2116,
       "language": "Python",
+      "spdx_id": "MIT",
       "pushed_at": "2026-12-18",
       "topics": [
         "agent-skills",
@@ -389,6 +711,7 @@
       "stars": 11870,
       "forks": 2033,
       "language": "Python",
+      "spdx_id": "Apache-2.0",
       "pushed_at": "2026-12-20",
       "topics": [
         "agent-framework",
@@ -409,9 +732,10 @@
       ],
       "url": "https://github.com/3b1b/videos",
       "raw_readme_url": "https://raw.githubusercontent.com/3b1b/videos/master/README.md",
-      "stars": 11623,
+      "stars": 11624,
       "forks": 2095,
       "language": "Python",
+      "spdx_id": "NOASSERTION",
       "pushed_at": "2026-12-16",
       "topics": [],
       "description": "Code for the manim-generated scenes used in 3blue1brown videos",
@@ -428,6 +752,7 @@
       "stars": 8824,
       "forks": 551,
       "language": "C",
+      "spdx_id": "UNKNOWN",
       "pushed_at": "2026-08-27",
       "topics": [
         "cpp",
@@ -451,6 +776,7 @@
       "stars": 7765,
       "forks": 717,
       "language": "Python",
+      "spdx_id": "MIT",
       "pushed_at": "2026-11-21",
       "topics": [
         "agent-skills",
@@ -471,9 +797,10 @@
       ],
       "url": "https://github.com/Coding-Solo/godot-mcp",
       "raw_readme_url": "https://raw.githubusercontent.com/Coding-Solo/godot-mcp/main/README.md",
-      "stars": 7184,
+      "stars": 7187,
       "forks": 582,
       "language": "JavaScript",
+      "spdx_id": "MIT",
       "pushed_at": "2026-04-16",
       "topics": [
         "ai",
@@ -494,6 +821,7 @@
       "stars": 6598,
       "forks": 463,
       "language": "GDScript",
+      "spdx_id": "MIT",
       "pushed_at": "2026-12-05",
       "topics": [
         "glsl",
@@ -517,6 +845,7 @@
       "stars": 6431,
       "forks": 817,
       "language": "Python",
+      "spdx_id": "MIT",
       "pushed_at": "2026-12-19",
       "topics": [
         "agent",
@@ -540,6 +869,7 @@
       "stars": 6252,
       "forks": 380,
       "language": "GDScript",
+      "spdx_id": "MIT",
       "pushed_at": "2026-12-19",
       "topics": [
         "addon",
@@ -563,6 +893,7 @@
       "stars": 6219,
       "forks": 365,
       "language": "C++",
+      "spdx_id": "MIT",
       "pushed_at": "2026-12-18",
       "topics": [
         "game-development",
@@ -586,6 +917,7 @@
       "stars": 4703,
       "forks": 748,
       "language": "C#",
+      "spdx_id": "MIT",
       "pushed_at": "2026-12-12",
       "topics": [
         "cocos2d-x",
@@ -599,6 +931,30 @@
       "verified_date": "2026-12-20"
     },
     {
+      "id": "cth9191/animate",
+      "repo": "cth9191/animate",
+      "categories": [
+        "ai_animation"
+      ],
+      "url": "https://github.com/cth9191/animate",
+      "raw_readme_url": "https://raw.githubusercontent.com/cth9191/animate/main/README.md",
+      "stars": 3053,
+      "forks": 367,
+      "language": "JavaScript",
+      "spdx_id": "MIT",
+      "pushed_at": "2026-10-05",
+      "topics": [
+        "animation",
+        "canvas",
+        "claude-code",
+        "claude-code-plugin",
+        "claude-code-skill",
+        "explainer-video"
+      ],
+      "description": "Procedural animation in any style for Claude Code: short single-file canvas videos with story, look and storyboard check-ins. 7 built-in styles or one matched from your references, your own music (bea",
+      "verified_date": "2026-12-20"
+    },
+    {
       "id": "zhnt/loushang",
       "repo": "zhnt/loushang",
       "categories": [
@@ -609,6 +965,7 @@
       "stars": 2111,
       "forks": 330,
       "language": "Python",
+      "spdx_id": "Apache-2.0",
       "pushed_at": "2026-12-20",
       "topics": [
         "agent",
@@ -619,6 +976,23 @@
         "claude"
       ],
       "description": "AI-native agent harness for coding workflows by python: multi-model LLM orchestration, stateful sessions, tool governance,   traceable delivery, and provider routing for GPT, Claude, DeepSeek, Qwen, K",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "id": "vinhhien112/img2obj",
+      "repo": "vinhhien112/img2obj",
+      "categories": [
+        "ai_animation"
+      ],
+      "url": "https://github.com/vinhhien112/img2obj",
+      "raw_readme_url": "https://raw.githubusercontent.com/vinhhien112/img2obj/main/README.md",
+      "stars": 1695,
+      "forks": 169,
+      "language": "Python",
+      "spdx_id": "MIT",
+      "pushed_at": "2026-08-06",
+      "topics": [],
+      "description": "Codex plugin that turns attached object images into code-only, animation-ready procedural Three.js models.",
       "verified_date": "2026-12-20"
     },
     {
@@ -642,7 +1016,9 @@
         "stick-figure"
       ],
       "description": "Free, open-source stick figure animation app for Windows, Linux and the browser. Opens Pivot and Stick Nodes projects.",
-      "verified_date": "2026-12-20"
+      "verified_date": "2026-12-20",
+      "spdx_id": "UNKNOWN",
+      "stale_preserved": true
     },
     {
       "id": "vstorm-co/pydantic-deepagents",
@@ -655,6 +1031,7 @@
       "stars": 1143,
       "forks": 156,
       "language": "Python",
+      "spdx_id": "MIT",
       "pushed_at": "2026-12-19",
       "topics": [
         "agent-framework",
@@ -678,6 +1055,7 @@
       "stars": 1094,
       "forks": 102,
       "language": "Java",
+      "spdx_id": "NOASSERTION",
       "pushed_at": "2026-12-19",
       "topics": [
         "a2a",
@@ -701,6 +1079,7 @@
       "stars": 986,
       "forks": 130,
       "language": "TypeScript",
+      "spdx_id": "MIT",
       "pushed_at": "2026-12-20",
       "topics": [
         "framework",
@@ -714,6 +1093,52 @@
       "verified_date": "2026-12-20"
     },
     {
+      "id": "keijiro/PuppetTest",
+      "repo": "keijiro/PuppetTest",
+      "categories": [
+        "ai_animation"
+      ],
+      "url": "https://github.com/keijiro/PuppetTest",
+      "raw_readme_url": "https://raw.githubusercontent.com/keijiro/PuppetTest/master/README.md",
+      "stars": 942,
+      "forks": 82,
+      "language": "C#",
+      "spdx_id": "UNKNOWN",
+      "pushed_at": "2022-08-31",
+      "topics": [
+        "animation",
+        "procedural",
+        "unity",
+        "unity3d"
+      ],
+      "description": "An experiment in procedural dance animation",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "id": "polygonjs/polygonjs",
+      "repo": "polygonjs/polygonjs",
+      "categories": [
+        "ai_animation"
+      ],
+      "url": "https://github.com/polygonjs/polygonjs",
+      "raw_readme_url": "https://raw.githubusercontent.com/polygonjs/polygonjs/master/README.md",
+      "stars": 834,
+      "forks": 71,
+      "language": "TypeScript",
+      "spdx_id": "MIT",
+      "pushed_at": "2026-08-08",
+      "topics": [
+        "3d",
+        "3d-engine",
+        "animation",
+        "computer-graphics",
+        "creative-coding",
+        "geometry-processing"
+      ],
+      "description": "node-based WebGL design tool",
+      "verified_date": "2026-12-20"
+    },
+    {
       "id": "swarmclawai/swarmclaw",
       "repo": "swarmclawai/swarmclaw",
       "categories": [
@@ -724,6 +1149,7 @@
       "stars": 731,
       "forks": 152,
       "language": "TypeScript",
+      "spdx_id": "MIT",
       "pushed_at": "2026-12-09",
       "topics": [
         "agent-framework",
@@ -737,6 +1163,23 @@
       "verified_date": "2026-12-20"
     },
     {
+      "id": "Noniv/snowflow_demo",
+      "repo": "Noniv/snowflow_demo",
+      "categories": [
+        "ai_animation"
+      ],
+      "url": "https://github.com/Noniv/snowflow_demo",
+      "raw_readme_url": "https://raw.githubusercontent.com/Noniv/snowflow_demo/main/README.md",
+      "stars": 637,
+      "forks": 162,
+      "language": "JavaScript",
+      "spdx_id": "MIT",
+      "pushed_at": "2026-07-28",
+      "topics": [],
+      "description": "A real-time procedural snow rendering demo built with WebGPU, Babylon.js and hand-written WGSL. Features GPU-generated terrain, snow deformation, procedural characters, cloth, surf wakes, water spells",
+      "verified_date": "2026-12-20"
+    },
+    {
       "id": "Dominic789654/awesome-deepseek-harness",
       "repo": "Dominic789654/awesome-deepseek-harness",
       "categories": [
@@ -747,6 +1190,7 @@
       "stars": 464,
       "forks": 280,
       "language": "Python",
+      "spdx_id": "NOASSERTION",
       "pushed_at": "2026-12-20",
       "topics": [
         "agent",
@@ -760,6 +1204,23 @@
       "verified_date": "2026-12-20"
     },
     {
+      "id": "wdas/SeExpr",
+      "repo": "wdas/SeExpr",
+      "categories": [
+        "ai_animation"
+      ],
+      "url": "https://github.com/wdas/SeExpr",
+      "raw_readme_url": "https://raw.githubusercontent.com/wdas/SeExpr/main/README.md",
+      "stars": 433,
+      "forks": 82,
+      "language": "C++",
+      "spdx_id": "NOASSERTION",
+      "pushed_at": "2026-01-27",
+      "topics": [],
+      "description": "SeExpr is an embeddable, arithmetic expression language that enables flexible artistic control and customization in creating computer graphics images. Example uses include procedural geometry synthesi",
+      "verified_date": "2026-12-20"
+    },
+    {
       "id": "beilusaiying/always-accompany",
       "repo": "beilusaiying/always-accompany",
       "categories": [
@@ -770,6 +1231,7 @@
       "stars": 429,
       "forks": 6,
       "language": "JavaScript",
+      "spdx_id": "AGPL-3.0",
       "pushed_at": "2026-08-13",
       "topics": [
         "agent",
@@ -793,6 +1255,7 @@
       "stars": 427,
       "forks": 62,
       "language": "Python",
+      "spdx_id": "Apache-2.0",
       "pushed_at": "2026-09-06",
       "topics": [
         "agent-client-protocol",
@@ -806,6 +1269,74 @@
       "verified_date": "2026-12-20"
     },
     {
+      "id": "voxell-tech/motiongfx",
+      "repo": "voxell-tech/motiongfx",
+      "categories": [
+        "ai_animation"
+      ],
+      "url": "https://github.com/voxell-tech/motiongfx",
+      "raw_readme_url": "https://raw.githubusercontent.com/voxell-tech/motiongfx/main/README.md",
+      "stars": 424,
+      "forks": 15,
+      "language": "Rust",
+      "spdx_id": "Apache-2.0",
+      "pushed_at": "2026-12-11",
+      "topics": [
+        "animation",
+        "framework",
+        "motion-graphics",
+        "procedural"
+      ],
+      "description": "Backend agnostic motion graphics creation framework.",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "id": "Sopiro/Unity-Procedural-Animation",
+      "repo": "Sopiro/Unity-Procedural-Animation",
+      "categories": [
+        "ai_animation"
+      ],
+      "url": "https://github.com/Sopiro/Unity-Procedural-Animation",
+      "raw_readme_url": "https://raw.githubusercontent.com/Sopiro/Unity-Procedural-Animation/master/README.md",
+      "stars": 410,
+      "forks": 71,
+      "language": "C#",
+      "spdx_id": "MIT",
+      "pushed_at": "2022-12-08",
+      "topics": [
+        "animation",
+        "inverse-kinematics",
+        "procedural-animation",
+        "unity"
+      ],
+      "description": "Procedural Animation in Unity",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "id": "Dustewart/houdini-indie-20",
+      "repo": "Dustewart/houdini-indie-20",
+      "categories": [
+        "ai_animation"
+      ],
+      "url": "https://github.com/Dustewart/houdini-indie-20",
+      "raw_readme_url": "https://raw.githubusercontent.com/Dustewart/houdini-indie-20/main/README.md",
+      "stars": 395,
+      "forks": 0,
+      "language": "Rust",
+      "spdx_id": "NOASSERTION",
+      "pushed_at": "2026-12-17",
+      "topics": [
+        "3d",
+        "beginner-indie-20",
+        "cheatsheet",
+        "houdini",
+        "houdini-digital-assets",
+        "houdini-engine"
+      ],
+      "description": "Houdini Indie 20 is a procedural 3D animation and VFX tool for solo artists on Windows. Includes node-based geometry workflows, character rigging tools, and simulation solvers for fluids and destructi",
+      "verified_date": "2026-12-20"
+    },
+    {
       "id": "wangmiaozero/pi-harness",
       "repo": "wangmiaozero/pi-harness",
       "categories": [
@@ -816,6 +1347,7 @@
       "stars": 386,
       "forks": 35,
       "language": "TypeScript",
+      "spdx_id": "AGPL-3.0",
       "pushed_at": "2026-12-20",
       "topics": [
         "agent-harness",
@@ -839,6 +1371,7 @@
       "stars": 382,
       "forks": 26,
       "language": "JavaScript",
+      "spdx_id": "MIT",
       "pushed_at": "2026-12-18",
       "topics": [
         "agentic-ai",
@@ -852,6 +1385,30 @@
       "verified_date": "2026-12-20"
     },
     {
+      "id": "ehsan-mohammadi/Aim-IK",
+      "repo": "ehsan-mohammadi/Aim-IK",
+      "categories": [
+        "ai_animation"
+      ],
+      "url": "https://github.com/ehsan-mohammadi/Aim-IK",
+      "raw_readme_url": "https://raw.githubusercontent.com/ehsan-mohammadi/Aim-IK/master/README.md",
+      "stars": 359,
+      "forks": 30,
+      "language": "C#",
+      "spdx_id": "MIT",
+      "pushed_at": "2022-08-16",
+      "topics": [
+        "aim",
+        "animation",
+        "animations",
+        "animator",
+        "game",
+        "ik"
+      ],
+      "description": "A Unity package, to procedurally orientate the character's head (and spine) in a direction without using any animation data.",
+      "verified_date": "2026-12-20"
+    },
+    {
       "id": "open-agent-kernel/agent-kernel",
       "repo": "open-agent-kernel/agent-kernel",
       "categories": [
@@ -862,6 +1419,7 @@
       "stars": 199,
       "forks": 92,
       "language": "Python",
+      "spdx_id": "Apache-2.0",
       "pushed_at": "2026-12-18",
       "topics": [
         "a2a",
@@ -885,6 +1443,7 @@
       "stars": 171,
       "forks": 30,
       "language": "",
+      "spdx_id": "MIT",
       "pushed_at": "2026-03-20",
       "topics": [],
       "description": "Comprehensive guide to AI agent engineering: how 30+ frameworks actually work under the hood. Context rot,  compaction, system prompt assembly, SOUL.md, agent loops, memory systems, tool sprawl, MCP, ",
@@ -901,6 +1460,7 @@
       "stars": 170,
       "forks": 11,
       "language": "TypeScript",
+      "spdx_id": "MIT",
       "pushed_at": "2026-12-18",
       "topics": [
         "agent-skills",
@@ -924,6 +1484,7 @@
       "stars": 139,
       "forks": 4,
       "language": "Python",
+      "spdx_id": "MIT",
       "pushed_at": "2026-08-13",
       "topics": [
         "agent",
@@ -947,6 +1508,7 @@
       "stars": 97,
       "forks": 10,
       "language": "Rust",
+      "spdx_id": "MIT",
       "pushed_at": "2026-12-16",
       "topics": [
         "ai-agent",
@@ -970,6 +1532,7 @@
       "stars": 87,
       "forks": 7,
       "language": "",
+      "spdx_id": "MIT",
       "pushed_at": "2026-08-25",
       "topics": [
         "agent-orchestration",
@@ -993,6 +1556,7 @@
       "stars": 62,
       "forks": 12,
       "language": "Python",
+      "spdx_id": "MIT",
       "pushed_at": "2026-07-08",
       "topics": [
         "agent-loop",
@@ -1016,6 +1580,7 @@
       "stars": 48,
       "forks": 7,
       "language": "TypeScript",
+      "spdx_id": "MIT",
       "pushed_at": "2026-12-09",
       "topics": [
         "ai-agents",
