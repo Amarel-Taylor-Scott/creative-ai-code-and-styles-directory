@@ -47,6 +47,8 @@ def build_directory(root_dir: Path, grid: Dict[str, Any]) -> Dict[str, Any]:
     timeout_s = _param(grid, "http_timeout_seconds")
     indent = _param(grid, "json_indent_spaces")
     preview_cap = _param(grid, "table_preview_per_category")
+    min_stars = _param(grid, "min_stars")
+    deny_terms = [str(x).lower() for x in grid.get("deny_substrings", [])]
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
 
     entries_by_repo: Dict[str, Dict[str, Any]] = {}
@@ -63,6 +65,12 @@ def build_directory(root_dir: Path, grid: Dict[str, Any]) -> Dict[str, Any]:
             for it in items:
                 full_name = str(it.get("full_name") or "").strip()
                 if not full_name:
+                    continue
+                stars = int(it.get("stargazers_count") or 0)
+                if stars < min_stars:
+                    continue
+                low_blob = f"{full_name} {it.get('description') or ''}".lower()
+                if any(term in low_blob for term in deny_terms):
                     continue
                 if full_name in entries_by_repo:
                     if cat_id not in entries_by_repo[full_name]["categories"]:

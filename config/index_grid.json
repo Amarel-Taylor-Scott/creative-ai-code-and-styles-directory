@@ -8,8 +8,10 @@
     "max_topics_per_entry": { "type": "integer_range", "low": 1, "active": 6, "high": 15 },
     "http_timeout_seconds": { "type": "integer_range", "low": 5, "active": 20, "high": 60 },
     "json_indent_spaces": { "type": "integer_range", "low": 0, "active": 2, "high": 8 },
-    "table_preview_per_category": { "type": "integer_range", "low": 3, "active": 12, "high": 30 }
+    "table_preview_per_category": { "type": "integer_range", "low": 3, "active": 12, "high": 30 },
+    "min_stars": { "type": "integer_range", "low": 0, "active": 25, "high": 10000 }
   },
+  "deny_substrings": ["some-many-books", "insightface", "cybersecurity", "berkshire", "redamon", "book-list"],
   "categories": [
     { "id": "game_design", "label": "Game Design & Engines", "queries": ["godot engine OR bevy OR phaser game", "game design AI procedural generation"] },
     { "id": "ai_code", "label": "AI Code & Agent Harnesses", "queries": ["AI coding agent framework MCP", "LLM code orchestration harness"] },
