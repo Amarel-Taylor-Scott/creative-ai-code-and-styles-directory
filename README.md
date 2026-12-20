@@ -1,6 +1,6 @@
 # Creative AI Code, Animation, Videos-as-Code, Stick-Figure & Game Design Directory
 
-Continuously updated open index (**`86`** repositories verified via GitHub Search API on `2026-12-20`).
+Continuously updated open index (**`706`** unique repositories verified via GitHub Search API on `2026-12-20`).
 Machine-readable JSON for zero-credential RAG/agents: `index.json` | Flat export: `catalog.csv`.
 
 ## Game Design & Engines (12 total)
@@ -107,7 +107,7 @@ Machine-readable JSON for zero-credential RAG/agents: `index.json` | Flat export
 
 ## Multi-Tier Discovery Snapshot (2026-12-20)
 
-Expanded live via GitHub Search API: **310 total unique verified repositories** (`+224` net new, `10` refreshed; `80` novel `5-99` stars, `85` rising `100-1,999` stars, `69` popular `2,000+` stars across 10 verticals). Full machine-readable index in [index.json](index.json) and [catalog.csv](catalog.csv).
+Expanded live via GitHub Search API: **706 total unique verified repositories** (`+396` net new Blender/Godot MCP, procedural PBR textures, 3D engines, and stream auto-clipper repos merged on top of the 310-repo multi-tier baseline across 10+ verticals). Full machine-readable index in [index.json](index.json) and [catalog.csv](catalog.csv).
 
 | Vertical | Count | Sample Novel (5-99 stars) | Sample Rising (100-1,999) | Top Popular (2,000+) |
 | :--- | ---: | :--- | :--- | :--- |
