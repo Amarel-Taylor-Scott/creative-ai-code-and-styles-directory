@@ -40,6 +40,24 @@ def _fetch_query(query: str, per_page: int, timeout_s: int) -> List[Dict[str, An
         return list(json.loads(resp.read().decode("utf-8")).get("items", []))
 
 
+def _csv_safe(value: Any) -> str:
+    text = str(value if value is not None else "")
+    if text and text[0] in ("=", "+", "-", "@", "\t", "\r"):
+        return "'" + text
+    return text
+
+
+def _load_previous_entries(index_path: Path) -> List[Dict[str, Any]]:
+    if not index_path.is_file():
+        return []
+    try:
+        payload = json.loads(index_path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return []
+    items = payload.get("entries")
+    return list(items) if isinstance(items, list) else []
+
+
 def build_directory(root_dir: Path, grid: Dict[str, Any]) -> Dict[str, Any]:
     per_page = _param(grid, "per_query_limit")
     desc_cap = _param(grid, "max_description_chars")
@@ -53,6 +71,8 @@ def build_directory(root_dir: Path, grid: Dict[str, Any]) -> Dict[str, Any]:
 
     entries_by_repo: Dict[str, Dict[str, Any]] = {}
     errors: List[str] = []
+    errored_categories: set[str] = set()
+    previous_entries = _load_previous_entries(root_dir / "index.json")
 
     for cat in grid["categories"]:
         cat_id = str(cat["id"])
@@ -61,6 +81,7 @@ def build_directory(root_dir: Path, grid: Dict[str, Any]) -> Dict[str, Any]:
                 items = _fetch_query(str(q), per_page, timeout_s)
             except (urllib.error.URLError, TimeoutError, json.JSONDecodeError, OSError) as exc:
                 errors.append(f"{cat_id}:{type(exc).__name__}")
+                errored_categories.add(cat_id)
                 continue
             for it in items:
                 full_name = str(it.get("full_name") or "").strip()
@@ -78,6 +99,8 @@ def build_directory(root_dir: Path, grid: Dict[str, Any]) -> Dict[str, Any]:
                     continue
                 desc = str(it.get("description") or "").replace("\n", " ").replace("\u2014", "-").strip()[:desc_cap]
                 branch = str(it.get("default_branch") or "main")
+                lic_obj = it.get("license")
+                spdx_id = str(lic_obj.get("spdx_id") or "UNKNOWN") if isinstance(lic_obj, dict) else "UNKNOWN"
                 entries_by_repo[full_name] = {
                     "id": full_name,
                     "repo": full_name,
@@ -87,11 +110,31 @@ def build_directory(root_dir: Path, grid: Dict[str, Any]) -> Dict[str, Any]:
                     "stars": int(it.get("stargazers_count") or 0),
                     "forks": int(it.get("forks_count") or 0),
                     "language": str(it.get("language") or ""),
+                    "spdx_id": spdx_id,
                     "pushed_at": str(it.get("pushed_at") or "").split("T")[0],
                     "topics": [str(t) for t in (it.get("topics") or [])[:topic_cap]],
                     "description": desc,
                     "verified_date": today,
                 }
+
+    preserved_count = 0
+    for prev in previous_entries:
+        prev_repo = str(prev.get("repo") or "").strip()
+        if not prev_repo:
+            continue
+        prev_cats = [str(c) for c in (prev.get("categories") or [])]
+        if not any(c in errored_categories for c in prev_cats):
+            continue
+        if prev_repo in entries_by_repo:
+            for c in prev_cats:
+                if c in errored_categories and c not in entries_by_repo[prev_repo]["categories"]:
+                    entries_by_repo[prev_repo]["categories"].append(c)
+            continue
+        preserved = dict(prev)
+        preserved.setdefault("spdx_id", "UNKNOWN")
+        preserved["stale_preserved"] = True
+        entries_by_repo[prev_repo] = preserved
+        preserved_count += 1
 
     entries = sorted(entries_by_repo.values(), key=lambda x: x["stars"], reverse=True)
     index_payload = {
@@ -102,25 +145,27 @@ def build_directory(root_dir: Path, grid: Dict[str, Any]) -> Dict[str, Any]:
         "total_repositories": len(entries),
         "categories": [str(c["id"]) for c in grid["categories"]],
         "fetch_errors": errors,
+        "preserved_from_previous": preserved_count,
         "entries": entries,
     }
     (root_dir / "index.json").write_text(json.dumps(index_payload, indent=indent) + "\n", encoding="utf-8")
 
-    csv_fields = ["repo", "categories", "stars", "forks", "language", "pushed_at", "url", "raw_readme_url", "description"]
+    csv_fields = ["repo", "categories", "stars", "forks", "language", "spdx_id", "pushed_at", "url", "raw_readme_url", "description"]
     with (root_dir / "catalog.csv").open("w", newline="", encoding="utf-8") as fh:
         w = csv.DictWriter(fh, fieldnames=csv_fields)
         w.writeheader()
         for e in entries:
             w.writerow({
-                "repo": e["repo"],
-                "categories": ",".join(e["categories"]),
+                "repo": _csv_safe(e["repo"]),
+                "categories": _csv_safe(",".join(e["categories"])),
                 "stars": e["stars"],
                 "forks": e["forks"],
-                "language": e["language"],
-                "pushed_at": e["pushed_at"],
-                "url": e["url"],
-                "raw_readme_url": e["raw_readme_url"],
-                "description": e["description"],
+                "language": _csv_safe(e["language"]),
+                "spdx_id": _csv_safe(e.get("spdx_id", "UNKNOWN")),
+                "pushed_at": _csv_safe(e["pushed_at"]),
+                "url": _csv_safe(e["url"]),
+                "raw_readme_url": _csv_safe(e["raw_readme_url"]),
+                "description": _csv_safe(e["description"]),
             })
 
     md: List[str] = [
@@ -135,11 +180,12 @@ def build_directory(root_dir: Path, grid: Dict[str, Any]) -> Dict[str, Any]:
         cat_label = str(cat["label"])
         cat_rows = [e for e in entries if cat_id in e["categories"]][:preview_cap]
         md.append(f"## {cat_label} ({sum(1 for e in entries if cat_id in e['categories'])} total)")
-        md.append("| Repository | Stars | Language | Last Push | Description |")
-        md.append("| :--- | ---: | :--- | :--- | :--- |")
+        md.append("| Repository | Stars | Language | License | Last Push | Description |")
+        md.append("| :--- | ---: | :--- | :--- | :--- | :--- |")
         for r in cat_rows:
             d = r["description"].replace("|", "/")
-            md.append(f"| [{r['repo']}]({r['url']}) | {r['stars']:,} | `{r['language']}` | `{r['pushed_at']}` | {d} |")
+            spdx = str(r.get("spdx_id") or "UNKNOWN")
+            md.append(f"| [{r['repo']}]({r['url']}) | {r['stars']:,} | `{r['language']}` | `{spdx}` | `{r['pushed_at']}` | {d} |")
         md.append("")
 
     md += [
@@ -157,6 +203,7 @@ def build_directory(root_dir: Path, grid: Dict[str, Any]) -> Dict[str, Any]:
         "total_repositories": len(entries),
         "categories_count": len(grid["categories"]),
         "errors_count": len(errors),
+        "preserved_from_previous": preserved_count,
         "updated_at": index_payload["updated_at"],
     }
 

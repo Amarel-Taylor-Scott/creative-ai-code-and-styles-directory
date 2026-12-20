@@ -15,9 +15,9 @@
   "categories": [
     { "id": "game_design", "label": "Game Design & Engines", "queries": ["godot engine OR bevy OR phaser game", "game design AI procedural generation"] },
     { "id": "ai_code", "label": "AI Code & Agent Harnesses", "queries": ["AI coding agent framework MCP", "LLM code orchestration harness"] },
-    { "id": "ai_animation", "label": "AI Animation & Motion", "queries": ["AI animation motion synthesis open source", "procedural character animation python"] },
+    { "id": "ai_animation", "label": "AI Animation & Motion", "queries": ["animation diffusion OR motion-capture OR liveportrait", "procedural animation python OR threejs OR blender"] },
     { "id": "videos_as_code", "label": "Videos as Code & Editing", "queries": ["remotion OR fframes OR manim video code", "programmatic video editing skill ffmpeg"] },
     { "id": "stick_figure_styles", "label": "Stick-Figure Animation & Styles", "queries": ["stick figure animation open source", "stickman video generator OR animator"] },
-    { "id": "visual_and_3d_styles", "label": "3D, 2D-to-3D & Visual Styles", "queries": ["TRELLIS OR TripoSR OR img2threejs 3D", "blender python procedural shader style"] }
+    { "id": "visual_and_3d_styles", "label": "3D, 2D-to-3D & Visual Styles", "queries": ["TRELLIS OR TripoSR OR gaussian-splatting 3D", "blender python procedural geometry shader"] }
   ]
 }
