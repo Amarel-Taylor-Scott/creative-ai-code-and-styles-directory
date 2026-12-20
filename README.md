@@ -1,6 +1,6 @@
 # Creative AI Code, Animation, Videos-as-Code, Stick-Figure & Game Design Directory
 
-Continuously updated open index (**`68`** repositories verified via GitHub Search API on `2026-12-20`).
+Continuously updated open index (**`86`** repositories verified via GitHub Search API on `2026-12-20`).
 Machine-readable JSON for zero-credential RAG/agents: `index.json` | Flat export: `catalog.csv`.
 
 ## Game Design & Engines (12 total)
@@ -67,14 +67,34 @@ Machine-readable JSON for zero-credential RAG/agents: `index.json` | Flat export
 | [doorlessai/stickman-video-director](https://github.com/doorlessai/stickman-video-director) | 12,746 | `Python` | `MIT` | `2026-12-18` | AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT). |
 | [3b1b/videos](https://github.com/3b1b/videos) | 11,624 | `Python` | `NOASSERTION` | `2026-12-16` | Code for the manim-generated scenes used in 3blue1brown videos |
 
-## Stick-Figure Animation & Styles (1 total)
+## Stick-Figure Animation & Styles (11 total)
 | Repository | Stars | Language | License | Last Push | Description |
 | :--- | ---: | :--- | :--- | :--- | :--- |
+| [doorlessai/stickman-video-director](https://github.com/doorlessai/stickman-video-director) | 12,746 | `Python` | `MIT` | `2026-12-18` | AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT). |
 | [filippocalippo/StykAnimate-App](https://github.com/filippocalippo/StykAnimate-App) | 1,669 | `JavaScript` | `UNKNOWN` | `2026-12-14` | Free, open-source stick figure animation app for Windows, Linux and the browser. Opens Pivot and Stick Nodes projects. |
+| [CryptoYuyyy02/stickman-video-director](https://github.com/CryptoYuyyy02/stickman-video-director) | 281 | `` | `NOASSERTION` | `2026-11-28` | 火柴人视频导演 Skill for Muse - stickman story video production skill (scene generation, voiceover, BGM, editing) |
+| [krishnagoswami52/stickman-skill](https://github.com/krishnagoswami52/stickman-skill) | 141 | `Python` | `MIT` | `2026-11-10` | Claude skill: cinematic stickman story videos as MP4 from code, with a free built-in AI voiceover (no ElevenLabs) |
+| [ahmadaryanto/stickman-story](https://github.com/ahmadaryanto/stickman-story) | 84 | `TypeScript` | `NOASSERTION` | `2026-11-26` | Simplified educational starter kit for stickman documentary videos in Remotion (React, TypeScript) |
+| [saiedpod-bot/Stickman-Studio](https://github.com/saiedpod-bot/Stickman-Studio) | 70 | `Python` | `UNKNOWN` | `2026-06-26` | AI-powered stickman animation video production pipeline - from script to YouTube. Uses Gemini, Imagen, edge-tts, ffmpeg. Slideshow mode costs ~.02/video. |
+| [duykhanhit/stickman-video-studio](https://github.com/duykhanhit/stickman-video-studio) | 67 | `Python` | `MIT` | `2026-12-01` |  |
+| [kaomei/kaomei](https://github.com/kaomei/kaomei) | 60 | `` | `UNKNOWN` | `2026-12-20` | Open-source Dual-Engine AI Video Studio for faceless creators & builders - 10K+ ★ Stickman Video Director (2D storytelling) + Explainer Video (100 pure-code 3D & motion styles). |
+| [bungrahman/muse-video-skills](https://github.com/bungrahman/muse-video-skills) | 57 | `` | `MIT` | `2026-12-19` | Production skills for Muse to make vertical short-form videos end-to-end: Roblox-style 3D, stickman line art, Remotion motion graphics, Onthel 3D, living-world overlay, presenter replacement, and colo |
+| [i-amraj/free_stick_man_video_skill](https://github.com/i-amraj/free_stick_man_video_skill) | 34 | `HTML` | `UNKNOWN` | `2026-11-10` | Free Stickman 2D Animation & Video Production Skills: Forward Kinematics rig, ~35 SVG props, procedural backgrounds, GSAP continuous motion, and full production pipeline. |
+| [dsauce/stickman-kino](https://github.com/dsauce/stickman-kino) | 30 | `JavaScript` | `MIT` | `2026-12-01` | Stickman films, directed by your coding agent, rendered as code. No video-generation model, no video API, renders locally. |
 
-## 3D, 2D-to-3D & Visual Styles (0 total)
+## 3D, 2D-to-3D & Visual Styles (10 total)
 | Repository | Stars | Language | License | Last Push | Description |
 | :--- | ---: | :--- | :--- | :--- | :--- |
+| [godotengine/godot](https://github.com/godotengine/godot) | 122,510 | `C++` | `MIT` | `2026-12-18` | Godot Engine – Multi-platform 2D and 3D game engine |
+| [mrdoob/three.js](https://github.com/mrdoob/three.js) | 121,732 | `JavaScript` | `MIT` | `2026-12-20` | JavaScript 3D Library. |
+| [bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view) | 69,771 | `JavaScript` | `NOASSERTION` | `2026-12-20` | God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe. Official site: godseyeview.ai |
+| [DavidHDev/react-bits](https://github.com/DavidHDev/react-bits) | 54,596 | `JavaScript` | `NOASSERTION` | `2026-12-19` | The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents. |
+| [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | 40,141 | `Python` | `GPL-3.0` | `2026-12-16` | Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation. |
+| [FreeCAD/FreeCAD](https://github.com/FreeCAD/FreeCAD) | 36,726 | `C++` | `LGPL-2.1` | `2026-12-19` | Official source code of FreeCAD, a free and opensource multiplatform 3D parametric modeler. |
+| [pmndrs/react-three-fiber](https://github.com/pmndrs/react-three-fiber) | 34,517 | `TypeScript` | `MIT` | `2026-12-08` | 🇨🇭 A React renderer for Three.js |
+| [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 33,287 | `Rust` | `GPL-3.0` | `2026-12-14` | A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server |
+| [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy) | 31,961 | `JavaScript` | `MIT` | `2026-10-18` | An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects. |
+| [4ian/GDevelop](https://github.com/4ian/GDevelop) | 30,285 | `JavaScript` | `NOASSERTION` | `2026-12-19` | 🎮 Open-source, cross-platform 2D/3D/multiplayer game engine designed for everyone. |
 
 ---
 ## Teleion Labs Open Directory Network
