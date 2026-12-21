@@ -1,0 +1,18 @@
+# Creative AI Code, Animation, Videos-as-Code, Stick-Figure & Game Design Directory
+
+> Curated, GitHub-API-verified open directory of 706+ game engines, Blender/Godot MCP servers, procedural PBR texture tools, videos-as-code frameworks, stick-figure animation rigs, and 3D/WebGL style repositories with offline Python CLI search and a zero-dependency JSON-RPC 2.0 STDIO MCP server.
+
+## Machine-Readable Artifacts
+- [index.json](index.json): Canonical repository index with SPDX licenses, star counts, categories, and verified dates.
+- [catalog.csv](catalog.csv): Formula-safe flat CSV export.
+- [server.json](server.json): MCP Registry discovery manifest (`scripts/mcp_server.py`).
+- [SKILL.md](SKILL.md): Agent skill instructions.
+- [Repository Root](https://github.com/Amarel-Taylor-Scott/creative-ai-code-and-styles-directory): Public MIT repository on GitHub.
+
+## Offline CLI & MCP Tools
+- CLI search & SPDX regime filter: `python3 scripts/query_directory.py --query "godot mcp" --foss-only --format markdown`
+- Zero-dependency STDIO MCP server: `python3 scripts/mcp_server.py` (`search_creative_repos`, `list_directory_categories`, `get_repo_details`)
+
+## Companion Platforms
+- [Teleion Labs Analog Org Brain](https://teleionlabs.com/): Multi-agent organizational memory, Policy Contradiction Shield (`/grader`), and isolated vaults (`https://app.teleionlabs.com/pricing`).
+- [Interactive Playgrounds & 3D Game Forge](https://amarel-taylor-scott.github.io/playgrounds/): 12 zero-upload developer tools and MIT Godot 4 / HTML5 Arcade showcases.

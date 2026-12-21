@@ -16,5 +16,6 @@ Search or refresh a curated open index of creative coding, animation, programmat
 ## Workflow
 1. Consume the committed snapshot offline from `index.json` (structured `entries`) or `catalog.csv` (flat spreadsheet-safe export).
 2. Review or edit search categories, `deny_substrings`, `min_stars`, `per_query_limit`, and `table_preview_per_category` in `config/index_grid.json`.
-3. Refresh `index.json`, `catalog.csv`, and `README.md` with: `python3 scripts/update_index.py`.
-4. Verify updater behavior and CSV/index invariants: `python3 -m pytest -q tests/test_updater.py`.
+3. Query or filter offline by keyword, category, language, SPDX license regime (`permissive_foss`, `copyleft_foss`), or star tier: `python3 scripts/query_directory.py --query "godot mcp" --foss-only --format markdown` or launch the zero-dependency JSON-RPC 2.0 STDIO MCP server via `python3 scripts/mcp_server.py`.
+4. Refresh `index.json`, `catalog.csv`, and `README.md` with: `python3 scripts/update_index.py`.
+5. Verify updater, validator, CLI search, and MCP server invariants: `python3 -m pytest -q`.

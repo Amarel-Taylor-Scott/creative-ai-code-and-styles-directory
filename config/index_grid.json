@@ -1,7 +1,7 @@
 {
   "schema_id": "universal.directory_updater_grid.v1",
-  "generation": 1,
-  "active_cell_id": "github_api_daily_v1",
+  "generation": 2,
+  "active_cell_id": "github_api_daily_v2",
   "parameters": {
     "per_query_limit": { "type": "integer_range", "low": 3, "active": 12, "high": 30 },
     "max_description_chars": { "type": "integer_range", "low": 60, "active": 200, "high": 500 },
@@ -10,6 +10,28 @@
     "json_indent_spaces": { "type": "integer_range", "low": 0, "active": 2, "high": 8 },
     "table_preview_per_category": { "type": "integer_range", "low": 3, "active": 12, "high": 30 },
     "min_stars": { "type": "integer_range", "low": 0, "active": 25, "high": 10000 },
+    "default_search_limit": { "type": "integer_range", "low": 1, "active": 20, "high": 200 },
+    "max_search_limit": { "type": "integer_range", "low": 10, "active": 200, "high": 1000 },
+    "novel_tier_max_stars": { "type": "integer_range", "low": 10, "active": 99, "high": 500 },
+    "rising_tier_max_stars": { "type": "integer_range", "low": 100, "active": 1999, "high": 10000 },
+    "permissive_spdx_ids": {
+      "type": "choice",
+      "values": [["MIT", "Apache-2.0", "BSD-2-Clause", "BSD-3-Clause", "ISC", "0BSD", "Unlicense", "CC0-1.0", "Zlib", "BSL-1.0"]],
+      "active": ["MIT", "Apache-2.0", "BSD-2-Clause", "BSD-3-Clause", "ISC", "0BSD", "Unlicense", "CC0-1.0", "Zlib", "BSL-1.0"]
+    },
+    "copyleft_spdx_ids": {
+      "type": "choice",
+      "values": [["GPL-2.0", "GPL-3.0", "AGPL-3.0", "LGPL-2.1", "LGPL-3.0", "MPL-2.0", "EPL-2.0", "EUPL-1.2"]],
+      "active": ["GPL-2.0", "GPL-3.0", "AGPL-3.0", "LGPL-2.1", "LGPL-3.0", "MPL-2.0", "EPL-2.0", "EUPL-1.2"]
+    },
+    "mcp_jsonrpc_version": { "type": "choice", "values": ["2.0"], "active": "2.0" },
+    "mcp_protocol_version": { "type": "choice", "values": ["2024-11-05"], "active": "2024-11-05" },
+    "mcp_server_name": { "type": "choice", "values": ["creative-ai-code-and-styles-directory"], "active": "creative-ai-code-and-styles-directory" },
+    "mcp_server_version": { "type": "choice", "values": ["0.2.0"], "active": "0.2.0" },
+    "mcp_err_parse": { "type": "integer_range", "low": -32768, "active": -32700, "high": -32000 },
+    "mcp_err_invalid_request": { "type": "integer_range", "low": -32768, "active": -32600, "high": -32000 },
+    "mcp_err_method_not_found": { "type": "integer_range", "low": -32768, "active": -32601, "high": -32000 },
+    "mcp_err_invalid_params": { "type": "integer_range", "low": -32768, "active": -32602, "high": -32000 },
     "link_check_delay_seconds": { "type": "float_range", "low": 0.0, "active": 0.25, "high": 5.0 },
     "link_check_min_ok_status": { "type": "integer_range", "low": 200, "active": 200, "high": 299 },
     "link_check_max_ok_status": { "type": "integer_range", "low": 200, "active": 399, "high": 399 },

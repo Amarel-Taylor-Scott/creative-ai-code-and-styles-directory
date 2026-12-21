@@ -1,0 +1,28 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "name": "io.github.Amarel-Taylor-Scott/creative-ai-code-and-styles-directory",
+  "description": "Offline zero-dependency STDIO MCP server searching 706+ verified game engines, Blender/Godot MCP servers, PBR texture tools, videos-as-code frameworks, and 3D repositories.",
+  "version": "0.2.0",
+  "repository": {
+    "url": "https://github.com/Amarel-Taylor-Scott/creative-ai-code-and-styles-directory",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [
+    {
+      "registryType": "git",
+      "identifier": "https://github.com/Amarel-Taylor-Scott/creative-ai-code-and-styles-directory.git",
+      "version": "0.2.0",
+      "runtimeHint": "python3",
+      "transport": {
+        "type": "stdio"
+      },
+      "packageArguments": [
+        {
+          "type": "positional",
+          "value": "scripts/mcp_server.py"
+        }
+      ]
+    }
+  ]
+}
