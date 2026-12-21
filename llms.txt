@@ -14,5 +14,5 @@
 - Zero-dependency STDIO MCP server: `python3 scripts/mcp_server.py` (`search_creative_repos`, `list_directory_categories`, `get_repo_details`)
 
 ## Companion Platforms
-- [Teleion Labs Analog Org Brain](https://teleionlabs.com/): Multi-agent organizational memory, Policy Contradiction Shield (`/grader`), and isolated vaults (`https://app.teleionlabs.com/pricing`).
-- [Interactive Playgrounds & 3D Game Forge](https://amarel-taylor-scott.github.io/playgrounds/): 12 zero-upload developer tools and MIT Godot 4 / HTML5 Arcade showcases.
+- [Teleion Labs Analog Org Brain](https://teleionlabs.com/): Multi-agent organizational memory, 0-100 Analog Confidence & Contention Grader (`/grader`), and isolated vaults (`https://app.teleionlabs.com/pricing`).
+- [Interactive Playgrounds & 3D Game Forge](https://amarel-taylor-scott.github.io/playgrounds/): 16 zero-upload developer tools and MIT Godot 4 / HTML5 Arcade showcases.
