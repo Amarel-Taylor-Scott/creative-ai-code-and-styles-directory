@@ -1,7 +1,7 @@
 {
   "schema_id": "universal.public_directory_index.v1",
   "repo": "Amarel-Taylor-Scott/creative-ai-code-and-styles-directory",
-  "updated_at": "2026-12-21T15:02:44.404506+00:00",
+  "updated_at": "2026-12-22T13:54:38.240703+00:00",
   "license": "MIT",
   "total_repositories": 86,
   "categories": [
@@ -24,11 +24,11 @@
       ],
       "url": "https://github.com/godotengine/godot",
       "raw_readme_url": "https://raw.githubusercontent.com/godotengine/godot/master/README.md",
-      "stars": 122615,
-      "forks": 28075,
+      "stars": 122687,
+      "forks": 28104,
       "language": "C++",
       "spdx_id": "MIT",
-      "pushed_at": "2026-12-18",
+      "pushed_at": "2026-12-22",
       "topics": [
         "game-development",
         "game-engine",
@@ -38,7 +38,7 @@
         "multi-platform"
       ],
       "description": "Godot Engine \u2013 Multi-platform 2D and 3D game engine",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "mrdoob/three.js",
@@ -48,11 +48,11 @@
       ],
       "url": "https://github.com/mrdoob/three.js",
       "raw_readme_url": "https://raw.githubusercontent.com/mrdoob/three.js/dev/README.md",
-      "stars": 121893,
-      "forks": 37400,
+      "stars": 122063,
+      "forks": 37432,
       "language": "JavaScript",
       "spdx_id": "MIT",
-      "pushed_at": "2026-12-21",
+      "pushed_at": "2026-12-22",
       "topics": [
         "3d",
         "augmented-reality",
@@ -62,7 +62,7 @@
         "svg"
       ],
       "description": "JavaScript 3D Library.",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "tt-a1i/archify",
@@ -72,11 +72,11 @@
       ],
       "url": "https://github.com/tt-a1i/archify",
       "raw_readme_url": "https://raw.githubusercontent.com/tt-a1i/archify/main/README.md",
-      "stars": 112937,
-      "forks": 7776,
+      "stars": 113241,
+      "forks": 7792,
       "language": "JavaScript",
       "spdx_id": "Apache-2.0",
-      "pushed_at": "2026-12-21",
+      "pushed_at": "2026-12-22",
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -86,7 +86,7 @@
         "code-analysis"
       ],
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Curso",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "heygen-com/hyperframes",
@@ -97,11 +97,11 @@
       ],
       "url": "https://github.com/heygen-com/hyperframes",
       "raw_readme_url": "https://raw.githubusercontent.com/heygen-com/hyperframes/main/README.md",
-      "stars": 111418,
-      "forks": 10430,
+      "stars": 111903,
+      "forks": 10511,
       "language": "TypeScript",
       "spdx_id": "Apache-2.0",
-      "pushed_at": "2026-12-21",
+      "pushed_at": "2026-12-22",
       "topics": [
         "agent-skills",
         "ai",
@@ -111,7 +111,7 @@
         "animation"
       ],
       "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "3b1b/manim",
@@ -121,8 +121,8 @@
       ],
       "url": "https://github.com/3b1b/manim",
       "raw_readme_url": "https://raw.githubusercontent.com/3b1b/manim/master/README.md",
-      "stars": 97992,
-      "forks": 8052,
+      "stars": 98036,
+      "forks": 8055,
       "language": "Python",
       "spdx_id": "MIT",
       "pushed_at": "2026-09-09",
@@ -133,7 +133,7 @@
         "python"
       ],
       "description": "Animation engine for explanatory math videos",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "OpenMontageInc/OpenMontage",
@@ -143,8 +143,8 @@
       ],
       "url": "https://github.com/OpenMontageInc/OpenMontage",
       "raw_readme_url": "https://raw.githubusercontent.com/OpenMontageInc/OpenMontage/main/README.md",
-      "stars": 90170,
-      "forks": 12349,
+      "stars": 90369,
+      "forks": 12378,
       "language": "Python",
       "spdx_id": "AGPL-3.0",
       "pushed_at": "2026-12-18",
@@ -157,7 +157,7 @@
         "cursor"
       ],
       "description": "Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from scripting and animation to voiceovers, editing",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "hugohe3/ppt-master",
@@ -167,11 +167,11 @@
       ],
       "url": "https://github.com/hugohe3/ppt-master",
       "raw_readme_url": "https://raw.githubusercontent.com/hugohe3/ppt-master/main/README.md",
-      "stars": 86027,
-      "forks": 6623,
+      "stars": 86239,
+      "forks": 6639,
       "language": "Python",
       "spdx_id": "MIT",
-      "pushed_at": "2026-12-21",
+      "pushed_at": "2026-12-22",
       "topics": [
         "ai-agent",
         "aippt",
@@ -181,7 +181,7 @@
         "ppt"
       ],
       "description": "AI turns documents or topics into real, native PowerPoint decks-with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "animate-css/animate.css",
@@ -191,8 +191,8 @@
       ],
       "url": "https://github.com/animate-css/animate.css",
       "raw_readme_url": "https://raw.githubusercontent.com/animate-css/animate.css/main/README.md",
-      "stars": 83155,
-      "forks": 15897,
+      "stars": 83160,
+      "forks": 15843,
       "language": "CSS",
       "spdx_id": "NOASSERTION",
       "pushed_at": "2024-07-29",
@@ -203,7 +203,7 @@
         "stylesheets"
       ],
       "description": "\ud83c\udf7f A cross-browser library of CSS animations. As easy to use as an easy thing.",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "MisterBooo/LeetCodeAnimation",
@@ -213,11 +213,11 @@
       ],
       "url": "https://github.com/MisterBooo/LeetCodeAnimation",
       "raw_readme_url": "https://raw.githubusercontent.com/MisterBooo/LeetCodeAnimation/master/README.md",
-      "stars": 76713,
-      "forks": 13815,
+      "stars": 76712,
+      "forks": 13814,
       "language": "Java",
       "spdx_id": "UNKNOWN",
-      "pushed_at": "2026-06-12",
+      "pushed_at": "2026-12-22",
       "topics": [
         "animation",
         "leetcode",
@@ -226,7 +226,7 @@
         "leetcode-solutions"
       ],
       "description": "Demonstrate all the questions on LeetCode in the form of animation.\uff08\u7528\u52a8\u753b\u7684\u5f62\u5f0f\u5448\u73b0\u89e3LeetCode\u9898\u76ee\u7684\u601d\u8def,\u5b8c\u6574\u5355\u6b65/\u56de\u770b/\u53d8\u901f/\u8bed\u97f3\u8bb2\u89e3\u5728 algomooc.com\uff09",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "juliangarnier/anime",
@@ -236,8 +236,8 @@
       ],
       "url": "https://github.com/juliangarnier/anime",
       "raw_readme_url": "https://raw.githubusercontent.com/juliangarnier/anime/master/README.md",
-      "stars": 76249,
-      "forks": 5207,
+      "stars": 76293,
+      "forks": 5216,
       "language": "JavaScript",
       "spdx_id": "MIT",
       "pushed_at": "2026-12-16",
@@ -250,7 +250,7 @@
         "javascript-library"
       ],
       "description": "JavaScript animation engine",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "bilawalsidhu/gods-eye-view",
@@ -260,11 +260,11 @@
       ],
       "url": "https://github.com/bilawalsidhu/gods-eye-view",
       "raw_readme_url": "https://raw.githubusercontent.com/bilawalsidhu/gods-eye-view/main/README.md",
-      "stars": 69893,
-      "forks": 13934,
+      "stars": 69964,
+      "forks": 13949,
       "language": "JavaScript",
       "spdx_id": "NOASSERTION",
-      "pushed_at": "2026-12-21",
+      "pushed_at": "2026-12-22",
       "topics": [
         "3d-globe",
         "cesium",
@@ -274,7 +274,7 @@
         "gis"
       ],
       "description": "God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe. Official site: godseyeview.ai",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "emilkowalski/skills",
@@ -284,8 +284,8 @@
       ],
       "url": "https://github.com/emilkowalski/skills",
       "raw_readme_url": "https://raw.githubusercontent.com/emilkowalski/skills/main/README.md",
-      "stars": 67117,
-      "forks": 4091,
+      "stars": 67356,
+      "forks": 4109,
       "language": "Markdown",
       "spdx_id": "MIT",
       "pushed_at": "2026-12-17",
@@ -298,7 +298,7 @@
         "design-engineering"
       ],
       "description": "Skills for Designers and Engineers.",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "DavidHDev/react-bits",
@@ -308,8 +308,8 @@
       ],
       "url": "https://github.com/DavidHDev/react-bits",
       "raw_readme_url": "https://raw.githubusercontent.com/DavidHDev/react-bits/main/README.md",
-      "stars": 54720,
-      "forks": 2804,
+      "stars": 54811,
+      "forks": 2815,
       "language": "JavaScript",
       "spdx_id": "NOASSERTION",
       "pushed_at": "2026-12-21",
@@ -322,7 +322,7 @@
         "components-react"
       ],
       "description": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "algorithm-visualizer/algorithm-visualizer",
@@ -332,7 +332,7 @@
       ],
       "url": "https://github.com/algorithm-visualizer/algorithm-visualizer",
       "raw_readme_url": "https://raw.githubusercontent.com/algorithm-visualizer/algorithm-visualizer/master/README.md",
-      "stars": 49835,
+      "stars": 49841,
       "forks": 7687,
       "language": "JavaScript",
       "spdx_id": "MIT",
@@ -344,7 +344,7 @@
         "visualization"
       ],
       "description": ":fireworks:Interactive Online Platform that Visualizes Algorithms from Code",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "ManimCommunity/manim",
@@ -354,11 +354,11 @@
       ],
       "url": "https://github.com/ManimCommunity/manim",
       "raw_readme_url": "https://raw.githubusercontent.com/ManimCommunity/manim/main/README.md",
-      "stars": 44617,
-      "forks": 3692,
+      "stars": 44672,
+      "forks": 3700,
       "language": "Python",
       "spdx_id": "MIT",
-      "pushed_at": "2026-12-21",
+      "pushed_at": "2026-12-22",
       "topics": [
         "animations",
         "hacktoberfest",
@@ -367,7 +367,7 @@
         "python"
       ],
       "description": "A community-maintained Python framework for creating mathematical animations.",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "Donchitos/Claude-Code-Game-Studios",
@@ -377,8 +377,8 @@
       ],
       "url": "https://github.com/Donchitos/Claude-Code-Game-Studios",
       "raw_readme_url": "https://raw.githubusercontent.com/Donchitos/Claude-Code-Game-Studios/main/README.md",
-      "stars": 43928,
-      "forks": 5831,
+      "stars": 44009,
+      "forks": 5851,
       "language": "Shell",
       "spdx_id": "MIT",
       "pushed_at": "2026-11-09",
@@ -391,7 +391,7 @@
         "game-design"
       ],
       "description": "Turn Claude Code into a full game dev studio - 49 AI agents, 75 workflow skills, and a complete coordination system mirroring real studio hierarchy.",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "aseprite/aseprite",
@@ -401,11 +401,11 @@
       ],
       "url": "https://github.com/aseprite/aseprite",
       "raw_readme_url": "https://raw.githubusercontent.com/aseprite/aseprite/main/README.md",
-      "stars": 41714,
-      "forks": 9776,
+      "stars": 41733,
+      "forks": 9779,
       "language": "C++",
       "spdx_id": "UNKNOWN",
-      "pushed_at": "2026-12-17",
+      "pushed_at": "2026-12-21",
       "topics": [
         "animated-sprites",
         "animation",
@@ -415,7 +415,7 @@
         "draw"
       ],
       "description": "Animated sprite editor & pixel art tool (Windows, macOS, Linux)",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "ahujasid/mcp-for-blender",
@@ -425,8 +425,8 @@
       ],
       "url": "https://github.com/ahujasid/mcp-for-blender",
       "raw_readme_url": "https://raw.githubusercontent.com/ahujasid/mcp-for-blender/main/README.md",
-      "stars": 40461,
-      "forks": 3813,
+      "stars": 40657,
+      "forks": 3832,
       "language": "Python",
       "spdx_id": "GPL-3.0",
       "pushed_at": "2026-12-21",
@@ -439,7 +439,7 @@
         "claude"
       ],
       "description": "Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "PhilJay/MPAndroidChart",
@@ -449,7 +449,7 @@
       ],
       "url": "https://github.com/PhilJay/MPAndroidChart",
       "raw_readme_url": "https://raw.githubusercontent.com/PhilJay/MPAndroidChart/master/README.md",
-      "stars": 38174,
+      "stars": 38173,
       "forks": 8950,
       "language": "Kotlin",
       "spdx_id": "Apache-2.0",
@@ -462,7 +462,7 @@
         "mpandroidchart"
       ],
       "description": "A powerful \ud83d\ude80 Android chart view / graph view library, supporting line- bar- pie- radar- bubble- and candlestick charts as well as scaling, panning and animations.",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "FreeCAD/FreeCAD",
@@ -472,11 +472,11 @@
       ],
       "url": "https://github.com/FreeCAD/FreeCAD",
       "raw_readme_url": "https://raw.githubusercontent.com/FreeCAD/FreeCAD/main/README.md",
-      "stars": 36768,
-      "forks": 6637,
+      "stars": 36800,
+      "forks": 6646,
       "language": "C++",
       "spdx_id": "LGPL-2.1",
-      "pushed_at": "2026-12-21",
+      "pushed_at": "2026-12-22",
       "topics": [
         "3d",
         "3d-printing",
@@ -486,7 +486,7 @@
         "cam"
       ],
       "description": "Official source code of FreeCAD, a free and opensource multiplatform 3D parametric modeler.",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "wrong-nebula/sculta",
@@ -496,11 +496,11 @@
       ],
       "url": "https://github.com/wrong-nebula/sculta",
       "raw_readme_url": "https://raw.githubusercontent.com/wrong-nebula/sculta/main/README.md",
-      "stars": 34934,
-      "forks": 2674,
+      "stars": 35781,
+      "forks": 2745,
       "language": "Rust",
       "spdx_id": "GPL-3.0",
-      "pushed_at": "2026-12-21",
+      "pushed_at": "2026-12-22",
       "topics": [
         "3d",
         "3mf",
@@ -510,7 +510,7 @@
         "mcp"
       ],
       "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "pmndrs/react-three-fiber",
@@ -520,8 +520,8 @@
       ],
       "url": "https://github.com/pmndrs/react-three-fiber",
       "raw_readme_url": "https://raw.githubusercontent.com/pmndrs/react-three-fiber/master/README.md",
-      "stars": 34544,
-      "forks": 2215,
+      "stars": 34574,
+      "forks": 2220,
       "language": "TypeScript",
       "spdx_id": "MIT",
       "pushed_at": "2026-12-08",
@@ -534,7 +534,7 @@
         "threejs"
       ],
       "description": "\ud83c\udde8\ud83c\udded A React renderer for Three.js",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "browser-use/video-use",
@@ -544,14 +544,14 @@
       ],
       "url": "https://github.com/browser-use/video-use",
       "raw_readme_url": "https://raw.githubusercontent.com/browser-use/video-use/main/README.md",
-      "stars": 32610,
-      "forks": 3744,
+      "stars": 32645,
+      "forks": 3748,
       "language": "Python",
       "spdx_id": "MIT",
       "pushed_at": "2026-10-08",
       "topics": [],
       "description": "Edit videos with coding agents",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "wheresryan22/anatomy",
@@ -561,8 +561,8 @@
       ],
       "url": "https://github.com/wheresryan22/anatomy",
       "raw_readme_url": "https://raw.githubusercontent.com/wheresryan22/anatomy/main/README.md",
-      "stars": 32235,
-      "forks": 2771,
+      "stars": 32532,
+      "forks": 2792,
       "language": "JavaScript",
       "spdx_id": "MIT",
       "pushed_at": "2026-10-18",
@@ -573,7 +573,7 @@
         "vizualization"
       ],
       "description": "An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects.",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "lemomo-ai/lemo-opuscar",
@@ -583,8 +583,8 @@
       ],
       "url": "https://github.com/lemomo-ai/lemo-opuscar",
       "raw_readme_url": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/main/README.md",
-      "stars": 31554,
-      "forks": 4230,
+      "stars": 31925,
+      "forks": 4264,
       "language": "JavaScript",
       "spdx_id": "NOASSERTION",
       "pushed_at": "2026-11-26",
@@ -597,7 +597,7 @@
         "canvas"
       ],
       "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Le",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "4ian/GDevelop",
@@ -607,11 +607,11 @@
       ],
       "url": "https://github.com/4ian/GDevelop",
       "raw_readme_url": "https://raw.githubusercontent.com/4ian/GDevelop/master/README.md",
-      "stars": 30341,
-      "forks": 1746,
+      "stars": 30379,
+      "forks": 1753,
       "language": "JavaScript",
       "spdx_id": "NOASSERTION",
-      "pushed_at": "2026-12-21",
+      "pushed_at": "2026-12-22",
       "topics": [
         "2d-game",
         "2d-game-engine",
@@ -621,31 +621,7 @@
         "game"
       ],
       "description": "\ud83c\udfae Open-source, cross-platform 2D/3D/multiplayer game engine designed for everyone.",
-      "verified_date": "2026-12-21"
-    },
-    {
-      "id": "GraphiteEditor/Graphite",
-      "repo": "GraphiteEditor/Graphite",
-      "categories": [
-        "ai_animation"
-      ],
-      "url": "https://github.com/GraphiteEditor/Graphite",
-      "raw_readme_url": "https://raw.githubusercontent.com/GraphiteEditor/Graphite/master/README.md",
-      "stars": 28325,
-      "forks": 1383,
-      "language": "Rust",
-      "spdx_id": "Apache-2.0",
-      "pushed_at": "2026-12-21",
-      "topics": [
-        "2d-graphics",
-        "animation",
-        "art",
-        "creative-coding",
-        "design",
-        "graphic-design"
-      ],
-      "description": "Community-built comprehensive 2D content creation appplication for graphic design, digital art, and interactive real-time motion graphics powered by a node-based procedural graphics engine",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "Vincentwei1021/video-shotcraft",
@@ -655,8 +631,8 @@
       ],
       "url": "https://github.com/Vincentwei1021/video-shotcraft",
       "raw_readme_url": "https://raw.githubusercontent.com/Vincentwei1021/video-shotcraft/main/README.md",
-      "stars": 28217,
-      "forks": 2563,
+      "stars": 28373,
+      "forks": 2573,
       "language": "TypeScript",
       "spdx_id": "Apache-2.0",
       "pushed_at": "2026-12-21",
@@ -669,7 +645,31 @@
         "claude-skills"
       ],
       "description": "AI video skill for Claude Code & Codex - cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) ",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
+    },
+    {
+      "id": "GraphiteEditor/Graphite",
+      "repo": "GraphiteEditor/Graphite",
+      "categories": [
+        "ai_animation"
+      ],
+      "url": "https://github.com/GraphiteEditor/Graphite",
+      "raw_readme_url": "https://raw.githubusercontent.com/GraphiteEditor/Graphite/master/README.md",
+      "stars": 28338,
+      "forks": 1385,
+      "language": "Rust",
+      "spdx_id": "Apache-2.0",
+      "pushed_at": "2026-12-22",
+      "topics": [
+        "2d-graphics",
+        "animation",
+        "art",
+        "creative-coding",
+        "design",
+        "graphic-design"
+      ],
+      "description": "Community-built comprehensive 2D content creation appplication for graphic design, digital art, and interactive real-time motion graphics powered by a node-based procedural graphics engine",
+      "verified_date": "2026-12-22"
     },
     {
       "id": "img2threejs/img2threejs",
@@ -679,11 +679,11 @@
       ],
       "url": "https://github.com/img2threejs/img2threejs",
       "raw_readme_url": "https://raw.githubusercontent.com/img2threejs/img2threejs/main/README.md",
-      "stars": 23527,
-      "forks": 2003,
+      "stars": 23565,
+      "forks": 2008,
       "language": "Python",
       "spdx_id": "Apache-2.0",
-      "pushed_at": "2026-12-21",
+      "pushed_at": "2026-12-22",
       "topics": [
         "3d",
         "ai-agents",
@@ -693,7 +693,7 @@
         "image-to-3d"
       ],
       "description": "Rebuild the object in a reference image as a code-only, procedural, quality-gated, animation-ready Three.js model. Token-efficient image-to-3D.",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "JuneYaooo/rea-video",
@@ -703,11 +703,11 @@
       ],
       "url": "https://github.com/JuneYaooo/rea-video",
       "raw_readme_url": "https://raw.githubusercontent.com/JuneYaooo/rea-video/main/README.md",
-      "stars": 20809,
-      "forks": 2929,
+      "stars": 21020,
+      "forks": 2953,
       "language": "Python",
       "spdx_id": "Apache-2.0",
-      "pushed_at": "2026-12-19",
+      "pushed_at": "2026-12-22",
       "topics": [
         "agent-skills",
         "ai-video",
@@ -717,7 +717,7 @@
         "ffmpeg"
       ],
       "description": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. \u9006\u5411\u4e00\u5207\u89c6\u9891\uff0c\u9010\u4e2a\u955c\u5934\u770b\u662f\u62cd\u7684\u3001AI \u751f\u6210\u7684\u8fd8\u662f\u4ee3\u7801\u505a\u7684\uff0c\u518d\u544a\u8bc9\u4f60\u600e\u4e48\u590d\u523b\uff1b\u62c6\u89e3\u7ed3\u679c\u6309 VIDEO.md \u683c\u5f0f\u8f93\u51fa\u3002",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "nexu-io/openmotion",
@@ -727,11 +727,11 @@
       ],
       "url": "https://github.com/nexu-io/openmotion",
       "raw_readme_url": "https://raw.githubusercontent.com/nexu-io/openmotion/main/README.md",
-      "stars": 20541,
-      "forks": 2063,
+      "stars": 20637,
+      "forks": 2074,
       "language": "TypeScript",
       "spdx_id": "Apache-2.0",
-      "pushed_at": "2026-12-21",
+      "pushed_at": "2026-12-22",
       "topics": [
         "agent-skills",
         "ai",
@@ -741,7 +741,7 @@
         "codex"
       ],
       "description": "The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube Shorts, Instagram Reels, and TikTok. A fu",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "ahmedkhaleel2004/gitdiagram",
@@ -751,11 +751,11 @@
       ],
       "url": "https://github.com/ahmedkhaleel2004/gitdiagram",
       "raw_readme_url": "https://raw.githubusercontent.com/ahmedkhaleel2004/gitdiagram/main/README.md",
-      "stars": 20423,
-      "forks": 1544,
+      "stars": 20480,
+      "forks": 1550,
       "language": "TypeScript",
       "spdx_id": "MIT",
-      "pushed_at": "2026-12-21",
+      "pushed_at": "2026-12-22",
       "topics": [
         "ai",
         "architecture-diagram",
@@ -765,7 +765,7 @@
         "developer-tools"
       ],
       "description": "Visualize any GitHub codebase: free interactive architecture diagrams and one-minute explainer videos. Replace 'hub' with 'diagram' in any GitHub URL.",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "lettier/3d-game-shaders-for-beginners",
@@ -775,8 +775,8 @@
       ],
       "url": "https://github.com/lettier/3d-game-shaders-for-beginners",
       "raw_readme_url": "https://raw.githubusercontent.com/lettier/3d-game-shaders-for-beginners/master/README.md",
-      "stars": 20260,
-      "forks": 1497,
+      "stars": 20259,
+      "forks": 1496,
       "language": "C++",
       "spdx_id": "UNKNOWN",
       "pushed_at": "2023-06-25",
@@ -789,7 +789,7 @@
         "glsl-shader"
       ],
       "description": "\ud83c\udfae A step-by-step guide to implementing SSAO, depth of field, lighting, normal mapping, and more for your 3D game.",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "kajisho5/ffmpeg-skill",
@@ -799,11 +799,11 @@
       ],
       "url": "https://github.com/kajisho5/ffmpeg-skill",
       "raw_readme_url": "https://raw.githubusercontent.com/kajisho5/ffmpeg-skill/main/README.md",
-      "stars": 18311,
-      "forks": 1388,
+      "stars": 18490,
+      "forks": 1393,
       "language": "Python",
       "spdx_id": "MIT",
-      "pushed_at": "2026-12-19",
+      "pushed_at": "2026-12-22",
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -813,7 +813,7 @@
         "codex"
       ],
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No clou",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "gamedev-skills/awesome-gamedev-agent-skills",
@@ -823,8 +823,8 @@
       ],
       "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
       "raw_readme_url": "https://raw.githubusercontent.com/gamedev-skills/awesome-gamedev-agent-skills/main/README.md",
-      "stars": 17014,
-      "forks": 1818,
+      "stars": 17264,
+      "forks": 1854,
       "language": "Python",
       "spdx_id": "Apache-2.0",
       "pushed_at": "2026-12-20",
@@ -837,7 +837,7 @@
         "cursor"
       ],
       "description": "Game dev agent skills for Claude Code, Codex, Cursor and more. 82 game development skills for Godot, Unity, Unreal, Bevy, Phaser, three.js, Roblox and 5 more engines, with a router that picks what you",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "YaoFANGUK/video-subtitle-remover",
@@ -847,8 +847,8 @@
       ],
       "url": "https://github.com/YaoFANGUK/video-subtitle-remover",
       "raw_readme_url": "https://raw.githubusercontent.com/YaoFANGUK/video-subtitle-remover/main/README.md",
-      "stars": 14197,
-      "forks": 1752,
+      "stars": 14210,
+      "forks": 1754,
       "language": "Python",
       "spdx_id": "Apache-2.0",
       "pushed_at": "2026-12-04",
@@ -860,7 +860,7 @@
         "vsr"
       ],
       "description": "\u57fa\u4e8eAI\u7684\u56fe\u7247/\u89c6\u9891\u786c\u5b57\u5e55\u53bb\u9664\u3001\u6587\u672c\u6c34\u5370\u53bb\u9664\uff0c\u65e0\u635f\u5206\u8fa8\u7387\u751f\u6210\u53bb\u5b57\u5e55\u3001\u53bb\u6c34\u5370\u540e\u7684\u56fe\u7247/\u89c6\u9891\u6587\u4ef6\u3002\u65e0\u9700\u7533\u8bf7\u7b2c\u4e09\u65b9API\uff0c\u672c\u5730\u5b9e\u73b0\u3002AI-based tool for removing hard-coded subtitles and text-like watermarks from videos or Pictures.",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "heroiclabs/nakama",
@@ -870,8 +870,8 @@
       ],
       "url": "https://github.com/heroiclabs/nakama",
       "raw_readme_url": "https://raw.githubusercontent.com/heroiclabs/nakama/master/README.md",
-      "stars": 13919,
-      "forks": 1563,
+      "stars": 13926,
+      "forks": 1565,
       "language": "Go",
       "spdx_id": "Apache-2.0",
       "pushed_at": "2026-12-19",
@@ -884,7 +884,7 @@
         "game-backend"
       ],
       "description": "Scalable open-source game backend server: multiplayer, matchmaking, leaderboards, chat, and social features for games.",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "doorlessai/stickman-video-director",
@@ -895,8 +895,8 @@
       ],
       "url": "https://github.com/doorlessai/stickman-video-director",
       "raw_readme_url": "https://raw.githubusercontent.com/doorlessai/stickman-video-director/main/README.md",
-      "stars": 12990,
-      "forks": 2147,
+      "stars": 13146,
+      "forks": 2169,
       "language": "Python",
       "spdx_id": "MIT",
       "pushed_at": "2026-12-21",
@@ -909,7 +909,7 @@
         "claude-skills"
       ],
       "description": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT).",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "omnigent-ai/omnigent",
@@ -919,11 +919,11 @@
       ],
       "url": "https://github.com/omnigent-ai/omnigent",
       "raw_readme_url": "https://raw.githubusercontent.com/omnigent-ai/omnigent/main/README.md",
-      "stars": 11885,
-      "forks": 2039,
+      "stars": 11893,
+      "forks": 2044,
       "language": "Python",
       "spdx_id": "Apache-2.0",
-      "pushed_at": "2026-12-21",
+      "pushed_at": "2026-12-22",
       "topics": [
         "agent-framework",
         "agent-governance",
@@ -933,7 +933,7 @@
         "ai-agent"
       ],
       "description": "Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, Codex, Cursor, Pi, and custom agents - swap harnesses without rewriting, enforce policies and sandboxing, and c",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "3b1b/videos",
@@ -943,14 +943,14 @@
       ],
       "url": "https://github.com/3b1b/videos",
       "raw_readme_url": "https://raw.githubusercontent.com/3b1b/videos/master/README.md",
-      "stars": 11627,
+      "stars": 11628,
       "forks": 2093,
       "language": "Python",
       "spdx_id": "NOASSERTION",
       "pushed_at": "2026-12-16",
       "topics": [],
       "description": "Code for the manim-generated scenes used in 3blue1brown videos",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "0xFA11/MultiplayerNetworkingResources",
@@ -960,7 +960,7 @@
       ],
       "url": "https://github.com/0xFA11/MultiplayerNetworkingResources",
       "raw_readme_url": "https://raw.githubusercontent.com/0xFA11/MultiplayerNetworkingResources/master/README.md",
-      "stars": 8828,
+      "stars": 8830,
       "forks": 551,
       "language": "C",
       "spdx_id": "UNKNOWN",
@@ -974,7 +974,7 @@
         "game-programming"
       ],
       "description": "A curated list of Multiplayer Game Network Programming Resources",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "htdt/godogen",
@@ -984,8 +984,8 @@
       ],
       "url": "https://github.com/htdt/godogen",
       "raw_readme_url": "https://raw.githubusercontent.com/htdt/godogen/master/README.md",
-      "stars": 7780,
-      "forks": 722,
+      "stars": 7786,
+      "forks": 726,
       "language": "Python",
       "spdx_id": "MIT",
       "pushed_at": "2026-11-21",
@@ -998,7 +998,7 @@
         "claude-code"
       ],
       "description": "Skills for Claude Code, Codex and Antigravity to build games, and anything else a game engine renders well",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "Coding-Solo/godot-mcp",
@@ -1008,8 +1008,8 @@
       ],
       "url": "https://github.com/Coding-Solo/godot-mcp",
       "raw_readme_url": "https://raw.githubusercontent.com/Coding-Solo/godot-mcp/main/README.md",
-      "stars": 7221,
-      "forks": 588,
+      "stars": 7250,
+      "forks": 592,
       "language": "JavaScript",
       "spdx_id": "MIT",
       "pushed_at": "2026-04-16",
@@ -1019,7 +1019,7 @@
         "mcp"
       ],
       "description": "MCP server for interfacing with Godot game engine. Provides tools for launching the editor, running projects, and capturing debug output.",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "RodZill4/material-maker",
@@ -1029,8 +1029,8 @@
       ],
       "url": "https://github.com/RodZill4/material-maker",
       "raw_readme_url": "https://raw.githubusercontent.com/RodZill4/material-maker/master/README.md",
-      "stars": 6625,
-      "forks": 469,
+      "stars": 6643,
+      "forks": 476,
       "language": "GDScript",
       "spdx_id": "MIT",
       "pushed_at": "2026-12-05",
@@ -1043,7 +1043,7 @@
         "procedural-generation"
       ],
       "description": "A procedural textures authoring and 3D model painting tool based on the Godot game engine",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "ModelEngine-Group/nexent",
@@ -1053,11 +1053,11 @@
       ],
       "url": "https://github.com/ModelEngine-Group/nexent",
       "raw_readme_url": "https://raw.githubusercontent.com/ModelEngine-Group/nexent/develop/README.md",
-      "stars": 6441,
-      "forks": 819,
+      "stars": 6448,
+      "forks": 822,
       "language": "Python",
       "spdx_id": "MIT",
-      "pushed_at": "2026-12-21",
+      "pushed_at": "2026-12-22",
       "topics": [
         "agent",
         "agentic-ai",
@@ -1067,7 +1067,7 @@
         "ai"
       ],
       "description": "Nexent is a zero-code platform for auto-generating production-grade AI agents using Harness Engineering principles - unified tools, skills, memory, and orchestration with built-in constraints, feedbac",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "dialogic-godot/dialogic",
@@ -1077,7 +1077,7 @@
       ],
       "url": "https://github.com/dialogic-godot/dialogic",
       "raw_readme_url": "https://raw.githubusercontent.com/dialogic-godot/dialogic/main/README.md",
-      "stars": 6256,
+      "stars": 6260,
       "forks": 380,
       "language": "GDScript",
       "spdx_id": "MIT",
@@ -1091,7 +1091,7 @@
         "godot"
       ],
       "description": "\ud83d\udcac Create Dialogs, Visual Novels, RPGs, and manage Characters with Godot to create your Game!",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "Redot-Engine/redot-engine",
@@ -1115,7 +1115,7 @@
         "multi-platform"
       ],
       "description": "Redot Engine \u2013 Multi-platform 2D and 3D game engine",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "focus-creative-games/luban",
@@ -1125,7 +1125,7 @@
       ],
       "url": "https://github.com/focus-creative-games/luban",
       "raw_readme_url": "https://raw.githubusercontent.com/focus-creative-games/luban/main/README.md",
-      "stars": 4705,
+      "stars": 4707,
       "forks": 748,
       "language": "C#",
       "spdx_id": "MIT",
@@ -1139,7 +1139,7 @@
         "flatbuffers"
       ],
       "description": "luban\u662f\u4e00\u4e2a\u5f3a\u5927\u3001\u6613\u7528\u3001\u4f18\u96c5\u3001\u7a33\u5b9a\u7684\u6e38\u620f\u914d\u7f6e\u89e3\u51b3\u65b9\u6848\u3002luban is a powerful, easy-to-use, elegant and stable game configuration solution.",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "cth9191/animate",
@@ -1149,8 +1149,8 @@
       ],
       "url": "https://github.com/cth9191/animate",
       "raw_readme_url": "https://raw.githubusercontent.com/cth9191/animate/main/README.md",
-      "stars": 3075,
-      "forks": 371,
+      "stars": 3089,
+      "forks": 373,
       "language": "JavaScript",
       "spdx_id": "MIT",
       "pushed_at": "2026-10-05",
@@ -1163,7 +1163,7 @@
         "explainer-video"
       ],
       "description": "Procedural animation in any style for Claude Code: short single-file canvas videos with story, look and storyboard check-ins. 7 built-in styles or one matched from your references, your own music (bea",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "zhnt/loushang",
@@ -1177,7 +1177,7 @@
       "forks": 330,
       "language": "Python",
       "spdx_id": "Apache-2.0",
-      "pushed_at": "2026-12-21",
+      "pushed_at": "2026-12-22",
       "topics": [
         "agent",
         "agent-harness",
@@ -1187,7 +1187,7 @@
         "claude"
       ],
       "description": "AI-native agent harness for coding workflows by python: multi-model LLM orchestration, stateful sessions, tool governance,   traceable delivery, and provider routing for GPT, Claude, DeepSeek, Qwen, K",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "vinhhien112/img2obj",
@@ -1204,7 +1204,7 @@
       "pushed_at": "2026-08-06",
       "topics": [],
       "description": "Codex plugin that turns attached object images into code-only, animation-ready procedural Three.js models.",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "filippocalippo/StykAnimate-App",
@@ -1214,7 +1214,7 @@
       ],
       "url": "https://github.com/filippocalippo/StykAnimate-App",
       "raw_readme_url": "https://raw.githubusercontent.com/filippocalippo/StykAnimate-App/main/README.md",
-      "stars": 1671,
+      "stars": 1672,
       "forks": 261,
       "language": "JavaScript",
       "spdx_id": "GPL-3.0",
@@ -1228,7 +1228,7 @@
         "stick-figure"
       ],
       "description": "Free, open-source stick figure animation app for Windows, Linux and the browser. Opens Pivot and Stick Nodes projects.",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "vstorm-co/pydantic-deepagents",
@@ -1239,10 +1239,10 @@
       "url": "https://github.com/vstorm-co/pydantic-deepagents",
       "raw_readme_url": "https://raw.githubusercontent.com/vstorm-co/pydantic-deepagents/main/README.md",
       "stars": 1143,
-      "forks": 156,
+      "forks": 158,
       "language": "Python",
       "spdx_id": "MIT",
-      "pushed_at": "2026-12-19",
+      "pushed_at": "2026-12-22",
       "topics": [
         "agent-framework",
         "ai-agents",
@@ -1252,7 +1252,7 @@
         "coding-agent"
       ],
       "description": "Open-source, self-hosted Claude Code - a terminal AI assistant and the Python framework behind it. Tool-calling, sandboxed execution, multi-agent teams, skills, checkpoints, unlimited context - on Pyd",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "cabloy/cabloy",
@@ -1266,7 +1266,7 @@
       "forks": 130,
       "language": "TypeScript",
       "spdx_id": "MIT",
-      "pushed_at": "2026-12-21",
+      "pushed_at": "2026-12-22",
       "topics": [
         "framework",
         "full-stack",
@@ -1276,7 +1276,7 @@
         "typescript"
       ],
       "description": "Cabloy is a Node.js fullstack framework for AI-native vibe coding and spec-driven development, with agent-driven business automation through MCP.",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "keijiro/PuppetTest",
@@ -1298,7 +1298,7 @@
         "unity3d"
       ],
       "description": "An experiment in procedural dance animation",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "polygonjs/polygonjs",
@@ -1322,7 +1322,7 @@
         "geometry-processing"
       ],
       "description": "node-based WebGL design tool",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "swarmclawai/swarmclaw",
@@ -1332,8 +1332,8 @@
       ],
       "url": "https://github.com/swarmclawai/swarmclaw",
       "raw_readme_url": "https://raw.githubusercontent.com/swarmclawai/swarmclaw/main/README.md",
-      "stars": 731,
-      "forks": 152,
+      "stars": 732,
+      "forks": 153,
       "language": "TypeScript",
       "spdx_id": "MIT",
       "pushed_at": "2026-12-09",
@@ -1346,7 +1346,7 @@
         "ai"
       ],
       "description": "Open-source self-hosted AI agent runtime and multi-agent framework for autonomous agent swarms. Agent memory, MCP tools, schedules, delegation, and 23+ LLM providers (Claude, GPT, Gemini, OpenRouter, ",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "Noniv/snowflow_demo",
@@ -1356,14 +1356,14 @@
       ],
       "url": "https://github.com/Noniv/snowflow_demo",
       "raw_readme_url": "https://raw.githubusercontent.com/Noniv/snowflow_demo/main/README.md",
-      "stars": 637,
+      "stars": 638,
       "forks": 162,
       "language": "JavaScript",
       "spdx_id": "MIT",
       "pushed_at": "2026-07-28",
       "topics": [],
       "description": "A real-time procedural snow rendering demo built with WebGPU, Babylon.js and hand-written WGSL. Features GPU-generated terrain, snow deformation, procedural characters, cloth, surf wakes, water spells",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "Dominic789654/awesome-deepseek-harness",
@@ -1373,11 +1373,11 @@
       ],
       "url": "https://github.com/Dominic789654/awesome-deepseek-harness",
       "raw_readme_url": "https://raw.githubusercontent.com/Dominic789654/awesome-deepseek-harness/main/README.md",
-      "stars": 465,
-      "forks": 287,
+      "stars": 466,
+      "forks": 293,
       "language": "Python",
       "spdx_id": "NOASSERTION",
-      "pushed_at": "2026-12-21",
+      "pushed_at": "2026-12-22",
       "topics": [
         "agent",
         "awesome-list",
@@ -1387,7 +1387,7 @@
         "mcp"
       ],
       "description": "A curated list of plugins, skills, MCP servers, patch/profile layers, orchestrators & UIs for DeepSeek Harness (DSH). Visualization \u00b7 PPT \u00b7 Coding \u00b7 Agents \u00b7 Loops (auto-research) and more. #dsh",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "wdas/SeExpr",
@@ -1397,14 +1397,14 @@
       ],
       "url": "https://github.com/wdas/SeExpr",
       "raw_readme_url": "https://raw.githubusercontent.com/wdas/SeExpr/main/README.md",
-      "stars": 433,
+      "stars": 434,
       "forks": 81,
       "language": "C++",
       "spdx_id": "NOASSERTION",
       "pushed_at": "2026-01-27",
       "topics": [],
       "description": "SeExpr is an embeddable, arithmetic expression language that enables flexible artistic control and customization in creating computer graphics images. Example uses include procedural geometry synthesi",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "beilusaiying/always-accompany",
@@ -1428,7 +1428,7 @@
         "cli"
       ],
       "description": "Companionship, chat, coding, and work share one memory and context framework - the kind of AI you see in science fiction: it keeps you company, and it gets things done with you.(\u8fd9\u662f\u4e00\u4e2a\u57fa\u4e8e\u4e0a\u4e0b\u6587\u548c\u6ce8\u610f\u529b\u673a\u5236\u505a\u7684\u4e00\u4e2a\u591a\u5143\u5316",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "Intelligent-Internet/zenith",
@@ -1452,7 +1452,7 @@
         "llm"
       ],
       "description": "Zenith: a continuous-improvement harness for long-running agent tasks. Turns Claude Code, Codex, or Hermes into a multi-agent mission orchestrator via MCP/ACP.",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "voxell-tech/motiongfx",
@@ -1474,7 +1474,7 @@
         "procedural"
       ],
       "description": "Backend agnostic motion graphics creation framework.",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "Sopiro/Unity-Procedural-Animation",
@@ -1496,7 +1496,7 @@
         "unity"
       ],
       "description": "Procedural Animation in Unity",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "Dustewart/houdini-indie-20",
@@ -1520,7 +1520,7 @@
         "houdini-engine"
       ],
       "description": "Houdini Indie 20 is a procedural 3D animation and VFX tool for solo artists on Windows. Includes node-based geometry workflows, character rigging tools, and simulation solvers for fluids and destructi",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "wangmiaozero/pi-harness",
@@ -1530,7 +1530,7 @@
       ],
       "url": "https://github.com/wangmiaozero/pi-harness",
       "raw_readme_url": "https://raw.githubusercontent.com/wangmiaozero/pi-harness/main/README.md",
-      "stars": 388,
+      "stars": 389,
       "forks": 36,
       "language": "TypeScript",
       "spdx_id": "AGPL-3.0",
@@ -1544,7 +1544,7 @@
         "desktop-app"
       ],
       "description": "The operational superset of Pi Coding Agent - everything Pi, plus observability, governance, recovery, evaluation and multi-agent orchestration. Pi Coding Agent \u7684\u8fd0\u7ef4\u8d85\u96c6--\u5b8c\u6574\u7ee7\u627f Pi \u7684\u6838\u5fc3\u80fd\u529b\uff0c\u5e76\u8fdb\u4e00\u6b65\u6269\u5c55\u53ef\u89c2\u6d4b\u6027\u3001\u6cbb\u7406\u3001\u6545\u969c\u6062\u590d",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "clawplays/ospec",
@@ -1554,7 +1554,7 @@
       ],
       "url": "https://github.com/clawplays/ospec",
       "raw_readme_url": "https://raw.githubusercontent.com/clawplays/ospec/main/README.md",
-      "stars": 382,
+      "stars": 383,
       "forks": 26,
       "language": "JavaScript",
       "spdx_id": "MIT",
@@ -1568,7 +1568,7 @@
         "ai-workflow"
       ],
       "description": "Spec-driven, agentic workflow framework for AI coding agents. Turn a request into a verifiable goal loop - plan, act, verify - with durable specs and evidence in your repo. Works with Claude Code, Cod",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "ehsan-mohammadi/Aim-IK",
@@ -1592,7 +1592,7 @@
         "ik"
       ],
       "description": "A Unity package, to procedurally orientate the character's head (and spine) in a direction without using any animation data.",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "CryptoYuyyy02/stickman-video-director",
@@ -1602,14 +1602,14 @@
       ],
       "url": "https://github.com/CryptoYuyyy02/stickman-video-director",
       "raw_readme_url": "https://raw.githubusercontent.com/CryptoYuyyy02/stickman-video-director/main/README.md",
-      "stars": 284,
+      "stars": 287,
       "forks": 49,
       "language": "",
       "spdx_id": "NOASSERTION",
       "pushed_at": "2026-11-28",
       "topics": [],
       "description": "\u706b\u67f4\u4eba\u89c6\u9891\u5bfc\u6f14 Skill for Muse - stickman story video production skill (scene generation, voiceover, BGM, editing)",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "open-agent-kernel/agent-kernel",
@@ -1623,7 +1623,7 @@
       "forks": 93,
       "language": "Python",
       "spdx_id": "Apache-2.0",
-      "pushed_at": "2026-12-21",
+      "pushed_at": "2026-12-22",
       "topics": [
         "a2a",
         "adk",
@@ -1633,7 +1633,7 @@
         "cloud-native"
       ],
       "description": "The Operating System for Scalable Enterprise AI Agents - Run, orchestrate, and deploy Compliant Enterprise AI Agents at scale across frameworks, without lock-in, rewrites or fragile glue code. Native ",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "vasilyevdm/ai-agent-handbook",
@@ -1650,7 +1650,7 @@
       "pushed_at": "2026-03-20",
       "topics": [],
       "description": "Comprehensive guide to AI agent engineering: how 30+ frameworks actually work under the hood. Context rot,  compaction, system prompt assembly, SOUL.md, agent loops, memory systems, tool sprawl, MCP, ",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "Isfhan/burger-api",
@@ -1664,7 +1664,7 @@
       "forks": 11,
       "language": "TypeScript",
       "spdx_id": "MIT",
-      "pushed_at": "2026-12-18",
+      "pushed_at": "2026-12-22",
       "topics": [
         "agent-skills",
         "agents-md",
@@ -1674,7 +1674,7 @@
         "bun"
       ],
       "description": "AI-native. Bun-fast. Type-safe. A file-based API framework for Bun, built for you and your coding agent.",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "krishnagoswami52/stickman-skill",
@@ -1684,14 +1684,14 @@
       ],
       "url": "https://github.com/krishnagoswami52/stickman-skill",
       "raw_readme_url": "https://raw.githubusercontent.com/krishnagoswami52/stickman-skill/main/README.md",
-      "stars": 145,
-      "forks": 32,
+      "stars": 151,
+      "forks": 34,
       "language": "Python",
       "spdx_id": "MIT",
       "pushed_at": "2026-11-10",
       "topics": [],
       "description": "Claude skill: cinematic stickman story videos as MP4 from code, with a free built-in AI voiceover (no ElevenLabs)",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "wanmol/goal-flow",
@@ -1715,7 +1715,7 @@
         "agentic-workflow"
       ],
       "description": "Graph-Orchestrated Agent Loop - a production-grade framework on LangGraph. Combine workflow graphs and agent loops, transpile Dify DSL to runnable code, swap wire protocols (Dify/OpenAI).",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "h4ckologic/bughunter-ai",
@@ -1725,8 +1725,8 @@
       ],
       "url": "https://github.com/h4ckologic/bughunter-ai",
       "raw_readme_url": "https://raw.githubusercontent.com/h4ckologic/bughunter-ai/main/README.md",
-      "stars": 118,
-      "forks": 38,
+      "stars": 119,
+      "forks": 39,
       "language": "TypeScript",
       "spdx_id": "MIT",
       "pushed_at": "2026-05-19",
@@ -1739,7 +1739,7 @@
         "claude"
       ],
       "description": "Autonomous Bug Bounty Hunting Framework powered by Claude Code. 20 AI agents, state-machine orchestration, Burp Suite MCP, credential vault, LLM security track. Type 'hunt target.com' and let AI find ",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "majiayu000/harness",
@@ -1763,7 +1763,7 @@
         "developer-tools"
       ],
       "description": "Run fleets of parallel coding agents with governance - Rust control plane for Claude Code & Codex: orchestration, policy, cross-agent review, observability.",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "forcewake/hermes-conductor",
@@ -1787,7 +1787,7 @@
         "kanban"
       ],
       "description": "One Hermes conductor. Many coding CLIs. Zero trust in self-reports. Production multi-harness orchestration patterns: worktree lanes, verification gates, recovery playbooks - from 18 kanban boards and ",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "ahmadaryanto/stickman-story",
@@ -1797,14 +1797,14 @@
       ],
       "url": "https://github.com/ahmadaryanto/stickman-story",
       "raw_readme_url": "https://raw.githubusercontent.com/ahmadaryanto/stickman-story/main/README.md",
-      "stars": 84,
+      "stars": 85,
       "forks": 22,
       "language": "TypeScript",
       "spdx_id": "NOASSERTION",
       "pushed_at": "2026-11-26",
       "topics": [],
       "description": "Simplified educational starter kit for stickman documentary videos in Remotion (React, TypeScript)",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "saiedpod-bot/Stickman-Studio",
@@ -1828,7 +1828,31 @@
         "gemini"
       ],
       "description": "AI-powered stickman animation video production pipeline - from script to YouTube. Uses Gemini, Imagen, edge-tts, ffmpeg. Slideshow mode costs ~.02/video.",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
+    },
+    {
+      "id": "bungrahman/muse-video-skills",
+      "repo": "bungrahman/muse-video-skills",
+      "categories": [
+        "stick_figure_styles"
+      ],
+      "url": "https://github.com/bungrahman/muse-video-skills",
+      "raw_readme_url": "https://raw.githubusercontent.com/bungrahman/muse-video-skills/master/README.md",
+      "stars": 69,
+      "forks": 16,
+      "language": "",
+      "spdx_id": "MIT",
+      "pushed_at": "2026-12-22",
+      "topics": [
+        "ai-agents",
+        "canvas",
+        "motion-graphics",
+        "muse",
+        "remotion",
+        "short-video"
+      ],
+      "description": "Production skills for Muse to make vertical short-form videos end-to-end: Roblox-style 3D, stickman line art, Remotion motion graphics, Onthel 3D, living-world overlay, presenter replacement, and colo",
+      "verified_date": "2026-12-22"
     },
     {
       "id": "kaomei/kaomei",
@@ -1845,7 +1869,7 @@
       "pushed_at": "2026-12-20",
       "topics": [],
       "description": "Open-source Dual-Engine AI Video Studio for faceless creators & builders - 10K+ \u2605 Stickman Video Director (2D storytelling) + Explainer Video (100 pure-code 3D & motion styles).",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "duykhanhit/stickman-video-studio",
@@ -1862,7 +1886,7 @@
       "pushed_at": "2026-12-01",
       "topics": [],
       "description": "",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "luckeyfaraday/athena-loops",
@@ -1886,31 +1910,7 @@
         "anthropic"
       ],
       "description": "MIT-licensed, backend-agnostic AI agent orchestration loop in Python: orchestrator\u2192worker\u2192reviewer as a deterministic harness. Drive coding-agent backends through an MCP server + CLI.",
-      "verified_date": "2026-12-21"
-    },
-    {
-      "id": "bungrahman/muse-video-skills",
-      "repo": "bungrahman/muse-video-skills",
-      "categories": [
-        "stick_figure_styles"
-      ],
-      "url": "https://github.com/bungrahman/muse-video-skills",
-      "raw_readme_url": "https://raw.githubusercontent.com/bungrahman/muse-video-skills/master/README.md",
-      "stars": 62,
-      "forks": 13,
-      "language": "",
-      "spdx_id": "MIT",
-      "pushed_at": "2026-12-21",
-      "topics": [
-        "ai-agents",
-        "canvas",
-        "motion-graphics",
-        "muse",
-        "remotion",
-        "short-video"
-      ],
-      "description": "Production skills for Muse to make vertical short-form videos end-to-end: Roblox-style 3D, stickman line art, Remotion motion graphics, Onthel 3D, living-world overlay, presenter replacement, and colo",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "protonspy/harness-for-rea",
@@ -1934,7 +1934,7 @@
         "decompiler"
       ],
       "description": "Desktop app and terminal UI for deep analysis of software you own: an orchestrator plans, a sandboxed Claude Code specialist reverse engineers in Docker, with REA and Cheat Engine over MCP.",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "i-amraj/free_stick_man_video_skill",
@@ -1944,14 +1944,14 @@
       ],
       "url": "https://github.com/i-amraj/free_stick_man_video_skill",
       "raw_readme_url": "https://raw.githubusercontent.com/i-amraj/free_stick_man_video_skill/main/README.md",
-      "stars": 35,
-      "forks": 7,
+      "stars": 38,
+      "forks": 8,
       "language": "HTML",
       "spdx_id": "UNKNOWN",
       "pushed_at": "2026-11-10",
       "topics": [],
       "description": "Free Stickman 2D Animation & Video Production Skills: Forward Kinematics rig, ~35 SVG props, procedural backgrounds, GSAP continuous motion, and full production pipeline.",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     },
     {
       "id": "dsauce/stickman-kino",
@@ -1975,7 +1975,7 @@
         "explainer-video"
       ],
       "description": "Stickman films, directed by your coding agent, rendered as code. No video-generation model, no video API, renders locally.",
-      "verified_date": "2026-12-21"
+      "verified_date": "2026-12-22"
     }
   ]
 }
