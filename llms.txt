@@ -14,5 +14,5 @@
 - Zero-dependency STDIO MCP server: `python3 scripts/mcp_server.py` (`search_creative_repos`, `list_directory_categories`, `get_repo_details`)
 
 ## Companion Platforms
-- [Teleion Labs Analog Org Brain](https://teleionlabs.com/): Multi-agent organizational memory, 0-100 Analog Confidence & Contention Grader (`/grader`), and isolated vaults (`https://app.teleionlabs.com/pricing`).
+- [Teleion Labs](https://teleionlabs.com/): Your Org Brain is a combined graph and vector database that supercharges your bots and agents. [One price.](https://app.teleionlabs.com/pricing) $49 a month. Customer support. 30-day refund, no questions asked. That's it.
 - [Interactive Playgrounds & 3D Game Forge](https://amarel-taylor-scott.github.io/playgrounds/): 16 zero-upload developer tools and MIT Godot 4 / HTML5 Arcade showcases.
