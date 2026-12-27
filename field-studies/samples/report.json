@@ -1,0 +1,1038 @@
+[
+  {
+    "id": "master",
+    "recipe": {
+      "version": 1,
+      "seed": 17,
+      "density": 52,
+      "variation": 55,
+      "tolerance": 0.4,
+      "linked": true
+    },
+    "stages": {
+      "relief": {
+        "levels": 24,
+        "contours": 71,
+        "peaks": 4,
+        "samples": 216,
+        "bytes": 234641,
+        "sha256": "867f8fb4121d577d7e5c1fb6bdee4417c3b7342ffcb0bc74b932893d9c90902a"
+      },
+      "glass": {
+        "triangles": 964,
+        "sites": 519,
+        "imported": 170,
+        "bytes": 57297,
+        "sha256": "c216c6388d09ab62169204368d8747ee9bd4ae2a4a4aaf9f87460409feb78a0a"
+      },
+      "tide": {
+        "lines": 87,
+        "input": 78387,
+        "output": 3397,
+        "removedPct": 95.67,
+        "maxError": 0.399825,
+        "bytes": 40065,
+        "sha256": "49d0063091cdc5ef74b9906c2a850050cb2aff979b3e40ad0b477ab5af850d8b"
+      }
+    }
+  },
+  {
+    "id": "loose",
+    "recipe": {
+      "version": 1,
+      "seed": 17,
+      "density": 52,
+      "variation": 55,
+      "tolerance": 0.4,
+      "linked": false
+    },
+    "stages": {
+      "relief": {
+        "levels": 24,
+        "contours": 71,
+        "peaks": 4,
+        "samples": 216,
+        "bytes": 234641,
+        "sha256": "867f8fb4121d577d7e5c1fb6bdee4417c3b7342ffcb0bc74b932893d9c90902a"
+      },
+      "glass": {
+        "triangles": 692,
+        "sites": 383,
+        "imported": 0,
+        "bytes": 42351,
+        "sha256": "453ec96eea52f0f662dc62b4a309942c1e4fbb114b86ad6a50f43314cd69faf7"
+      },
+      "tide": {
+        "lines": 87,
+        "input": 78387,
+        "output": 3222,
+        "removedPct": 95.89,
+        "maxError": 0.399962,
+        "bytes": 38228,
+        "sha256": "d01f86d72aea7482a74a36bf06af640cc3dd33625483d30b284e1c779c23fe2e"
+      }
+    }
+  },
+  {
+    "id": "raw",
+    "recipe": {
+      "version": 1,
+      "seed": 17,
+      "density": 52,
+      "variation": 55,
+      "tolerance": 0,
+      "linked": true
+    },
+    "stages": {
+      "relief": {
+        "levels": 24,
+        "contours": 71,
+        "peaks": 4,
+        "samples": 216,
+        "bytes": 234641,
+        "sha256": "867f8fb4121d577d7e5c1fb6bdee4417c3b7342ffcb0bc74b932893d9c90902a"
+      },
+      "glass": {
+        "triangles": 964,
+        "sites": 519,
+        "imported": 170,
+        "bytes": 57297,
+        "sha256": "c216c6388d09ab62169204368d8747ee9bd4ae2a4a4aaf9f87460409feb78a0a"
+      },
+      "tide": {
+        "lines": 87,
+        "input": 78387,
+        "output": 78387,
+        "removedPct": 0,
+        "maxError": 0,
+        "bytes": 849963,
+        "sha256": "f0d2796a0ce7bd00a490855513aa29e1d376f76d61930e247ae113b15d6f9325"
+      }
+    }
+  },
+  {
+    "id": "coarse",
+    "recipe": {
+      "version": 1,
+      "seed": 17,
+      "density": 52,
+      "variation": 55,
+      "tolerance": 1.5,
+      "linked": true
+    },
+    "stages": {
+      "relief": {
+        "levels": 24,
+        "contours": 71,
+        "peaks": 4,
+        "samples": 216,
+        "bytes": 234641,
+        "sha256": "867f8fb4121d577d7e5c1fb6bdee4417c3b7342ffcb0bc74b932893d9c90902a"
+      },
+      "glass": {
+        "triangles": 964,
+        "sites": 519,
+        "imported": 170,
+        "bytes": 57297,
+        "sha256": "c216c6388d09ab62169204368d8747ee9bd4ae2a4a4aaf9f87460409feb78a0a"
+      },
+      "tide": {
+        "lines": 87,
+        "input": 78387,
+        "output": 1587,
+        "removedPct": 97.98,
+        "maxError": 1.497091,
+        "bytes": 20515,
+        "sha256": "29f917971eaa2e52ba6eade5694143aced133095467920453d510f8a9dcc369a"
+      }
+    }
+  },
+  {
+    "id": "fine",
+    "recipe": {
+      "version": 1,
+      "seed": 17,
+      "density": 52,
+      "variation": 55,
+      "tolerance": 0.12,
+      "linked": true
+    },
+    "stages": {
+      "relief": {
+        "levels": 24,
+        "contours": 71,
+        "peaks": 4,
+        "samples": 216,
+        "bytes": 234641,
+        "sha256": "867f8fb4121d577d7e5c1fb6bdee4417c3b7342ffcb0bc74b932893d9c90902a"
+      },
+      "glass": {
+        "triangles": 964,
+        "sites": 519,
+        "imported": 170,
+        "bytes": 57297,
+        "sha256": "c216c6388d09ab62169204368d8747ee9bd4ae2a4a4aaf9f87460409feb78a0a"
+      },
+      "tide": {
+        "lines": 87,
+        "input": 78387,
+        "output": 6480,
+        "removedPct": 91.73,
+        "maxError": 0.119983,
+        "bytes": 73302,
+        "sha256": "531fabf34e0762eed4780d6c6542eb7bac81b28d3a3c4155d4a646689af413fd"
+      }
+    }
+  },
+  {
+    "id": "sparse",
+    "recipe": {
+      "version": 1,
+      "seed": 17,
+      "density": 1,
+      "variation": 55,
+      "tolerance": 0.4,
+      "linked": true
+    },
+    "stages": {
+      "relief": {
+        "levels": 12,
+        "contours": 34,
+        "peaks": 4,
+        "samples": 54,
+        "bytes": 120293,
+        "sha256": "c5f067287642098966046db1760f76069116934c51659da92e409c2e0c7a5d74"
+      },
+      "glass": {
+        "triangles": 512,
+        "sites": 283,
+        "imported": 32,
+        "bytes": 30478,
+        "sha256": "08757fe1b0c0b1dffadf5895ef388d23c0af07a8b3faf4fdc3964ccba8b033ba"
+      },
+      "tide": {
+        "lines": 39,
+        "input": 35139,
+        "output": 1458,
+        "removedPct": 95.85,
+        "maxError": 0.399789,
+        "bytes": 17385,
+        "sha256": "7a21b9e5920770357d93538b6fd9e110d8d168a38e6b53fb1ac1da68a940f0cb"
+      }
+    }
+  },
+  {
+    "id": "dense",
+    "recipe": {
+      "version": 1,
+      "seed": 17,
+      "density": 100,
+      "variation": 55,
+      "tolerance": 0.4,
+      "linked": true
+    },
+    "stages": {
+      "relief": {
+        "levels": 36,
+        "contours": 106,
+        "peaks": 4,
+        "samples": 486,
+        "bytes": 349292,
+        "sha256": "5c0aa1d48fbfd7725ebd8ea9ecfce9d759a7033e5750494e5437eb6c6f04430e"
+      },
+      "glass": {
+        "triangles": 1951,
+        "sites": 1035,
+        "imported": 377,
+        "bytes": 115912,
+        "sha256": "251904cc9ef61602c50464a253c753d1d971705222d6eea419aabdbac1362b8a"
+      },
+      "tide": {
+        "lines": 132,
+        "input": 118932,
+        "output": 5625,
+        "removedPct": 95.27,
+        "maxError": 0.399978,
+        "bytes": 65766,
+        "sha256": "abad1ae90c0bd630b601ddbd49964bebec0b042799df2c4a427a0964c2c5f459"
+      }
+    }
+  },
+  {
+    "id": "rough",
+    "recipe": {
+      "version": 1,
+      "seed": 17,
+      "density": 52,
+      "variation": 100,
+      "tolerance": 0.4,
+      "linked": true
+    },
+    "stages": {
+      "relief": {
+        "levels": 24,
+        "contours": 112,
+        "peaks": 5,
+        "samples": 216,
+        "bytes": 275599,
+        "sha256": "bf2708421ef56b1a7dfe5570b95bb94ebdd99999110078403a9848bdb4729dea"
+      },
+      "glass": {
+        "triangles": 952,
+        "sites": 513,
+        "imported": 170,
+        "bytes": 56524,
+        "sha256": "018483b1c9154b97d8bda0a3376b8a27c92daa40ac7bffb875c5436ea4bdc044"
+      },
+      "tide": {
+        "lines": 87,
+        "input": 78387,
+        "output": 4037,
+        "removedPct": 94.85,
+        "maxError": 0.399997,
+        "bytes": 46834,
+        "sha256": "9a23c4dd229e726438869f351fb7de1febe91e7063d81b3f1b4cf67571ffb4ac"
+      }
+    }
+  },
+  {
+    "id": "smooth",
+    "recipe": {
+      "version": 1,
+      "seed": 17,
+      "density": 52,
+      "variation": 1,
+      "tolerance": 0.4,
+      "linked": true
+    },
+    "stages": {
+      "relief": {
+        "levels": 24,
+        "contours": 44,
+        "peaks": 2,
+        "samples": 216,
+        "bytes": 202491,
+        "sha256": "40b743f626bbd6cda13de4c8441a2fdfb39bd00fef50b1ac99d504214ebae66a"
+      },
+      "glass": {
+        "triangles": 951,
+        "sites": 512,
+        "imported": 163,
+        "bytes": 56652,
+        "sha256": "a38c1dc761f7f754e7e1a12d47066fd225e974b2b79e2af6b924f29272d04dc0"
+      },
+      "tide": {
+        "lines": 87,
+        "input": 78387,
+        "output": 2817,
+        "removedPct": 96.41,
+        "maxError": 0.399996,
+        "bytes": 33819,
+        "sha256": "943d8d971e956a347ded76c5265e62e12a4c806d0cf2831bec27d73ffe771ace"
+      }
+    }
+  },
+  {
+    "id": "other",
+    "recipe": {
+      "version": 1,
+      "seed": 42,
+      "density": 52,
+      "variation": 55,
+      "tolerance": 0.4,
+      "linked": true
+    },
+    "stages": {
+      "relief": {
+        "levels": 24,
+        "contours": 69,
+        "peaks": 4,
+        "samples": 216,
+        "bytes": 211132,
+        "sha256": "a0bd9b3467ed06c80622103073030100d7b347f707b2a21f79575463cbf34d4a"
+      },
+      "glass": {
+        "triangles": 984,
+        "sites": 529,
+        "imported": 171,
+        "bytes": 58630,
+        "sha256": "c3a236b4f9e0b465fbfee4fe5343f8d27d6885a0696fbbb22729fe60ffc7683b"
+      },
+      "tide": {
+        "lines": 87,
+        "input": 78387,
+        "output": 3411,
+        "removedPct": 95.65,
+        "maxError": 0.39982,
+        "bytes": 40163,
+        "sha256": "b2b160a1eaf363836c1f552c1527b74359a801a515827f3961a52c1bbe5e96ff"
+      }
+    }
+  },
+  {
+    "id": "minimum",
+    "recipe": {
+      "version": 1,
+      "seed": 0,
+      "density": 1,
+      "variation": 1,
+      "tolerance": 0.4,
+      "linked": true
+    },
+    "stages": {
+      "relief": {
+        "levels": 12,
+        "contours": 19,
+        "peaks": 3,
+        "samples": 54,
+        "bytes": 90307,
+        "sha256": "7d973a5c06e7bc22403330b839e65710f6d2fccfcc8751775f9e935502780eb8"
+      },
+      "glass": {
+        "triangles": 495,
+        "sites": 276,
+        "imported": 34,
+        "bytes": 29413,
+        "sha256": "d0bec2b2a7dd63e1e7ae92c04f2404a1c56e2273db065299000d79757d20debd"
+      },
+      "tide": {
+        "lines": 39,
+        "input": 35139,
+        "output": 1351,
+        "removedPct": 96.16,
+        "maxError": 0.399071,
+        "bytes": 16187,
+        "sha256": "ec013c85852bde4ccb086f5028f4de8ba291485a7297b45a3ad435d34d9514c1"
+      }
+    }
+  },
+  {
+    "id": "maximum",
+    "recipe": {
+      "version": 1,
+      "seed": 99999,
+      "density": 100,
+      "variation": 100,
+      "tolerance": 0.4,
+      "linked": true
+    },
+    "stages": {
+      "relief": {
+        "levels": 36,
+        "contours": 185,
+        "peaks": 6,
+        "samples": 486,
+        "bytes": 376648,
+        "sha256": "935db86944f3aaf791fb84ed9636c574058bc680137481f87f263d0a6a7f3d9b"
+      },
+      "glass": {
+        "triangles": 1944,
+        "sites": 1031,
+        "imported": 371,
+        "bytes": 116475,
+        "sha256": "8991fcf5381ec96d88a9ffeb38ac3874d0c98cc2bd9772218bfa55234e4e4a05"
+      },
+      "tide": {
+        "lines": 132,
+        "input": 118932,
+        "output": 6091,
+        "removedPct": 94.88,
+        "maxError": 0.399973,
+        "bytes": 70665,
+        "sha256": "7e156d7d817ec9da2b145303441f4130e0fa64aa39eaec5dd617ce0400d263c7"
+      }
+    }
+  },
+  {
+    "id": "trial-0",
+    "recipe": {
+      "version": 1,
+      "seed": 101,
+      "density": 18,
+      "variation": 96,
+      "tolerance": 0.4,
+      "linked": true
+    },
+    "stages": {
+      "relief": {
+        "levels": 16,
+        "contours": 65,
+        "peaks": 6,
+        "samples": 96,
+        "bytes": 164866,
+        "sha256": "2dc1beb6283fd233f5a3c22e21572ae9bc83a537c1a2599fddca172c32a66714"
+      },
+      "glass": {
+        "triangles": 601,
+        "sites": 330,
+        "imported": 64,
+        "bytes": 36195,
+        "sha256": "b8ffe89031fe58bd52013d748e4218c7516c3f2a3623f5a1a94a989fa8353168"
+      },
+      "tide": {
+        "lines": 55,
+        "input": 49555,
+        "output": 2250,
+        "removedPct": 95.46,
+        "maxError": 0.399496,
+        "bytes": 26534,
+        "sha256": "9e1d3b9463f8080e19433d82b1a738db8271d3d65f1e85f8e7e91ac9dee2bd09"
+      }
+    }
+  },
+  {
+    "id": "trial-1",
+    "recipe": {
+      "version": 1,
+      "seed": 250,
+      "density": 23,
+      "variation": 91,
+      "tolerance": 0.4,
+      "linked": true
+    },
+    "stages": {
+      "relief": {
+        "levels": 17,
+        "contours": 76,
+        "peaks": 6,
+        "samples": 96,
+        "bytes": 182377,
+        "sha256": "a87f3fa74ce4030bc84c5d2359b291c72609182ae689666f7aa2be5d07856f41"
+      },
+      "glass": {
+        "triangles": 650,
+        "sites": 356,
+        "imported": 71,
+        "bytes": 38267,
+        "sha256": "1cd795c136287840a00fadcffb603ade8f2b7b5be0439a86770311a7ba701d0f"
+      },
+      "tide": {
+        "lines": 60,
+        "input": 54060,
+        "output": 2448,
+        "removedPct": 95.47,
+        "maxError": 0.399503,
+        "bytes": 28801,
+        "sha256": "64fbe2b57dd9146c7e44ea082b778b2ad1741217d605417028a33fccaf480a37"
+      }
+    }
+  },
+  {
+    "id": "trial-2",
+    "recipe": {
+      "version": 1,
+      "seed": 399,
+      "density": 28,
+      "variation": 86,
+      "tolerance": 0.4,
+      "linked": true
+    },
+    "stages": {
+      "relief": {
+        "levels": 19,
+        "contours": 73,
+        "peaks": 6,
+        "samples": 150,
+        "bytes": 215943,
+        "sha256": "f31e500b608745b1ceb579863a37cdfde1b382d6467b433a07df41a9c7b62c7a"
+      },
+      "glass": {
+        "triangles": 703,
+        "sites": 384,
+        "imported": 107,
+        "bytes": 41791,
+        "sha256": "59613fa7d6a1ad2a77a35baa2296eb43987c33e042d25edc7b1372b2a8922ca5"
+      },
+      "tide": {
+        "lines": 64,
+        "input": 57664,
+        "output": 2863,
+        "removedPct": 95.04,
+        "maxError": 0.399913,
+        "bytes": 33431,
+        "sha256": "79b483cbbcb15ba54c74a6f27999fc63608856542661ef60786d88e073b503c1"
+      }
+    }
+  },
+  {
+    "id": "trial-3",
+    "recipe": {
+      "version": 1,
+      "seed": 548,
+      "density": 33,
+      "variation": 81,
+      "tolerance": 0.4,
+      "linked": true
+    },
+    "stages": {
+      "relief": {
+        "levels": 20,
+        "contours": 95,
+        "peaks": 7,
+        "samples": 150,
+        "bytes": 214001,
+        "sha256": "b1f42b97826f0b97491a5335331fa525db0d34f390565ad834e307cac8337489"
+      },
+      "glass": {
+        "triangles": 747,
+        "sites": 407,
+        "imported": 102,
+        "bytes": 44689,
+        "sha256": "6b9fccc7a39d48572085c58ffb0ad9850b790c553a4bda80cce3078bbf759bc7"
+      },
+      "tide": {
+        "lines": 69,
+        "input": 62169,
+        "output": 3022,
+        "removedPct": 95.14,
+        "maxError": 0.39994,
+        "bytes": 35284,
+        "sha256": "e38b784ffb89e522748c03e1a7e7dbf9e6ad56ed1550c50fb1205ffb96a90374"
+      }
+    }
+  },
+  {
+    "id": "trial-4",
+    "recipe": {
+      "version": 1,
+      "seed": 697,
+      "density": 38,
+      "variation": 76,
+      "tolerance": 0.4,
+      "linked": true
+    },
+    "stages": {
+      "relief": {
+        "levels": 21,
+        "contours": 85,
+        "peaks": 6,
+        "samples": 150,
+        "bytes": 214816,
+        "sha256": "95c0ad7e15efadf661f348419c7580b8fc69e3554305eab43e1f76c71c5c030c"
+      },
+      "glass": {
+        "triangles": 800,
+        "sites": 434,
+        "imported": 111,
+        "bytes": 46679,
+        "sha256": "6607e8921fc3ceac6f14f2ae7247630ad785252db29d5dd5774972c3fc6d9785"
+      },
+      "tide": {
+        "lines": 74,
+        "input": 66674,
+        "output": 3111,
+        "removedPct": 95.33,
+        "maxError": 0.399923,
+        "bytes": 36522,
+        "sha256": "537eff4c9cf6fef1aae9e58818937260d238a324bcc3f43fd4e6943e9ce0d4bb"
+      }
+    }
+  },
+  {
+    "id": "trial-5",
+    "recipe": {
+      "version": 1,
+      "seed": 846,
+      "density": 43,
+      "variation": 71,
+      "tolerance": 0.4,
+      "linked": true
+    },
+    "stages": {
+      "relief": {
+        "levels": 22,
+        "contours": 55,
+        "peaks": 7,
+        "samples": 216,
+        "bytes": 212524,
+        "sha256": "d84b9b5b433585e305288141ed8d6e8164c218346efdc5c4a3711f957cb08f88"
+      },
+      "glass": {
+        "triangles": 913,
+        "sites": 492,
+        "imported": 164,
+        "bytes": 54041,
+        "sha256": "f5bf7d1b9fe5c996aecc9d4a82051cf1be8c8635ed22233b39f23fb0bdb36ff1"
+      },
+      "tide": {
+        "lines": 78,
+        "input": 70278,
+        "output": 3011,
+        "removedPct": 95.72,
+        "maxError": 0.399993,
+        "bytes": 35472,
+        "sha256": "1ee5c324eef1b03ac8d7edf363267ddd2e80495fb662ad09403bf3a0715dfaaa"
+      }
+    }
+  },
+  {
+    "id": "trial-6",
+    "recipe": {
+      "version": 1,
+      "seed": 995,
+      "density": 48,
+      "variation": 66,
+      "tolerance": 0.4,
+      "linked": true
+    },
+    "stages": {
+      "relief": {
+        "levels": 23,
+        "contours": 72,
+        "peaks": 8,
+        "samples": 216,
+        "bytes": 235070,
+        "sha256": "688cbcd18071578eb8597c214cffbd0adff6c8f930cd9d954f5dd91e06b12322"
+      },
+      "glass": {
+        "triangles": 900,
+        "sites": 486,
+        "imported": 153,
+        "bytes": 53792,
+        "sha256": "01afe3425a43904cc51517880cbdda1d5ea9e3b549d0c9c10773e31d5b252171"
+      },
+      "tide": {
+        "lines": 83,
+        "input": 74783,
+        "output": 3409,
+        "removedPct": 95.44,
+        "maxError": 0.399951,
+        "bytes": 39931,
+        "sha256": "f3eb394e7eb36fd00197b046cd0a18b6a4c4fed81754a7929cbab59337b03d16"
+      }
+    }
+  },
+  {
+    "id": "trial-7",
+    "recipe": {
+      "version": 1,
+      "seed": 1144,
+      "density": 53,
+      "variation": 61,
+      "tolerance": 0.4,
+      "linked": true
+    },
+    "stages": {
+      "relief": {
+        "levels": 25,
+        "contours": 74,
+        "peaks": 7,
+        "samples": 216,
+        "bytes": 244522,
+        "sha256": "5651e10c49d32ad046ceb7fcf1a3ba8d04531ea66c53fd9b2b02c72111ad2a94"
+      },
+      "glass": {
+        "triangles": 993,
+        "sites": 536,
+        "imported": 167,
+        "bytes": 59846,
+        "sha256": "203ebc0ade7511500a086d359d027cc4fe8cfb158d024b0b449a481c482153a1"
+      },
+      "tide": {
+        "lines": 88,
+        "input": 79288,
+        "output": 3754,
+        "removedPct": 95.27,
+        "maxError": 0.399959,
+        "bytes": 43871,
+        "sha256": "09d1d9af4348c24264ffe0de70823f3a901de97ce5c5802f319dba327ed4ab47"
+      }
+    }
+  },
+  {
+    "id": "trial-8",
+    "recipe": {
+      "version": 1,
+      "seed": 1293,
+      "density": 58,
+      "variation": 56,
+      "tolerance": 0.4,
+      "linked": true
+    },
+    "stages": {
+      "relief": {
+        "levels": 26,
+        "contours": 73,
+        "peaks": 2,
+        "samples": 216,
+        "bytes": 240670,
+        "sha256": "7919bc78e5793347ecfff356c95b8baac6db50b081cc09778e0cbfc46bf63631"
+      },
+      "glass": {
+        "triangles": 1037,
+        "sites": 557,
+        "imported": 170,
+        "bytes": 61914,
+        "sha256": "c532554c38031282ecb4bb2ca0a33f492836b89e634ed930e752fcf3cb630db8"
+      },
+      "tide": {
+        "lines": 93,
+        "input": 83793,
+        "output": 3931,
+        "removedPct": 95.31,
+        "maxError": 0.399983,
+        "bytes": 45915,
+        "sha256": "0d0b519bea2c8c84f7342644e057a7586cfd290ed2fabe3748b3265983e24d81"
+      }
+    }
+  },
+  {
+    "id": "trial-9",
+    "recipe": {
+      "version": 1,
+      "seed": 1442,
+      "density": 63,
+      "variation": 51,
+      "tolerance": 0.4,
+      "linked": true
+    },
+    "stages": {
+      "relief": {
+        "levels": 27,
+        "contours": 70,
+        "peaks": 3,
+        "samples": 294,
+        "bytes": 239464,
+        "sha256": "53adc16c99f6379e6d74afba963c383fb3d83fed0d4bfcac031fdad73a1950c4"
+      },
+      "glass": {
+        "triangles": 1167,
+        "sites": 623,
+        "imported": 225,
+        "bytes": 67664,
+        "sha256": "27a1c2ea561832b63e8a5e2a8cd8e8ca69833d5d9fe5865b4f52b42d5267e46b"
+      },
+      "tide": {
+        "lines": 97,
+        "input": 87397,
+        "output": 3716,
+        "removedPct": 95.75,
+        "maxError": 0.399648,
+        "bytes": 43825,
+        "sha256": "808f2e48f4ddad31a0a5f17655cffd2f8d4ed743384f13a0680ca2c332c20cfb"
+      }
+    }
+  },
+  {
+    "id": "trial-10",
+    "recipe": {
+      "version": 1,
+      "seed": 1591,
+      "density": 68,
+      "variation": 46,
+      "tolerance": 0.4,
+      "linked": true
+    },
+    "stages": {
+      "relief": {
+        "levels": 28,
+        "contours": 56,
+        "peaks": 4,
+        "samples": 294,
+        "bytes": 225125,
+        "sha256": "25c9243567dbcfe0b01b3d740d6c22b0c99dbe07ad11b83ffb4a448db697ecd0"
+      },
+      "glass": {
+        "triangles": 1179,
+        "sites": 632,
+        "imported": 237,
+        "bytes": 70352,
+        "sha256": "f69dbe531c7047b606aeba0efcbcaa99d6c590f6fc5c0e4a8c91dca693c527f8"
+      },
+      "tide": {
+        "lines": 102,
+        "input": 91902,
+        "output": 4198,
+        "removedPct": 95.43,
+        "maxError": 0.399776,
+        "bytes": 49288,
+        "sha256": "27e71895a5dd3e1e3c4e999e1663fb50bac5167642355d564b87e3bf15e569e9"
+      }
+    }
+  },
+  {
+    "id": "trial-11",
+    "recipe": {
+      "version": 1,
+      "seed": 1740,
+      "density": 73,
+      "variation": 41,
+      "tolerance": 0.4,
+      "linked": true
+    },
+    "stages": {
+      "relief": {
+        "levels": 29,
+        "contours": 70,
+        "peaks": 2,
+        "samples": 294,
+        "bytes": 236934,
+        "sha256": "1c27fd1367c76ce407a1fb6a0b3cbfcdb1dc1e78d250766196efb495d0ed9a9b"
+      },
+      "glass": {
+        "triangles": 1236,
+        "sites": 662,
+        "imported": 224,
+        "bytes": 73951,
+        "sha256": "5bd831f8df9bcf8e4ca1d0134185182d8c055e21579ec7bea104a375927f0547"
+      },
+      "tide": {
+        "lines": 107,
+        "input": 96407,
+        "output": 4086,
+        "removedPct": 95.76,
+        "maxError": 0.399947,
+        "bytes": 48254,
+        "sha256": "0f45ae0e459232abe4e57cf98f07a99096d29f3f1fa6a6f22dac017d07b3c91c"
+      }
+    }
+  },
+  {
+    "id": "trial-12",
+    "recipe": {
+      "version": 1,
+      "seed": 1889,
+      "density": 78,
+      "variation": 36,
+      "tolerance": 0.4,
+      "linked": true
+    },
+    "stages": {
+      "relief": {
+        "levels": 31,
+        "contours": 73,
+        "peaks": 4,
+        "samples": 384,
+        "bytes": 256383,
+        "sha256": "3a0a080dea41b7e33f86a705af091790adf6fbe8a2b1ebe11768564b342dc06b"
+      },
+      "glass": {
+        "triangles": 1403,
+        "sites": 749,
+        "imported": 296,
+        "bytes": 82238,
+        "sha256": "e01d8d0a370b50162121427dde404a00e304b7e97f5cd84e9adeccefb282a78a"
+      },
+      "tide": {
+        "lines": 111,
+        "input": 100011,
+        "output": 4145,
+        "removedPct": 95.86,
+        "maxError": 0.399745,
+        "bytes": 48978,
+        "sha256": "eadbb73ee4591688b3d31feb73a9cd7f66bcb23ee0808dad723c669ae6778039"
+      }
+    }
+  },
+  {
+    "id": "trial-13",
+    "recipe": {
+      "version": 1,
+      "seed": 2038,
+      "density": 83,
+      "variation": 31,
+      "tolerance": 0.4,
+      "linked": true
+    },
+    "stages": {
+      "relief": {
+        "levels": 32,
+        "contours": 83,
+        "peaks": 4,
+        "samples": 384,
+        "bytes": 284870,
+        "sha256": "f50b5398da66699779a452fb7e22d4c5faef1d58b0e875275a88f6f455f59175"
+      },
+      "glass": {
+        "triangles": 1460,
+        "sites": 780,
+        "imported": 289,
+        "bytes": 85597,
+        "sha256": "d102ebf8c147dcc2a0fefa6d2d862f70a8d346d2d41c21a0ba14c56d27bfb325"
+      },
+      "tide": {
+        "lines": 116,
+        "input": 104516,
+        "output": 4443,
+        "removedPct": 95.75,
+        "maxError": 0.399986,
+        "bytes": 52526,
+        "sha256": "0a2427a45355cfda7f1763e61c0936a9432cb61571cc168a9c52aee1b921d925"
+      }
+    }
+  },
+  {
+    "id": "trial-14",
+    "recipe": {
+      "version": 1,
+      "seed": 2187,
+      "density": 88,
+      "variation": 26,
+      "tolerance": 0.4,
+      "linked": true
+    },
+    "stages": {
+      "relief": {
+        "levels": 33,
+        "contours": 65,
+        "peaks": 3,
+        "samples": 384,
+        "bytes": 271469,
+        "sha256": "62a4cf5c6c90a11e6511a060a09d56eeee34366606c39f6cf6de3566faaaba80"
+      },
+      "glass": {
+        "triangles": 1551,
+        "sites": 827,
+        "imported": 295,
+        "bytes": 90352,
+        "sha256": "5fe45f0f1a728a7646076ffc61f69a3fc03e3a851e7676627fb758294203e1e1"
+      },
+      "tide": {
+        "lines": 121,
+        "input": 109021,
+        "output": 4412,
+        "removedPct": 95.95,
+        "maxError": 0.39955,
+        "bytes": 52322,
+        "sha256": "9973b8bb0eb893c967aba5b2b00150201899690092cc0ed33643c62553f1df14"
+      }
+    }
+  },
+  {
+    "id": "trial-15",
+    "recipe": {
+      "version": 1,
+      "seed": 2336,
+      "density": 93,
+      "variation": 21,
+      "tolerance": 0.4,
+      "linked": true
+    },
+    "stages": {
+      "relief": {
+        "levels": 34,
+        "contours": 62,
+        "peaks": 2,
+        "samples": 486,
+        "bytes": 302819,
+        "sha256": "0f60d803f9a308b8bc764a70a7fff04c20a6b4a0fded1b5d335dd54a068287c1"
+      },
+      "glass": {
+        "triangles": 1821,
+        "sites": 966,
+        "imported": 376,
+        "bytes": 108536,
+        "sha256": "7b6510d6fb8ae02f2249e743b2c46eb47addee7cb1d0ed9e33e7886a4dee8708"
+      },
+      "tide": {
+        "lines": 125,
+        "input": 112625,
+        "output": 4342,
+        "removedPct": 96.14,
+        "maxError": 0.3999,
+        "bytes": 51722,
+        "sha256": "b3a2ffd904a5b0288af9179e5a197f718a10be7fdbcf8e4059f47403ee4a8d0c"
+      }
+    }
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "seed": 42,
+  "density": 52,
+  "variation": 55,
+  "tolerance": 0.4,
+  "linked": true
+}

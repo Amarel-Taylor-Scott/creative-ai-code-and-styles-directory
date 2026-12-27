@@ -1,0 +1,26 @@
+[
+  {
+    "name": "FastNoiseLite",
+    "upstream": "https://github.com/Auburn/FastNoiseLite.git",
+    "revision": "785f37a9ad76e283586a379675085f2063ae03f7",
+    "local": "008f86d26f791b84217eb8f9694bdfd9e233d164",
+    "branch": "teleion",
+    "patch": "patches/FastNoiseLite.patch"
+  },
+  {
+    "name": "delaunator",
+    "upstream": "https://github.com/mapbox/delaunator.git",
+    "revision": "282a39ad4b10d863782c7bd072215c3d273b3873",
+    "local": "6a44eef89f3d09ebfe41b5a6420613ff92e21d90",
+    "branch": "teleion",
+    "patch": "patches/delaunator.patch"
+  },
+  {
+    "name": "simplify-js",
+    "upstream": "https://github.com/mourner/simplify-js.git",
+    "revision": "0777f8ac6f81b15239a4dc80b6d83f956b1b7110",
+    "local": "f3385697021ac0506246df0850d9e14fe7bc9212",
+    "branch": "teleion",
+    "patch": "patches/simplify-js.patch"
+  }
+]

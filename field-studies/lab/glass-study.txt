@@ -1,0 +1,28 @@
+Glass • contour sites to an aqueduct mosaic
+Independent drawing experiment, 27 December 2026
+Delaunator drawing adapter
+
+The drawing uses a 960 by 640 view, seed 17, density 52 and variation 55. The input is a list of 216 coordinate pairs from the contour drawing. Sites for arches, ridges and a sun define the scene first. Nearby terrain points are skipped to preserve those details. A ridge height limit keeps a band of sky near the sun.
+
+With no incoming sites the design had 692 panels. Accepting 170 incoming sites led to 519 sites after filling the gaps and 964 triangular panels. Averaging each triangle’s three x and y values gives its center. A sample of 500 centers forms the input for the pen drawing.
+
+First five center coordinates in drawing units
+ 489.47    315.37
+ 500.73    302.17
+ 498.80    330.97
+ 517.07    328.17
+ 470.53    315.37
+
+Spatial density preview, top left origin. Symbols from light to dense are dot, dash, plus, star and hash.
++---+--++----+-.+#-.-------.---+
+-+.+....++--*.--++-+++.-.+-.-.-.
+--.-.-----*.--..-*+++-+---..--+-
+-.+.-+-----.++-.-.+-+---.++-+-.-
+-+.++-+*-.+.*-+.+---.*---+-.+-+-
+---.*-+++-+++.***.#+-*.*+**..*++
+-.-*-.-.+#-+-+--+--++-+.-.+*#.--
++--+--+--+-----+-++#+.+.-+--*-*-
++-+---.--.--#-+--.+##*---.-..*++
+-.----*.-++*+.++.-.++**+.-+-+.-+
+.++-+-.+..+.-.+.*..+*-*+-+-.--.*
+--+.-*.-+------+*-++--.+-.--+++*

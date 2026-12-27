@@ -1,0 +1,294 @@
+diff --git a/teleion/README.md b/teleion/README.md
+new file mode 100644
+index 0000000..c144921
+--- /dev/null
++++ b/teleion/README.md
+@@ -0,0 +1,58 @@
++# Teleion relief study
++
++Generate an original, self-contained, 960 × 640 SVG contour map with corresponding
++2D sample sites. The adapter imports the upstream MIT-licensed JavaScript
++distribution in this checkout. No npm packages, build process or network access
++are needed. The original noise library is unchanged.
++
++## Run
++
++From the FastNoiseLite repository root, use Node 22 or later. The renderer writes
++SVG to standard output and numeric metrics to standard error.
++
++```sh
++node teleion/render.mjs > relief.svg
++node teleion/render.mjs 42 50 50 > ridge.svg
++node --test teleion/bit.test.mjs
++```
++
++Inside a browser bundle or a Node ES module, import the generator directly.
++
++```js
++import { generate } from './teleion/bit.mjs';
++const { svg, metrics, fields } = generate({ seed: 17, density: 52, variation: 55 });
++```
++
++## Adjust the drawing
++
++| Integer control | Default | Effect |
++| --- | --- | --- |
++| seed (0–99999) | 17 | Sets both the base noise and the displacement field. |
++| density (1–100) | 52 | Controls 12–36 contour levels and 54–486 sites in discrete steps. The terrain stays fixed. |
++| variation (1–100) | 55 | Raises the base frequency, fractal gain and domain warp to add smaller landforms. |
++
++Each map normalizes its own height range. Cream marks lows, greens mark slopes,
++and terracotta marks the highest ground. Triangles mark up to eight separated
++local maxima. Heights are synthetic and carry no geographic units.
++
++The generator evaluates four octaves of OpenSimplex2S on a four-pixel lattice.
++It extracts contour loops with interpolated marching squares, resolves saddle
++cells using the bilinear determinant, and closes loops beyond the viewport.
++Even-odd fills preserve holes. Metrics report the number of levels, closed
++contours including off-frame closures, marked peaks and sample sites.
++
++For a downstream triangulation, `fields` provides row-major `[x, y]` pairs in SVG
++coordinates. Each square tile contributes one point. The point follows the nearest
++contour vertex within 40% of the tile width from its center, falling back to the
++center in flat regions. These are evenly spaced sites for meshing, not ordered
++contour paths.
++
++## Compare iterations
++
++1. Render `17 52 55`, then `17 90 55`. The same peaks should have more contour lines.
++2. Render `17 52 95` to change the landforms while keeping level count fixed.
++3. Run the tests after changes. They cover reproducibility, the default metrics,
++   closed subpaths, control bounds, sample spacing by tile, and input validation.
++
++For exact comparisons, record the fork revision along with the three controls.
++This adapter was developed against [Auburn/FastNoiseLite at 785f37a](https://github.com/Auburn/FastNoiseLite/tree/785f37a9ad76e283586a379675085f2063ae03f7).
+diff --git a/teleion/bit.mjs b/teleion/bit.mjs
+new file mode 100644
+index 0000000..8501b80
+--- /dev/null
++++ b/teleion/bit.mjs
+@@ -0,0 +1,153 @@
++// The checked-in JS distribution works directly in Node and ES module bundles.
++import Noise, { FractalType, NoiseType } from '../JavaScript/dist/FastNoiseLite.js';
++
++const W = 960, H = 640, STEP = 4;
++const NX = W / STEP + 5, NY = H / STEP + 5;
++const round = n => Math.round(n * 10) / 10;
++
++function terrain(seed, roughness) {
++  const f = new Noise(seed), warp = new Noise(seed + 773);
++  f.SetNoiseType(NoiseType.OpenSimplex2S);
++  f.SetFrequency(0.00135 + roughness * 0.0009);
++  f.SetFractalType(FractalType.FBm);
++  f.SetFractalOctaves(4);
++  f.SetFractalGain(0.24 + roughness * 0.19);
++  warp.SetDomainWarpAmp(30 + roughness * 73);
++  warp.SetFrequency(0.0028);
++  // A submerged halo a full cell outside the frame makes every isoline
++  // close off canvas, including when a mountain crosses a map boundary.
++  const h = new Float64Array(NX * NY).fill(-1);
++  let lo = Infinity, hi = -Infinity;
++  for (let y = 1; y < NY - 1; y++) {
++    for (let x = 1; x < NX - 1; x++) {
++      const p = { x: (x - 2) * STEP, y: (y - 2) * STEP };
++      warp.DomainWarp(p);
++      const value = f.GetNoise(p.x, p.y);
++      h[x + NX * y] = value;
++      lo = Math.min(lo, value);
++      hi = Math.max(hi, value);
++    }
++  }
++  for (let i = 0; i < h.length; i++) h[i] = (h[i] - lo) / (hi - lo);
++  return h;
++}
++
++function contours(h, level, sample) {
++  // Edge IDs are twice the grid index of the top/left endpoint,
++  // plus 1 for vertical edges. Neighbors therefore share exact IDs.
++  const edges = new Map();
++  function join(a, b) {
++    if (!edges.has(a)) edges.set(a, []);
++    if (!edges.has(b)) edges.set(b, []);
++    edges.get(a).push(b);
++    edges.get(b).push(a);
++  }
++  for (let y = 0; y < NY - 1; y++) {
++    for (let k = y * NX; k < (y + 1) * NX - 1; k++) {
++      const a = h[k] - level, b = h[k + 1] - level;
++      const c = h[k + NX + 1] - level, d = h[k + NX] - level;
++      const mask = (a >= 0) + 2 * (b >= 0) + 4 * (c >= 0) + 8 * (d >= 0);
++      const top = 2 * k, right = top + 3, bottom = top + 2 * NX, left = top + 1;
++      switch (mask) {
++        case 1: case 14: join(top, left); break;
++        case 2: case 13: join(top, right); break;
++        case 3: case 12: join(left, right); break;
++        case 4: case 11: join(right, bottom); break;
++        case 6: case 9: join(top, bottom); break;
++        case 7: case 8: join(left, bottom); break;
++        // Bilinear asymptotic decider at saddle cells.
++        case 5: case 10:
++          if (a * c > b * d) { join(top, right); join(bottom, left); }
++          else { join(top, left); join(bottom, right); }
++      }
++    }
++  }
++  const paths = [];
++  for (const start of edges.keys()) {
++    let id = start, prev = -1;
++    const points = [];
++    do {
++      const k = id >> 1, vertical = id & 1;
++      const t = (level - h[k]) / (h[k + (vertical ? NX : 1)] - h[k]);
++      const x = round((k % NX - 2 + (vertical ? 0 : t)) * STEP);
++      const y = round((Math.floor(k / NX) - 2 + (vertical ? t : 0)) * STEP);
++      points.push(x + ',' + y);
++      sample(x, y);
++      const [a, b] = edges.get(id);
++      edges.delete(id);
++      [prev, id] = [id, prev === a ? b : a];
++    } while (id !== start);
++    paths.push('M' + points.join(' ') + 'Z');
++  }
++  return paths;
++}
++
++// One point per tile, snapped to its nearest isoline vertex when possible.
++// Keep points away from tile boundaries so adjacent samples stay separated.
++function sampler(n) {
++  const step = 320 / n, cols = n * 3, rows = n * 2;
++  const centers = Array.from({length: rows * cols}, (_, i) =>
++    [(i % cols + 0.5) * step, (Math.floor(i / cols) + 0.5) * step]);
++  const fields = centers.map(([x, y]) => [round(x), round(y)]);
++  const best = new Float64Array(fields.length).fill((step * 0.4) ** 2);
++  function sample(x, y) {
++    if (x < 0 || x >= W || y < 0 || y >= H) return;
++    const i = Math.floor(x / step) + cols * Math.floor(y / step);
++    const [cx, cy] = centers[i];
++    const d = (x - cx) ** 2 + (y - cy) ** 2;
++    if (d < best[i]) { fields[i] = [x, y]; best[i] = d; }
++  }
++  return { fields, sample };
++}
++
++function stations(h) {
++  const peaks = [];
++  for (let y = 10; y < NY - 10; y++) {
++    for (let x = 10; x < NX - 10; x++) {
++      const k = x + y * NX;
++      if (h[k] > 0.66 && [-1,1,-NX,NX,-NX-1,-NX+1,NX-1,NX+1].every(d => h[k] > h[k+d]))
++        peaks.push({x: (x - 2) * STEP, y: (y - 2) * STEP, h: h[k]});
++    }
++  }
++  const chosen = [];
++  for (const p of peaks.sort((a, b) => b.h - a.h)) {
++    if (chosen.every(q => (p.x - q.x) ** 2 + (p.y - q.y) ** 2 > 145 ** 2)) chosen.push(p);
++    if (chosen.length === 8) break;
++  }
++  return chosen;
++}
++
++const colors = ['#f5f2ea','#eeeede','#e0e6cf','#c9d9ba','#acc6a5','#84aa8e',
++  '#63927c','#427663','#275b4e','#194638','#cd6442','#a6432e'];
++
++export function generate({seed = 17, density = 52, variation = 55} = {}) {
++  for (const [name, value, min, max] of [
++    ['seed', seed, 0, 99999], ['density', density, 1, 100], ['variation', variation, 1, 100]
++  ]) {
++    if (!Number.isInteger(value) || value < min || value > max)
++      throw new RangeError(name + ' must be an integer in [' + min + ', ' + max + ']');
++  }
++  const h = terrain(seed, variation / 100);
++  const { fields, sample } = sampler(3 + Math.round((density - 1) * 6 / 99));
++  const levels = 12 + Math.round((density - 1) * 24 / 99);
++  const layers = [];
++  let rings = 0;
++  for (let i = 1; i <= levels; i++) {
++    const t = i / (levels + 1);
++    const paths = contours(h, t, sample);
++    rings += paths.length;
++    const fill = colors[Math.floor(t * colors.length)];
++    const stroke = t > 0.61 ? '#f5f2ea' : '#235544';
++    const major = i % 4 === 0;
++    layers.push(`<path fill="${fill}" stroke="${stroke}" stroke-opacity="${major ? 0.75 : 0.42}" stroke-width="${major ? 1.25 : 0.7}" d="${paths.join('')}"/>`);
++  }
++  const peaks = stations(h);
++  const markers = peaks.map(({x, y}) => `<g transform="translate(${x} ${y})"><circle r="9" fill="#f5f2ea"/><path d="M0 -6 5.5 4.5H-5.5Z" fill="#b4472d"/><circle r="1.35" fill="#f5f2ea"/></g>`);
++  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="960" height="640" viewBox="0 0 960 640">
++<title>Relief study · seed ${seed}</title>
++<rect width="960" height="640" fill="#f5f2ea"/>
++<g fill-rule="evenodd" stroke-linejoin="round">${layers.join('\n')}</g>
++${markers.join('\n')}
++</svg>`;
++  return {svg, metrics: {levels, contours: rings, peaks: peaks.length, samples: fields.length}, fields};
++}
+diff --git a/teleion/bit.test.mjs b/teleion/bit.test.mjs
+new file mode 100644
+index 0000000..e803903
+--- /dev/null
++++ b/teleion/bit.test.mjs
+@@ -0,0 +1,53 @@
++import test from 'node:test';
++import assert from 'node:assert/strict';
++import { generate } from './bit.mjs';
++
++test('default repeatability and closed level rings', () => {
++  const result = generate();
++  assert.deepEqual(result, generate({ seed: 17, density: 52, variation: 55 }));
++  const { svg, metrics } = result;
++  assert.deepEqual(metrics, { levels: 24, contours: 71, peaks: 4, samples: 216 });
++  assert.match(svg, /viewBox="0 0 960 640"/);
++  assert.doesNotMatch(svg, /NaN|Infinity|undefined|<script|href=/);
++  const paths = Array.from(svg.matchAll(/stroke-opacity="[^"]+" stroke-width="[^"]+" d="([^"]+)"/g), m => m[1]);
++  assert.equal(paths.length, metrics.levels);
++  assert.equal(paths.join('').split('Z').length - 1, metrics.contours);
++  for (const path of paths) assert.match(path, /^(?:M[-0-9., ]+Z)+$/);
++});
++
++test('control limits keep all samples unique and in frame', () => {
++  for (const seed of [0, 99999]) {
++    for (const density of [1, 100]) {
++      for (const variation of [1, 100]) {
++        const { fields, metrics, svg } = generate({ seed, density, variation });
++        assert.equal(metrics.samples, density === 1 ? 54 : 486);
++        assert.equal(metrics.levels, density === 1 ? 12 : 36);
++        assert.equal(fields.length, metrics.samples);
++        assert.equal(new Set(fields.map(String)).size, fields.length);
++        assert.ok(fields.every(([x, y]) => x > 0 && x < 960 && y > 0 && y < 640));
++        const cols = density === 1 ? 9 : 27;
++        const side = 960 / cols;
++        fields.forEach(([x, y], i) => {
++          assert.equal(Math.floor(x / side), i % cols);
++          assert.equal(Math.floor(y / side), Math.floor(i / cols));
++        });
++        assert.doesNotMatch(svg, /NaN|Infinity/);
++      }
++    }
++  }
++});
++
++test('seed and roughness alter geometry while density preserves summits', () => {
++  const base = generate();
++  assert.notDeepEqual(base.fields, generate({ seed: 18 }).fields);
++  assert.notDeepEqual(base.fields, generate({ variation: 90 }).fields);
++  const summits = svg => svg.match(/translate\([^)]+\)/g);
++  assert.deepEqual(summits(base.svg), summits(generate({ density: 99 }).svg));
++});
++
++test('invalid inputs fail explicitly', () => {
++  for (const args of [{ seed: -1 }, { seed: 100000 }, { seed: 1.1 }, { density: 0 },
++    { density: 101 }, { variation: NaN }, { variation: 105 }, { seed: '2' }]) {
++    assert.throws(() => generate(args), RangeError);
++  }
++});
+diff --git a/teleion/render.mjs b/teleion/render.mjs
+new file mode 100644
+index 0000000..7cd3dc5
+--- /dev/null
++++ b/teleion/render.mjs
+@@ -0,0 +1,6 @@
++import { generate } from './bit.mjs';
++
++const [seed, density, variation] = process.argv.slice(2).map(Number);
++const { svg, metrics } = generate({ seed, density, variation });
++console.error(JSON.stringify(metrics));
++process.stdout.write(svg);

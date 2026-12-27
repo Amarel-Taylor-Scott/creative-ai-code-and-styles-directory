@@ -1,0 +1,35 @@
+{
+  "python": "3.13.16",
+  "vsketch": "1.2.0",
+  "comparison": "SHA-256 of ordered path coordinates before SVG export, within one Python process",
+  "results": [
+    {
+      "name": "baseline",
+      "seed": 17,
+      "twist": 0.45,
+      "lines": 54,
+      "sha256": "734001b8d4aa1eb0b0f3ba9f9c6b588935a413f73fac667c49dcc0b77798cf8a"
+    },
+    {
+      "name": "repeat",
+      "seed": 17,
+      "twist": 0.45,
+      "lines": 54,
+      "sha256": "734001b8d4aa1eb0b0f3ba9f9c6b588935a413f73fac667c49dcc0b77798cf8a"
+    },
+    {
+      "name": "parameter",
+      "seed": 17,
+      "twist": 1.45,
+      "lines": 54,
+      "sha256": "d5d70f025b0a390c23099fbd903c3cfa728ebdcd885e15dccbd3facf5e14b47b"
+    },
+    {
+      "name": "seed",
+      "seed": 93,
+      "twist": 0.45,
+      "lines": 54,
+      "sha256": "02cc1b07946ed0287b6f04ab585216d21866ea8b38053787894cac3d7e9932d5"
+    }
+  ]
+}

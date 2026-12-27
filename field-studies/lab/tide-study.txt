@@ -1,0 +1,17 @@
+Tide • triangle centers to a pen plot
+Simplify.js drawing adapter
+
+Proof study • 27 December 2026
+Inputs were seed 17, density 52, variation 55, coupled stages and a 960 by 640 drawing space. A custom adapter on FastNoiseLite produced a terrain drawing with 24 levels and 216 samples. A Delaunator adapter added 170 samples to an architectural mosaic and returned 500 triangle centers. With the handoff on, the mosaic contained 964 panes. With it off, the same controls gave 692 panes.
+
+A third adapter projected the incoming centers onto the horizontal axis with a smooth kernel, then used that curve to shape 87 pen strokes. Simplify.js ran in high quality mode per stroke. Each original point was checked against the corresponding retained segment.
+
+Tolerance    Points retained    Maximum deviation in viewBox units
+0            78387              0
+0.12          6480              0.119983
+0.40          3397              0.399825
+1.50          1587              1.497091
+
+The selected setting of 0.40 removed 95.67 percent of vertices. These are local drawing measurements for this recipe. They do not establish machine accuracy or plot time.
+
+Source strokes are preserved independently, alternating direction along successive rows. The full drawings used 849,963 bytes before and 40,065 bytes after thinning.

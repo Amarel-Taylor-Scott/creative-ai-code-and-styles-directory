@@ -1,0 +1,28 @@
+Relief • field to contour print
+Independent drawing experiment, 27 December 2026
+FastNoiseLite drawing adapter
+
+The drawing uses a 960 by 640 view, seed 17, density 52 and variation 55. A custom adapter warps a 4-unit grid, samples OpenSimplex2S with four fractal octaves, then traces closed contour rings with marching squares. Submerging a border around the grid closes the coastlines. A spacing test keeps the summit markers apart.
+
+Result: 24 levels, 71 contour rings and four marked peaks. One representative point from each occupied sampling region gives an ordered list of 216 coordinate pairs for the mosaic.
+
+First five site coordinates in drawing units
+  28.00     24.90
+  76.20     28.00
+ 132.00     29.20
+ 184.00     28.60
+ 253.00     24.00
+
+Spatial density preview, top left origin. Symbols from light to dense are dot, dash, plus, star and hash.
+-.-.-.-.--.-.-.-.--.-.-.--.-.-.-
+-.-.-.-.--.-.-.--.-.-.-.-.--.-.-
+-.-.-.-.--.-.-.--.-.-.--..--.-.-
+.--.-.-.--.-.-.--.-.-.-.--.-.--.
+-.-.-.-.--.-.-.--..---..--.-.-.-
+.--.-.--.-.-.-.-.--.-.-.--.-.-.-
+.--.-.-.--.-.-.--.-.-.-.-.--.-.-
+-.-.--..--.-.-.--.-..--.--.-.-.-
+-.-.-.--.-.-.-.--.-.-.--..--.-.-
+-.-.-.-.--.-.-.--.-.-.--.--..-.-
+-.-.-.--.-.-.-.--.-.-.-.--.-.-.-
+-.-.-.-.--.--..--.-.-.--.-.-.-.-

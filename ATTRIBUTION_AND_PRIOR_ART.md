@@ -1,6 +1,6 @@
 # Attribution, Prior Art, and Originality Notice
 
-This repository is an **original, metadata-only curated index and validator** released under the MIT License (`LICENSE`). Zero upstream repository source code, shaders, models, sprites, or media assets are copied or vendored.
+The original directory is a metadata-only index and validator released under the MIT License (`LICENSE`). On this experimental branch, [Field studies](field-studies/README.md) also includes executable examples and selected upstream runtime files. The [provenance manifest](field-studies/forks.json) identifies upstream revisions. See the license files accompanying each dependency for its terms.
 
 ## Upstream Credits & Data Sources
 

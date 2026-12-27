@@ -1,0 +1,8 @@
+[
+["Laser-cut display","Boxes.py → Deepnest","Measure sheet thickness and cut one joint sample. Generate SVG outlines using the chosen allowance. Nest the closed parts on stock, then reopen the sheet and check one dimension. Compare scrap area and usable strip width."],
+["Retail price cards","Zint → ScribusGenerator → Plakativ","Use a CSV of fictional stock codes and prices. Render a barcode for each row. Merge paths into a print template and proof two rows. Tile the promotional page separately. Verify every price and scan the printed code."],
+["Delivery estimates","QNEAT3 → qgis2web","Build travel-time polygons from public road data and depot locations. Keep only customer-facing attributes. Export a web layer and compare boundary cases with known trips. Recheck the public map for unintended data."],
+["Made-to-order fixture","CadQuery → Optuna → FreeCAD","Vary hole spacing and thickness. Reject interference before scoring mass. Reopen the lightest valid STEP and measure bore centers. Independent engineering review is required before production use."],
+["Procedural furniture","Blender → ProcFunc → BlenderProc","Translate a supported chair graph. Vary one dimension per render and carry a stable part identifier through export. Import the meshes for labeled views. Review masks against the outlines at the extreme dimensions."],
+["Playful tile sets","MarkovJunior → DeBroglie → Penrose","Sketch maze rules, then encode their tile vocabulary in a separate solver. Check entrance-to-exit reachability for 100 seeds. Map failed adjacency pairs into a diagram. This needs a custom grid adapter."]
+]

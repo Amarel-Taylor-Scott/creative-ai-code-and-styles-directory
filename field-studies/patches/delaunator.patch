@@ -1,0 +1,733 @@
+diff --git a/index.js b/index.js
+index f36cf30..3eb91e2 100644
+--- a/index.js
++++ b/index.js
+@@ -2,7 +2,7 @@
+ const EPSILON = Math.pow(2, -52);
+ const EDGE_STACK = new Uint32Array(512);
+ 
+-import {orient2d} from 'robust-predicates';
++import {orient2d} from './teleion/vendor/robust-predicates/orient2d.js';
+ 
+ /** @template {ArrayLike<number>} T */
+ export default class Delaunator {
+diff --git a/package.json b/package.json
+index 4117e60..d711c7f 100644
+--- a/package.json
++++ b/package.json
+@@ -35,6 +35,7 @@
+     "prepublishOnly": "npm test && npm run build"
+   },
+   "files": [
++    "teleion",
+     "index.js",
+     "index.d.ts",
+     "delaunator.js",
+diff --git a/teleion/README.md b/teleion/README.md
+new file mode 100644
+index 0000000..f397d12
+--- /dev/null
++++ b/teleion/README.md
+@@ -0,0 +1,66 @@
++# Sun over the aqueduct
++
++A seeded architectural mosaic for the browser or Node. This local branch
++uses [Delaunator 5.1.0](https://github.com/mapbox/delaunator/tree/282a39ad4b10d863782c7bd072215c3d273b3873)
++to triangulate the entire drawing, including the three arches, river, sun and
++ridges. All facets are simple paths with cream strokes. Each 960 × 640 SVG
++works on its own, without external fonts, scripts or images.
++
++## Run offline
++
++From the Delaunator root with Node 22 or later, no npm install is needed.
++
++```sh
++node teleion/render.mjs > aqueduct.svg
++node teleion/render.mjs 17 100 55 > small-panes.svg
++node --test teleion/bit.test.mjs test/test.js
++```
++
++The renderer prints metrics to stderr. The ES module also works in a
++browser bundle or on an HTTP server that serves JavaScript modules.
++
++```js
++import {generate} from './teleion/bit.mjs';
++
++const {svg, metrics, fields} = generate({seed: 17, density: 52, variation: 55});
++```
++
++| Integer control | Default | Effect |
++| --- | --- | --- |
++| seed (0–99999) | 17 | Changes the sun, mountain profile, bridge dimensions, site placement and pane colors. |
++| density (1–100) | 52 | Higher values add guide sites, increase sampling and thin the cream joints. |
++| variation (1–100) | 55 | Increases the mountain relief and contrast between panes. |
++
++The optional input `fields` is an array of `[x,y]` sites in the same view box.
++For example, pass the `fields` from the Teleion FastNoiseLite adapter. Sites are
++rounded to tenths of a pixel. The sampler skips sites outside the frame, sites
++too close to neighbors, and sites that would obscure the aqueduct or sun.
++These constraints preserve the silhouette when a dense terrain is supplied.
++The input coordinates influence triangulation, while the scene layout is
++controlled by the three integers. No height data passes between the adapters.
++
++Metrics count all sites, accepted input sites (`imported`) and triangles.
++The output `fields` contains up to 500 triangle centroids for the next generator.
++A stride through Delaunator's advancing hull order preserves samples near the
++edges as well as the middle. Each centroid refers to one actual SVG pane.
++
++## Iteration notes
++
++- At seed 17, early ridge heights placed the sun directly over a dark mountain.
++  Limiting ridge height near the sun restored a band of sky in the default scene.
++- With seed 17 and variation 55, densities 1, 52 and 100 yielded 460, 692 and
++  1,461 panes. The default uses 383 sites. Coupling the default FastNoiseLite
++  drawing accepted 170 of its 216 points and produced 964 panes from 519 sites.
++- Tests check that every triangle has positive area, total area matches the
++  canvas, and output centroids cover all 24 tiles of a 6 × 4 grid at the
++  sampled control limits. Try 0 / 1 / 1 and 99999 / 100 / 100 for comparison.
++
++## Source and attribution
++
++Mapbox's ISC notice is in [LICENSE](../LICENSE). The only change to
++`index.js` is a local import for the orientation predicate. This fork ships
++the original `esm/orient2d.js` and `esm/util.js` from Vladimir Agafonkin's
++[robust-predicates 3.0.3](https://www.npmjs.com/package/robust-predicates/v/3.0.3),
++verified against the SHA-512 integrity value in the upstream package-lock.
++Its [Unlicense](vendor/robust-predicates/LICENSE) accompanies those files.
++The declaration file alongside them describes the one imported function.
+diff --git a/teleion/bit.mjs b/teleion/bit.mjs
+new file mode 100644
+index 0000000..7709d05
+--- /dev/null
++++ b/teleion/bit.mjs
+@@ -0,0 +1,185 @@
++import Delaunator from '../index.js';
++
++const W = 960;
++const H = 640;
++const TAU = Math.PI * 2;
++const mortar = '#fff3d6';
++
++function generator(seed) {
++    // Mulberry32. Use independent streams for layout, sites and pigment.
++    return () => {
++        seed = (seed + 0x6d2b79f5) | 0;
++        let t = Math.imul(seed ^ seed >>> 15, 1 | seed);
++        t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t;
++        return ((t ^ t >>> 14) >>> 0) / 4294967296;
++    };
++}
++
++const clamp = (v, lo, hi) => Math.max(lo, Math.min(v, hi));
++const round = n => Math.round(n * 10) / 10;
++const distance = (x, y, a, b) => Math.hypot(x - a, y - b);
++
++// Each row runs from the shadowed side of a pane to its sunlit edge.
++const paint = {
++    sky:    ['#efbc80','#f3cb91','#ffdc9f','#ffe3b6','#ffe8c1','#ffefcd'],
++    sun:    ['#df572b','#ee6a2e','#fe8535','#ff9942','#ffac4d','#ffc163'],
++    peak:   ['#50776d','#688f80','#7d9d88','#94ad90','#b0bc94','#ced3a8'],
++    stone:  ['#89372b','#a5442e','#b95532','#c7673d','#d67448','#e0864c'],
++    ring:   ['#be522e','#d26a39','#de8050','#e98d58','#f2a15d','#ffbc73'],
++    shade:  ['#4e2923','#662b25','#813323','#9e4024','#b55026','#ce602c'],
++    hills:  ['#17494a','#215c56','#2c6b63','#357c71','#508d77','#67a081'],
++    coast:  ['#053630','#0a453c','#165544','#286951','#377855','#548e62'],
++    water:  ['#167674','#298a81','#3e9a90','#65aa97','#8ac3a6','#bbd8af'],
++    field:  ['#40693a','#577e42','#769447','#94a649','#b5b857','#ddcd6f'],
++    grove:  ['#062b27','#07332d','#074136','#13503c','#1e6547','#37764c']
++};
++
++/** Generate a 960 × 640 faceted landscape and up to 500 triangle centroids. */
++export function generate({seed = 17, density = 52, variation = 55, fields = []} = {}) {
++    for (const [key, value, min, max] of [['seed', seed, 0, 99999], ['density', density, 1, 100], ['variation', variation, 1, 100]]) {
++        if (!Number.isInteger(value) || value < min || value > max) {
++            throw new RangeError(`${key} must be an integer between ${min} and ${max}`);
++        }
++    }
++    const layout = generator(seed), sample = generator(seed ^ 0x6d3f), tint = generator(seed ^ 0x4982);
++    const d = clamp(density / 100, 0, 1), v = clamp(variation / 100, 0, 1);
++    const sx = 215 + layout() * 530, sy = 93 + layout() * 35;
++    const radius = 59 + layout() * 26;
++    const phase = layout() * TAU;
++    const deck = 251 + layout() * 39;
++    const span = 252 + layout() * 40, opening = span * 0.388;
++    const spring = deck + opening + 52;
++    const arches = [W / 2 - span, W / 2, W / 2 + span];
++    // Keep a band of sky between the solar disc and the mountains.
++    const peak = x => Math.max(sy + radius + 16 - 0.003 * (x - sx) ** 2,
++        177 + (51 + v * 30) * Math.sin(x / 166 + phase)
++        + 22 * Math.cos(x / 59 - phase) + 15 * Math.sin(x / 23 + phase));
++    const hills = x => 340 + 55 * Math.cos(x / 125 + phase) + 26 * Math.sin(x / 41);
++    const coast = x => 421 + 46 * Math.sin(x / 98 + phase) + 21 * Math.sin(x / 47);
++    const lake = x => 484 + 16 * Math.sin(x / 108 + phase);
++    const lawn = x => 559 + 47 * Math.cos(x / 176 + phase) + 19 * Math.sin(x / 69);
++    const grove = x => 624 + 44 * Math.sin(x / 104 + phase) + 19 * Math.cos(x / 66);
++    const sites = [];
++    const spacing = 65 - 39 * d;
++    const near = (x, y, r) => sites.some(([a, b]) => (a - x) ** 2 + (b - y) ** 2 < r * r);
++    function place(x, y, min = 5) {
++        x = round(x);
++        y = round(y);
++        if (x < 0 || x > W || y < 0 || y > H || near(x, y, min)) return false;
++        sites.push([x, y]);
++        return true;
++    }
++    function across(f, interval, visible = () => true) {
++        const n = Math.ceil(W / interval);
++        for (let i = 0; i <= n; i++) {
++            const x = W * i / n;
++            if (visible(x, f(x))) place(x, f(x));
++        }
++    }
++
++    // Landmarks are sites in the same triangulation, so the arcs and
++    // landscape breaks are made of glass facets rather than overlays.
++    for (const x of [0, W]) {
++        for (const y of [0, H]) place(x, y);
++        const n = Math.ceil(H / spacing);
++        for (let i = 1; i < n; i++) place(x, H * i / n);
++    }
++    for (const y of [0, H, deck, deck + 19]) across(() => y, spacing * 1.2);
++    const steps = 14 + Math.round(12 * d);
++    for (let i = 0; i < steps; i++) {
++        const a = i * TAU / steps;
++        place(sx + radius * Math.cos(a), sy + radius * Math.sin(a));
++    }
++    place(sx, sy);
++    for (const x of arches) {
++        const n = 8 + Math.round(d * 8);
++        for (let i = 0; i <= n; i++) {
++            const a = i * Math.PI / n;
++            for (const r of [opening, opening + 21]) place(x + r * Math.cos(a), spring - r * Math.sin(a));
++        }
++        for (const side of [-1, 1]) {
++            const rim = x + side * opening;
++            const count = Math.ceil((lawn(rim) - spring) / spacing);
++            for (let i = 1; i <= count; i++) {
++                const y = spring + i * (lawn(rim) - spring) / count;
++                place(rim, y);
++                place(rim + side * 21, y);
++            }
++        }
++    }
++    const archDist = (x, y) => Math.hypot(Math.min(...arches.map(c => Math.abs(x - c))), Math.min(0, y - spring));
++    const through = (x, y) => archDist(x, y) < opening - 11;
++    across(peak, spacing, (x,y) => y < deck - 12 && distance(x, y, sx, sy) > radius + 8);
++    for (const f of [hills, coast, lake]) across(f, spacing, through);
++    for (const f of [lawn, grove]) across(f, spacing);
++
++    // Preserve incoming terrain coordinates before filling visual voids.
++    let imported = 0;
++    const source = Array.isArray(fields) ? fields : [];
++    const accepts = (x, y) => {
++        const a = archDist(x, y);
++        if (y > deck - 7 && y < deck + 27) return false;
++        if (y > deck && y < lawn(x) && a > opening - 9 && a < opening + 30) return false;
++        return Math.abs(distance(x, y, sx, sy) - radius) > 8;
++    };
++    for (const xy of source) {
++        if (!Array.isArray(xy) || !xy.slice(0, 2).every(Number.isFinite) || xy.length < 2) continue;
++        const [x, y] = xy;
++        if (accepts(x, y) && place(x, y, 7 + 10 * (1 - d))) imported++;
++    }
++    const budget = Math.round(70 + 500 * d * d);
++    for (let i = 0; i < budget; i++) {
++        const x = sample() * W, y = sample() * H;
++        if (accepts(x, y)) place(x, y, spacing * 0.55);
++    }
++
++    function pigment(x, y) {
++        const shade = (ramp, level) => {
++            const choice = Math.round(level + (tint() - 0.5) * (1.7 + 4.2 * v));
++            return paint[ramp][clamp(choice, 0, 5)];
++        };
++        if (y >= lawn(x)) {
++            if (y > grove(x)) return shade('grove', 2.1 + Math.sin(x / 87));
++            return shade('field', 2.9 + Math.cos(x / 95 + phase));
++        }
++        const a = archDist(x, y);
++        if (y >= deck && a >= opening) {
++            if (y < deck + 19) return shade('ring', 3.4);
++            if (a < opening + 21) return shade('ring', y > spring ? 1.6 : 3.4);
++            if (y > spring) return shade('shade', 2.8);
++            return shade('stone', 3.8 - (y - deck) / 55);
++        }
++        if (y > lake(x)) return shade('water', 2 + Math.cos(x / 83));
++        if (y > coast(x)) return shade('coast', 2.8 + Math.cos(x / 80 + phase));
++        if (y > hills(x)) return shade('hills', 2.5 + Math.sin(x / 53 + phase));
++        const r = distance(x, y, sx, sy);
++        if (r < radius) return shade('sun', 2.5 + (sy - y) / radius);
++        if (y > peak(x)) return shade('peak', 2.3 + Math.sin(x / 90 + phase));
++        return shade('sky', 3.1 + Math.cos(12 * Math.atan2(y - sy, x - sx) + phase) + (y - sy) / 130);
++    }
++
++    const {triangles} = Delaunator.from(sites);
++    const centers = [];
++    const parts = [
++        `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}">`,
++        '<title>Sun over the aqueduct</title>',
++        `<rect width="${W}" height="${H}" fill="${mortar}"/>`,
++        `<g stroke="${mortar}" stroke-width="${round(1.6 - d * 0.75)}" stroke-linejoin="round">`
++    ];
++    for (let i = 0; i < triangles.length; i += 3) {
++        const a = sites[triangles[i]], b = sites[triangles[i + 1]], c = sites[triangles[i + 2]];
++        const x = (a[0] + b[0] + c[0]) / 3, y = (a[1] + b[1] + c[1]) / 3;
++        centers.push([x, y]);
++        parts.push(`<path d="M${a}L${b}L${c}Z" fill="${pigment(x, y)}"/>`);
++    }
++    parts.push('</g></svg>');
++
++    // Triangle order follows the advancing hull. Stride through that order
++    // instead of truncating the list to retain sites near the borders.
++    const count = Math.min(500, centers.length);
++    return {
++        svg: parts.join(''),
++        metrics: {triangles: centers.length, sites: sites.length, imported},
++        fields: Array.from({length: count}, (_, i) => centers[Math.floor(i * centers.length / count)])
++    };
++}
+diff --git a/teleion/bit.test.mjs b/teleion/bit.test.mjs
+new file mode 100644
+index 0000000..848019e
+--- /dev/null
++++ b/teleion/bit.test.mjs
+@@ -0,0 +1,55 @@
++import test from 'node:test';
++import assert from 'node:assert/strict';
++import {generate} from './bit.mjs';
++
++test('default scene can be regenerated exactly', () => {
++    const drawing = generate();
++    assert.deepEqual(drawing, generate({seed: 17, density: 52, variation: 55}));
++    assert.deepEqual(drawing.metrics, {triangles: 692, sites: 383, imported: 0});
++    assert.match(drawing.svg, /viewBox="0 0 960 640"/);
++    assert.doesNotMatch(drawing.svg, /NaN|Infinity|undefined|<script|href=/);
++    assert.notDeepEqual(drawing.fields, generate({seed: 18}).fields);
++    assert.notDeepEqual(drawing.fields, generate({variation: 95}).fields);
++    assert.ok(generate({density: 1}).metrics.triangles < generate({density: 100}).metrics.triangles);
++});
++
++test('every pane has area, the mesh fills the canvas, and outputs are real pane centers', () => {
++    for (const seed of [0, 17, 99999]) {
++        for (const density of [1, 100]) {
++            for (const variation of [1, 100]) {
++                const {svg, fields, metrics} = generate({seed, density, variation});
++                let area = 0;
++                const centers = new Set();
++                for (const [, path] of svg.matchAll(/<path d="M([0-9.L,]+)Z"/g)) {
++                    const [a, b, c, d, e, f] = path.split(/[L,]/).map(Number);
++                    const paneArea = Math.abs((c - a) * (f - b) - (d - b) * (e - a)) / 2;
++                    assert.ok(paneArea > 0);
++                    area += paneArea;
++                    centers.add(String([(a + c + e) / 3, (b + d + f) / 3]));
++                }
++                assert.ok(Math.abs(area - 960 * 640) < 1e-6);
++                assert.equal(centers.size, metrics.triangles);
++                assert.equal(fields.length, Math.min(500, metrics.triangles));
++                assert.equal(fields.length, new Set(fields.map(String)).size);
++                assert.ok(fields.every(p => centers.has(String(p))));
++                const tiles = fields.map(([x, y]) => Math.floor(x / 160) + 6 * Math.floor(y / 160));
++                assert.equal(new Set(tiles).size, 24);
++            }
++        }
++    }
++});
++
++test('coupling changes the mesh and tolerates duplicate sites and invalid points', () => {
++    const fields = Array.from({length: 216}, (_, i) => [25 + (i % 18) * 53, 26 + Math.floor(i / 18) * 53]);
++    const result = generate({fields});
++    assert.ok(result.metrics.imported > 100);
++    assert.deepEqual(result, generate({fields: [...fields, ...fields, [NaN, 55], [990, 12], null]}));
++    assert.notDeepEqual(result.fields, generate().fields);
++});
++
++test('rejects controls outside integer limits', () => {
++    for (const bad of [{seed: -1}, {seed: 100000}, {seed: '17'}, {density: 1.5},
++        {density: 0}, {variation: 101}, {variation: NaN}]) {
++        assert.throws(() => generate(bad), RangeError);
++    }
++});
+diff --git a/teleion/render.mjs b/teleion/render.mjs
+new file mode 100644
+index 0000000..7cd3dc5
+--- /dev/null
++++ b/teleion/render.mjs
+@@ -0,0 +1,6 @@
++import { generate } from './bit.mjs';
++
++const [seed, density, variation] = process.argv.slice(2).map(Number);
++const { svg, metrics } = generate({ seed, density, variation });
++console.error(JSON.stringify(metrics));
++process.stdout.write(svg);
+diff --git a/teleion/vendor/robust-predicates/LICENSE b/teleion/vendor/robust-predicates/LICENSE
+new file mode 100644
+index 0000000..cf1ab25
+--- /dev/null
++++ b/teleion/vendor/robust-predicates/LICENSE
+@@ -0,0 +1,24 @@
++This is free and unencumbered software released into the public domain.
++
++Anyone is free to copy, modify, publish, use, compile, sell, or
++distribute this software, either in source code form or as a compiled
++binary, for any purpose, commercial or non-commercial, and by any
++means.
++
++In jurisdictions that recognize copyright laws, the author or authors
++of this software dedicate any and all copyright interest in the
++software to the public domain. We make this dedication for the benefit
++of the public at large and to the detriment of our heirs and
++successors. We intend this dedication to be an overt act of
++relinquishment in perpetuity of all present and future rights to this
++software under copyright law.
++
++THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
++EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
++MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
++IN NO EVENT SHALL THE AUTHORS BE LIABLE FOR ANY CLAIM, DAMAGES OR
++OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
++ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
++OTHER DEALINGS IN THE SOFTWARE.
++
++For more information, please refer to <http://unlicense.org>
+diff --git a/teleion/vendor/robust-predicates/orient2d.d.ts b/teleion/vendor/robust-predicates/orient2d.d.ts
+new file mode 100644
+index 0000000..b243f1a
+--- /dev/null
++++ b/teleion/vendor/robust-predicates/orient2d.d.ts
+@@ -0,0 +1,2 @@
++// Public signature for this fork's single vendored import.
++export function orient2d(ax: number, ay: number, bx: number, by: number, cx: number, cy: number): number;
+diff --git a/teleion/vendor/robust-predicates/orient2d.js b/teleion/vendor/robust-predicates/orient2d.js
+new file mode 100644
+index 0000000..ae96c55
+--- /dev/null
++++ b/teleion/vendor/robust-predicates/orient2d.js
+@@ -0,0 +1,184 @@
++import {epsilon, splitter, resulterrbound, estimate, vec, sum} from './util.js';
++
++const ccwerrboundA = (3 + 16 * epsilon) * epsilon;
++const ccwerrboundB = (2 + 12 * epsilon) * epsilon;
++const ccwerrboundC = (9 + 64 * epsilon) * epsilon * epsilon;
++
++const B = vec(4);
++const C1 = vec(8);
++const C2 = vec(12);
++const D = vec(16);
++const u = vec(4);
++
++function orient2dadapt(ax, ay, bx, by, cx, cy, detsum) {
++    let acxtail, acytail, bcxtail, bcytail;
++    let bvirt, c, ahi, alo, bhi, blo, _i, _j, _0, s1, s0, t1, t0, u3;
++
++    const acx = ax - cx;
++    const bcx = bx - cx;
++    const acy = ay - cy;
++    const bcy = by - cy;
++
++    s1 = acx * bcy;
++    c = splitter * acx;
++    ahi = c - (c - acx);
++    alo = acx - ahi;
++    c = splitter * bcy;
++    bhi = c - (c - bcy);
++    blo = bcy - bhi;
++    s0 = alo * blo - (s1 - ahi * bhi - alo * bhi - ahi * blo);
++    t1 = acy * bcx;
++    c = splitter * acy;
++    ahi = c - (c - acy);
++    alo = acy - ahi;
++    c = splitter * bcx;
++    bhi = c - (c - bcx);
++    blo = bcx - bhi;
++    t0 = alo * blo - (t1 - ahi * bhi - alo * bhi - ahi * blo);
++    _i = s0 - t0;
++    bvirt = s0 - _i;
++    B[0] = s0 - (_i + bvirt) + (bvirt - t0);
++    _j = s1 + _i;
++    bvirt = _j - s1;
++    _0 = s1 - (_j - bvirt) + (_i - bvirt);
++    _i = _0 - t1;
++    bvirt = _0 - _i;
++    B[1] = _0 - (_i + bvirt) + (bvirt - t1);
++    u3 = _j + _i;
++    bvirt = u3 - _j;
++    B[2] = _j - (u3 - bvirt) + (_i - bvirt);
++    B[3] = u3;
++
++    let det = estimate(4, B);
++    let errbound = ccwerrboundB * detsum;
++    if (det >= errbound || -det >= errbound) {
++        return det;
++    }
++
++    bvirt = ax - acx;
++    acxtail = ax - (acx + bvirt) + (bvirt - cx);
++    bvirt = bx - bcx;
++    bcxtail = bx - (bcx + bvirt) + (bvirt - cx);
++    bvirt = ay - acy;
++    acytail = ay - (acy + bvirt) + (bvirt - cy);
++    bvirt = by - bcy;
++    bcytail = by - (bcy + bvirt) + (bvirt - cy);
++
++    if (acxtail === 0 && acytail === 0 && bcxtail === 0 && bcytail === 0) {
++        return det;
++    }
++
++    errbound = ccwerrboundC * detsum + resulterrbound * Math.abs(det);
++    det += (acx * bcytail + bcy * acxtail) - (acy * bcxtail + bcx * acytail);
++    if (det >= errbound || -det >= errbound) return det;
++
++    s1 = acxtail * bcy;
++    c = splitter * acxtail;
++    ahi = c - (c - acxtail);
++    alo = acxtail - ahi;
++    c = splitter * bcy;
++    bhi = c - (c - bcy);
++    blo = bcy - bhi;
++    s0 = alo * blo - (s1 - ahi * bhi - alo * bhi - ahi * blo);
++    t1 = acytail * bcx;
++    c = splitter * acytail;
++    ahi = c - (c - acytail);
++    alo = acytail - ahi;
++    c = splitter * bcx;
++    bhi = c - (c - bcx);
++    blo = bcx - bhi;
++    t0 = alo * blo - (t1 - ahi * bhi - alo * bhi - ahi * blo);
++    _i = s0 - t0;
++    bvirt = s0 - _i;
++    u[0] = s0 - (_i + bvirt) + (bvirt - t0);
++    _j = s1 + _i;
++    bvirt = _j - s1;
++    _0 = s1 - (_j - bvirt) + (_i - bvirt);
++    _i = _0 - t1;
++    bvirt = _0 - _i;
++    u[1] = _0 - (_i + bvirt) + (bvirt - t1);
++    u3 = _j + _i;
++    bvirt = u3 - _j;
++    u[2] = _j - (u3 - bvirt) + (_i - bvirt);
++    u[3] = u3;
++    const C1len = sum(4, B, 4, u, C1);
++
++    s1 = acx * bcytail;
++    c = splitter * acx;
++    ahi = c - (c - acx);
++    alo = acx - ahi;
++    c = splitter * bcytail;
++    bhi = c - (c - bcytail);
++    blo = bcytail - bhi;
++    s0 = alo * blo - (s1 - ahi * bhi - alo * bhi - ahi * blo);
++    t1 = acy * bcxtail;
++    c = splitter * acy;
++    ahi = c - (c - acy);
++    alo = acy - ahi;
++    c = splitter * bcxtail;
++    bhi = c - (c - bcxtail);
++    blo = bcxtail - bhi;
++    t0 = alo * blo - (t1 - ahi * bhi - alo * bhi - ahi * blo);
++    _i = s0 - t0;
++    bvirt = s0 - _i;
++    u[0] = s0 - (_i + bvirt) + (bvirt - t0);
++    _j = s1 + _i;
++    bvirt = _j - s1;
++    _0 = s1 - (_j - bvirt) + (_i - bvirt);
++    _i = _0 - t1;
++    bvirt = _0 - _i;
++    u[1] = _0 - (_i + bvirt) + (bvirt - t1);
++    u3 = _j + _i;
++    bvirt = u3 - _j;
++    u[2] = _j - (u3 - bvirt) + (_i - bvirt);
++    u[3] = u3;
++    const C2len = sum(C1len, C1, 4, u, C2);
++
++    s1 = acxtail * bcytail;
++    c = splitter * acxtail;
++    ahi = c - (c - acxtail);
++    alo = acxtail - ahi;
++    c = splitter * bcytail;
++    bhi = c - (c - bcytail);
++    blo = bcytail - bhi;
++    s0 = alo * blo - (s1 - ahi * bhi - alo * bhi - ahi * blo);
++    t1 = acytail * bcxtail;
++    c = splitter * acytail;
++    ahi = c - (c - acytail);
++    alo = acytail - ahi;
++    c = splitter * bcxtail;
++    bhi = c - (c - bcxtail);
++    blo = bcxtail - bhi;
++    t0 = alo * blo - (t1 - ahi * bhi - alo * bhi - ahi * blo);
++    _i = s0 - t0;
++    bvirt = s0 - _i;
++    u[0] = s0 - (_i + bvirt) + (bvirt - t0);
++    _j = s1 + _i;
++    bvirt = _j - s1;
++    _0 = s1 - (_j - bvirt) + (_i - bvirt);
++    _i = _0 - t1;
++    bvirt = _0 - _i;
++    u[1] = _0 - (_i + bvirt) + (bvirt - t1);
++    u3 = _j + _i;
++    bvirt = u3 - _j;
++    u[2] = _j - (u3 - bvirt) + (_i - bvirt);
++    u[3] = u3;
++    const Dlen = sum(C2len, C2, 4, u, D);
++
++    return D[Dlen - 1];
++}
++
++export function orient2d(ax, ay, bx, by, cx, cy) {
++    const detleft = (ay - cy) * (bx - cx);
++    const detright = (ax - cx) * (by - cy);
++    const det = detleft - detright;
++
++    const detsum = Math.abs(detleft + detright);
++    if (Math.abs(det) >= ccwerrboundA * detsum) return det;
++
++    return -orient2dadapt(ax, ay, bx, by, cx, cy, detsum);
++}
++
++export function orient2dfast(ax, ay, bx, by, cx, cy) {
++    return (ay - cy) * (bx - cx) - (ax - cx) * (by - cy);
++}
+diff --git a/teleion/vendor/robust-predicates/util.js b/teleion/vendor/robust-predicates/util.js
+new file mode 100644
+index 0000000..5e0ff7d
+--- /dev/null
++++ b/teleion/vendor/robust-predicates/util.js
+@@ -0,0 +1,138 @@
++export const epsilon = 1.1102230246251565e-16;
++export const splitter = 134217729;
++export const resulterrbound = (3 + 8 * epsilon) * epsilon;
++
++// fast_expansion_sum_zeroelim routine from original code
++export function sum(elen, e, flen, f, h) {
++    let Q, Qnew, hh, bvirt;
++    let enow = e[0];
++    let fnow = f[0];
++    let eindex = 0;
++    let findex = 0;
++    if ((fnow > enow) === (fnow > -enow)) {
++        Q = enow;
++        enow = e[++eindex];
++    } else {
++        Q = fnow;
++        fnow = f[++findex];
++    }
++    let hindex = 0;
++    if (eindex < elen && findex < flen) {
++        if ((fnow > enow) === (fnow > -enow)) {
++            Qnew = enow + Q;
++            hh = Q - (Qnew - enow);
++            enow = e[++eindex];
++        } else {
++            Qnew = fnow + Q;
++            hh = Q - (Qnew - fnow);
++            fnow = f[++findex];
++        }
++        Q = Qnew;
++        if (hh !== 0) {
++            h[hindex++] = hh;
++        }
++        while (eindex < elen && findex < flen) {
++            if ((fnow > enow) === (fnow > -enow)) {
++                Qnew = Q + enow;
++                bvirt = Qnew - Q;
++                hh = Q - (Qnew - bvirt) + (enow - bvirt);
++                enow = e[++eindex];
++            } else {
++                Qnew = Q + fnow;
++                bvirt = Qnew - Q;
++                hh = Q - (Qnew - bvirt) + (fnow - bvirt);
++                fnow = f[++findex];
++            }
++            Q = Qnew;
++            if (hh !== 0) {
++                h[hindex++] = hh;
++            }
++        }
++    }
++    while (eindex < elen) {
++        Qnew = Q + enow;
++        bvirt = Qnew - Q;
++        hh = Q - (Qnew - bvirt) + (enow - bvirt);
++        enow = e[++eindex];
++        Q = Qnew;
++        if (hh !== 0) {
++            h[hindex++] = hh;
++        }
++    }
++    while (findex < flen) {
++        Qnew = Q + fnow;
++        bvirt = Qnew - Q;
++        hh = Q - (Qnew - bvirt) + (fnow - bvirt);
++        fnow = f[++findex];
++        Q = Qnew;
++        if (hh !== 0) {
++            h[hindex++] = hh;
++        }
++    }
++    if (Q !== 0 || hindex === 0) {
++        h[hindex++] = Q;
++    }
++    return hindex;
++}
++
++export function sum_three(alen, a, blen, b, clen, c, tmp, out) {
++    return sum(sum(alen, a, blen, b, tmp), tmp, clen, c, out);
++}
++
++// scale_expansion_zeroelim routine from oritinal code
++export function scale(elen, e, b, h) {
++    let Q, sum, hh, product1, product0;
++    let bvirt, c, ahi, alo, bhi, blo;
++
++    c = splitter * b;
++    bhi = c - (c - b);
++    blo = b - bhi;
++    let enow = e[0];
++    Q = enow * b;
++    c = splitter * enow;
++    ahi = c - (c - enow);
++    alo = enow - ahi;
++    hh = alo * blo - (Q - ahi * bhi - alo * bhi - ahi * blo);
++    let hindex = 0;
++    if (hh !== 0) {
++        h[hindex++] = hh;
++    }
++    for (let i = 1; i < elen; i++) {
++        enow = e[i];
++        product1 = enow * b;
++        c = splitter * enow;
++        ahi = c - (c - enow);
++        alo = enow - ahi;
++        product0 = alo * blo - (product1 - ahi * bhi - alo * bhi - ahi * blo);
++        sum = Q + product0;
++        bvirt = sum - Q;
++        hh = Q - (sum - bvirt) + (product0 - bvirt);
++        if (hh !== 0) {
++            h[hindex++] = hh;
++        }
++        Q = product1 + sum;
++        hh = sum - (Q - product1);
++        if (hh !== 0) {
++            h[hindex++] = hh;
++        }
++    }
++    if (Q !== 0 || hindex === 0) {
++        h[hindex++] = Q;
++    }
++    return hindex;
++}
++
++export function negate(elen, e) {
++    for (let i = 0; i < elen; i++) e[i] = -e[i];
++    return elen;
++}
++
++export function estimate(elen, e) {
++    let Q = e[0];
++    for (let i = 1; i < elen; i++) Q += e[i];
++    return Q;
++}
++
++export function vec(n) {
++    return new Float64Array(n);
++}
