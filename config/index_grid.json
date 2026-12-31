@@ -4,6 +4,10 @@
   "active_cell_id": "github_api_daily_v2",
   "parameters": {
     "per_query_limit": { "type": "integer_range", "low": 3, "active": 12, "high": 30 },
+    "max_shrink_percent": { "type": "integer_range", "low": 0, "active": 5, "high": 100 },
+    "percent_base": { "type": "choice", "values": [100], "active": 100, "low": 100, "high": 100 },
+    "recheck_per_run": { "type": "integer_range", "low": 0, "active": 150, "high": 800 },
+    "gone_http_statuses": { "type": "choice", "values": [[404, 410, 451]], "active": [404, 410, 451] },
     "max_description_chars": { "type": "integer_range", "low": 60, "active": 200, "high": 500 },
     "max_topics_per_entry": { "type": "integer_range", "low": 1, "active": 6, "high": 15 },
     "http_timeout_seconds": { "type": "integer_range", "low": 5, "active": 20, "high": 60 },
@@ -50,6 +54,18 @@
   ],
   "forbidden_substrings": [],
   "deny_substrings": ["some-many-books", "insightface", "cybersecurity", "berkshire", "redamon", "book-list"],
+  "featured": [
+    { "repo": "godotengine/godot", "why": "a complete free game engine with its own editor, and the usual place to start a 2D or 3D game." },
+    { "repo": "phaserjs/phaser", "why": "the quickest way to a game that runs in a browser tab." },
+    { "repo": "mrdoob/three.js", "why": "the base of most 3D on the web; much else in this list builds on it." },
+    { "repo": "remotion-dev/remotion", "why": "write a video as React components and render it to MP4." },
+    { "repo": "ManimCommunity/manim", "why": "explanatory animation from Python code, with documentation a newcomer can follow." },
+    { "repo": "motion-canvas/motion-canvas", "why": "animations written in TypeScript, with a live preview and a timeline." },
+    { "repo": "ahujasid/mcp-for-blender", "why": "lets an AI assistant drive Blender, the easiest way to try 3D modelling by prompt." },
+    { "repo": "Coding-Solo/godot-mcp", "why": "lets an AI assistant start the Godot editor, run a project and read the errors." },
+    { "repo": "aseprite/aseprite", "why": "the standard tool for pixel art and sprite animation. Read its licence: the source is open, the built program is sold." },
+    { "repo": "anthropics/skills", "why": "the reference collection of agent skills; read it to learn the format before you take skills from elsewhere." }
+  ],
   "categories": [
     { "id": "game_design", "label": "Game Design & Engines", "queries": ["godot engine OR bevy OR phaser game", "game design AI procedural generation"] },
     { "id": "ai_code", "label": "AI Code & Agent Harnesses", "queries": ["AI coding agent framework MCP", "LLM code orchestration harness"] },

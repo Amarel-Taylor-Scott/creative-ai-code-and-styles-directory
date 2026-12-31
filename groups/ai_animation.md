@@ -1,0 +1,48 @@
+# AI Animation & Motion
+
+All 42 repositories of this group, sorted by stars. Refreshed on `2026-12-31`. [Back to the overview](../README.md)
+
+| Repository | Stars | Language | License | Last Push | Description |
+| :--- | ---: | :--- | :--- | :--- | :--- |
+| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 117,572 | `TypeScript` | `Apache-2.0` | `2026-12-31` | Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen. |
+| [3b1b/manim](https://github.com/3b1b/manim) | 98,418 | `Python` | `MIT` | `2026-09-09` | Animation engine for explanatory math videos |
+| [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | 92,251 | `Python` | `AGPL-3.0` | `2026-12-28` | Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from scripting and animation to voiceovers, editing |
+| [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) | 87,939 | `Python` | `MIT` | `2026-12-31` | AI turns documents or topics into real, native PowerPoint decks-with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support |
+| [animate-css/animate.css](https://github.com/animate-css/animate.css) | 83,186 | `CSS` | `NOASSERTION` | `2024-07-29` | 🍿 A cross-browser library of CSS animations. As easy to use as an easy thing. |
+| [remotion-dev/remotion](https://github.com/remotion-dev/remotion) | 82,746 | `TypeScript` | `NOASSERTION` | `2026-12-31` | 🎥      Make videos programmatically with React |
+| [juliangarnier/anime](https://github.com/juliangarnier/anime) | 76,801 | `JavaScript` | `MIT` | `2026-12-16` | JavaScript animation engine |
+| [MisterBooo/LeetCodeAnimation](https://github.com/MisterBooo/LeetCodeAnimation) | 76,717 | `Java` | `UNKNOWN` | `2026-12-22` | Demonstrate all the questions on LeetCode in the form of animation.（用动画的形式呈现解LeetCode题目的思路,完整单步/回看/变速/语音讲解在 algomooc.com） |
+| [emilkowalski/skills](https://github.com/emilkowalski/skills) | 69,678 | `Markdown` | `MIT` | `2026-12-28` | Skills for Designers and Engineers. |
+| [algorithm-visualizer/algorithm-visualizer](https://github.com/algorithm-visualizer/algorithm-visualizer) | 49,932 | `JavaScript` | `MIT` | `2024-06-09` | :fireworks:Interactive Online Platform that Visualizes Algorithms from Code |
+| [ManimCommunity/manim](https://github.com/ManimCommunity/manim) | 45,267 | `Python` | `MIT` | `2026-12-30` | A community-maintained Python framework for creating mathematical animations. |
+| [aseprite/aseprite](https://github.com/aseprite/aseprite) | 41,947 | `C++` | `UNKNOWN` | `2026-12-30` | Animated sprite editor & pixel art tool (Windows, macOS, Linux) |
+| [PhilJay/MPAndroidChart](https://github.com/PhilJay/MPAndroidChart) | 38,175 | `Kotlin` | `Apache-2.0` | `2026-10-09` | A powerful 🚀 Android chart view / graph view library, supporting line- bar- pie- radar- bubble- and candlestick charts as well as scaling, panning and animations. |
+| [GraphiteEditor/Graphite](https://github.com/GraphiteEditor/Graphite) | 28,509 | `Rust` | `Apache-2.0` | `2026-12-31` | Community-built comprehensive 2D content creation appplication for graphic design, digital art, and interactive real-time motion graphics powered by a node-based procedural graphics engine |
+| [img2threejs/img2threejs](https://github.com/img2threejs/img2threejs) | 24,411 | `Python` | `Apache-2.0` | `2026-12-31` | Rebuild the object in a reference image as a code-only, procedural, quality-gated, animation-ready Three.js model. Token-efficient image-to-3D. |
+| [motion-canvas/motion-canvas](https://github.com/motion-canvas/motion-canvas) | 21,861 | `TypeScript` | `MIT` | `2026-07-02` | Visualize Your Ideas With Code |
+| [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | 16,867 | `TypeScript` | `MIT` | `2026-12-26` | Cinematic launch films and motion design from code, directed by your coding agent. |
+| [dmtrKovalenko/fframes](https://github.com/dmtrKovalenko/fframes) | 8,647 | `Rust` | `MIT` | `2026-12-31` | programmatic video rendering framework that is actually fast |
+| [cth9191/animate](https://github.com/cth9191/animate) | 3,225 | `JavaScript` | `MIT` | `2026-10-05` | Procedural animation in any style for Claude Code: short single-file canvas videos with story, look and storyboard check-ins. 7 built-in styles or one matched from your references, your own music (bea |
+| [haidrrrry/claude-remotion-skill](https://github.com/haidrrrry/claude-remotion-skill) | 2,111 | `TypeScript` | `MIT` | `2026-12-24` | Open-source Claude agent skill that teaches Claude Code, Claude Desktop & Claude AI to create and edit professional motion graphics videos with Remotion. AI video editing, B-roll, captions, sound desi |
+| [openvideodev/react-video-editor](https://github.com/openvideodev/react-video-editor) | 1,862 | `TypeScript` | `NOASSERTION` | `2026-06-30` | Online react video editor using remotion. Capcut and canva clone. |
+| [vinhhien112/img2obj](https://github.com/vinhhien112/img2obj) | 1,700 | `Python` | `MIT` | `2026-08-06` | Codex plugin that turns attached object images into code-only, animation-ready procedural Three.js models. |
+| [motion-canvas/examples](https://github.com/motion-canvas/examples) | 1,189 | `JavaScript` | `MIT` | `2024-03-21` | A set of examples for Motion Canvas |
+| [keijiro/PuppetTest](https://github.com/keijiro/PuppetTest) | 946 | `C#` | `UNKNOWN` | `2022-08-31` | An experiment in procedural dance animation |
+| [jaisurya-dev-art/rigby2d](https://github.com/jaisurya-dev-art/rigby2d) | 847 | `JavaScript` | `Apache-2.0` | `2026-12-30` | Open-source 2D skeletal animation editor for games and film. AutoRig layered PSDs, animate with meshes, IK and physics, lip-sync from audio, render video, export JSON/.skel. JavaScript, Rust, Godot, U |
+| [polygonjs/polygonjs](https://github.com/polygonjs/polygonjs) | 837 | `TypeScript` | `MIT` | `2026-08-08` | node-based WebGL design tool |
+| [Noniv/snowflow_demo](https://github.com/Noniv/snowflow_demo) | 641 | `JavaScript` | `MIT` | `2026-07-28` | A real-time procedural snow rendering demo built with WebGPU, Babylon.js and hand-written WGSL. Features GPU-generated terrain, snow deformation, procedural characters, cloth, surf wakes, water spells |
+| [Ajian-Motion/ajian-motion](https://github.com/Ajian-Motion/ajian-motion) | 460 | `HTML` | `MIT` | `2026-12-31` | Procedural human animation with editable gestures, pose reconstruction, an offline viewer and a Codex Skill. |
+| [wdas/SeExpr](https://github.com/wdas/SeExpr) | 434 | `C++` | `NOASSERTION` | `2026-01-27` | SeExpr is an embeddable, arithmetic expression language that enables flexible artistic control and customization in creating computer graphics images. Example uses include procedural geometry synthesi |
+| [voxell-tech/motiongfx](https://github.com/voxell-tech/motiongfx) | 426 | `Rust` | `Apache-2.0` | `2026-12-30` | Backend agnostic motion graphics creation framework. |
+| [Sopiro/Unity-Procedural-Animation](https://github.com/Sopiro/Unity-Procedural-Animation) | 411 | `C#` | `MIT` | `2022-12-08` | Procedural Animation in Unity |
+| [ehsan-mohammadi/Aim-IK](https://github.com/ehsan-mohammadi/Aim-IK) | 358 | `C#` | `MIT` | `2022-08-16` | A Unity package, to procedurally orientate the character's head (and spine) in a direction without using any animation data. |
+| [neka-nat/cad3dify](https://github.com/neka-nat/cad3dify) | 345 | `Python` | `MIT` | `2026-04-07` | 2D to 3D CAD Conversion Using VLM |
+| [HypoX64/Deep3D](https://github.com/HypoX64/Deep3D) | 232 | `Python` | `GPL-3.0` | `2022-05-13` | Real-Time end-to-end 2D-to-3D Video Conversion, based on deep learning. |
+| [combatwombat/tiefling](https://github.com/combatwombat/tiefling) | 142 | `JavaScript` | `MIT` | `2026-07-22` | 2D-to-3D image generator and viewer: https://tiefling.app |
+| [cvg/3D-MOOD](https://github.com/cvg/3D-MOOD) | 127 | `Python` | `Apache-2.0` | `2025-10-14` | [ICCV'25] 3D-MOOD: Lifting 2D to 3D for Monocular Open-Set Object Detection |
+| [naveen-annam/creativly.ai-brand-video-remotion](https://github.com/naveen-annam/creativly.ai-brand-video-remotion) | 100 | `TypeScript` | `MIT` | `2026-02-21` | Creativly.ai brand video - 17 cinematic scenes, 13 transitions, 12,000+ lines of React. Built with Remotion + Claude Code + Remotion Best Practices Skill. |
+| [gestura-ai/stick-gen](https://github.com/gestura-ai/stick-gen) | 37 | `Python` | `NOASSERTION` | `2026-12-23` | Dual-phase generative model for creating realistic stick figure animations from text prompts. |
+| [MvRicciutelli/SAM-Stickman-Animation-Maker](https://github.com/MvRicciutelli/SAM-Stickman-Animation-Maker) | 20 | `C++` | `NOASSERTION` | `2026-12-30` | Free stick figure animation software for Windows. Draw, rig, animate and export your animation as a video |
+| [vallahrich/stickman-mcp](https://github.com/vallahrich/stickman-mcp) | 10 | `TypeScript` | `MIT` | `2026-12-28` | Deterministic 2D stick-figure animation & multi-scene movie engine with a local MCP server (SVG, HTML, MP4, transparent WebM) |
+| [giorgosn/wallbrawl](https://github.com/giorgosn/wallbrawl) | 9 | `JavaScript` | `MIT` | `2026-07-06` | Projection-mapped stick figure fighting game - turn any wall into a 2-player arena with a projector. Vanilla JS + HTML5 Canvas, zero dependencies. |
+| [mariobilly/stick-figure-studio](https://github.com/mariobilly/stick-figure-studio) | 7 | `JavaScript` | `MIT` | `2026-10-31` | A 2D animation studio in the browser: rigged characters, IK, timeline, camera, sound, MP4 export, and an MCP server so Claude Code can direct it. |

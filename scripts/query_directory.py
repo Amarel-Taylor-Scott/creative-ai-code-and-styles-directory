@@ -93,6 +93,8 @@ def search_entries(
     for raw in entries:
         if not isinstance(raw, Mapping):
             continue
+        if str(raw.get("status") or "active") != "active":
+            continue  # archived or gone: kept in the data, not offered in a search
         item = enrich_entry(raw, grid)
         stars = int(item.get("stars") or 0)
         if min_stars is not None and stars < int(min_stars):
