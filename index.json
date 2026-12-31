@@ -1,7 +1,7 @@
 {
   "schema_id": "universal.public_directory_index.v1",
   "repo": "Amarel-Taylor-Scott/creative-ai-code-and-styles-directory",
-  "updated_at": "2026-12-31T20:07:55.105185+00:00",
+  "updated_at": "2026-12-31T20:10:29.717016+00:00",
   "license": "MIT",
   "total_repositories": 717,
   "listed_repositories": 703,
@@ -20,7 +20,7 @@
   ],
   "fetch_errors": [],
   "preserved_from_previous": 628,
-  "rechecked_this_run": 0,
+  "rechecked_this_run": 150,
   "entries": [
     {
       "repo": "mattpocock/skills",
@@ -78,7 +78,7 @@
       "url": "https://github.com/affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "stars": 332647,
-      "forks": 48378,
+      "forks": 48379,
       "language": "JavaScript",
       "spdx_id": "MIT",
       "topics": [
@@ -99,8 +99,7 @@
       "id": "affaan-m/ECC",
       "raw_readme_url": "https://raw.githubusercontent.com/affaan-m/ECC/main/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "id": "firecrawl/firecrawl",
@@ -135,7 +134,7 @@
       "repo": "anthropics/skills",
       "url": "https://github.com/anthropics/skills",
       "description": "Public repository for Agent Skills",
-      "stars": 214021,
+      "stars": 214022,
       "forks": 24985,
       "language": "Python",
       "spdx_id": "UNKNOWN",
@@ -152,8 +151,7 @@
       "id": "anthropics/skills",
       "raw_readme_url": "https://raw.githubusercontent.com/anthropics/skills/main/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
@@ -278,12 +276,12 @@
       "language": "JavaScript",
       "spdx_id": "CC-BY-4.0",
       "topics": [
+        "astro",
         "awesome-list",
-        "javascript",
-        "snippets",
-        "learning-resources",
-        "learn-to-code",
-        "programming"
+        "css",
+        "education",
+        "es6-javascript",
+        "git"
       ],
       "pushed_at": "2026-12-23",
       "categories": [
@@ -295,8 +293,7 @@
       "id": "Chalarangelo/30-seconds-of-code",
       "raw_readme_url": "https://raw.githubusercontent.com/Chalarangelo/30-seconds-of-code/master/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "JuliusBrussee/caveman",
@@ -684,26 +681,25 @@
       ],
       "url": "https://github.com/ComposioHQ/awesome-claude-skills",
       "raw_readme_url": "https://raw.githubusercontent.com/ComposioHQ/awesome-claude-skills/master/README.md",
-      "stars": 82580,
+      "stars": 82582,
       "forks": 10688,
       "language": "Python",
       "spdx_id": "UNKNOWN",
       "pushed_at": "2026-09-18",
       "topics": [
-        "claude",
-        "claude-code",
         "agent-skills",
         "ai-agents",
         "antigravity",
-        "automation"
+        "automation",
+        "claude",
+        "claude-code"
       ],
       "description": "A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows",
       "verified_date": "2026-12-31",
       "tier": "popular_2000plus",
       "discovery_vertical": "ai_skills_and_directories",
       "status_checked": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "id": "juliangarnier/anime",
@@ -764,7 +760,7 @@
       ],
       "url": "https://github.com/bilawalsidhu/gods-eye-view",
       "raw_readme_url": "https://raw.githubusercontent.com/bilawalsidhu/gods-eye-view/main/README.md",
-      "stars": 70900,
+      "stars": 70899,
       "forks": 14085,
       "language": "JavaScript",
       "spdx_id": "NOASSERTION",
@@ -790,7 +786,7 @@
       ],
       "url": "https://github.com/emilkowalski/skills",
       "raw_readme_url": "https://raw.githubusercontent.com/emilkowalski/skills/main/README.md",
-      "stars": 69678,
+      "stars": 69679,
       "forks": 4264,
       "language": "Markdown",
       "spdx_id": "MIT",
@@ -934,19 +930,18 @@
       "pushed_at": "2026-12-30",
       "topics": [
         "bevy",
-        "gamedev",
+        "game-development",
         "game-engine",
+        "gamedev",
         "open-source",
-        "rust",
-        "game-development"
+        "rust"
       ],
       "description": "A refreshingly simple data-driven game engine built in Rust",
       "verified_date": "2026-12-31",
       "tier": "popular_2000plus",
       "discovery_vertical": "other_game_engine_mcp",
       "status_checked": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "id": "algorithm-visualizer/algorithm-visualizer",
@@ -1283,11 +1278,11 @@
       "spdx_id": "Apache-2.0",
       "topics": [
         "ai",
-        "diagrams",
         "architecture-diagram",
         "claude-code",
+        "deepseek-harness",
         "diagram-generator",
-        "draw-io"
+        "diagrams"
       ],
       "pushed_at": "2026-12-31",
       "categories": [
@@ -1299,8 +1294,7 @@
       "id": "DayuanJiang/next-ai-draw-io",
       "raw_readme_url": "https://raw.githubusercontent.com/DayuanJiang/next-ai-draw-io/main/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "id": "FreeCAD/FreeCAD",
@@ -1542,26 +1536,25 @@
       ],
       "url": "https://github.com/alirezarezvani/claude-skills",
       "raw_readme_url": "https://raw.githubusercontent.com/alirezarezvani/claude-skills/main/README.md",
-      "stars": 31818,
+      "stars": 31817,
       "forks": 4332,
       "language": "Python",
       "spdx_id": "MIT",
       "pushed_at": "2026-12-31",
       "topics": [
+        "agent-plugins",
+        "agent-skills",
         "agentic-ai",
+        "ai-coding-agent",
         "anthropic-claude",
-        "claude-ai",
-        "claude-code",
-        "claude-skills",
-        "claude-code-skills"
+        "claude-ai"
       ],
       "description": "410 Claude Code skills & agent skills & plugins (120+ Agents, custom commands, 410+ skills, customizable references, scripts)for Claude Code, Codex, Gemini CLI, Cursor, and 8 more coding agents - engi",
       "verified_date": "2026-12-31",
       "tier": "popular_2000plus",
       "discovery_vertical": "ai_skills_and_directories",
       "status_checked": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "id": "4ian/GDevelop",
@@ -1717,20 +1710,19 @@
       "spdx_id": "Apache-2.0",
       "pushed_at": "2026-12-30",
       "topics": [
-        "webgl",
-        "webgl2",
         "3d",
+        "babylon",
         "game-development",
-        "webvr",
-        "babylon"
+        "game-engine",
+        "game-engine-3d",
+        "typescript"
       ],
       "description": "Babylon.js is a powerful, beautiful, simple, and open game and rendering engine packed into a friendly JavaScript framework.",
       "verified_date": "2026-12-31",
       "tier": "popular_2000plus",
       "discovery_vertical": "web_html5_game_engines",
       "status_checked": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "id": "mxgmn/WaveFunctionCollapse",
@@ -1799,11 +1791,11 @@
       "language": "C++",
       "spdx_id": "NOASSERTION",
       "topics": [
-        "b3d",
-        "animation",
         "3d",
-        "modeling",
+        "animation",
+        "b3d",
         "computer-graphics",
+        "modeling",
         "rendering"
       ],
       "pushed_at": "2026-12-31",
@@ -1816,8 +1808,7 @@
       "id": "blender/blender",
       "raw_readme_url": "https://raw.githubusercontent.com/blender/blender/main/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "id": "img2threejs/img2threejs",
@@ -2014,7 +2005,7 @@
       "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
       "raw_readme_url": "https://raw.githubusercontent.com/gamedev-skills/awesome-gamedev-agent-skills/main/README.md",
       "stars": 19765,
-      "forks": 2152,
+      "forks": 2153,
       "language": "Python",
       "spdx_id": "Apache-2.0",
       "pushed_at": "2026-12-31",
@@ -2134,18 +2125,17 @@
       "topics": [
         "ai",
         "ai-integration",
-        "mcp",
-        "unity",
         "anthropic",
-        "claude"
+        "claude",
+        "copilot",
+        "cursor"
       ],
       "description": "Unity MCP acts as a bridge between AI assistants and your Unity Editor. Give your LLM tools to manage assets, control scenes, edit scripts, and automate tasks within Unity.",
       "verified_date": "2026-12-31",
       "tier": "popular_2000plus",
       "discovery_vertical": "other_game_engine_mcp",
       "status_checked": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "id": "Leonxlnx/cinetic",
@@ -2468,8 +2458,7 @@
       "description": "Code for the manim-generated scenes used in 3blue1brown videos",
       "verified_date": "2026-12-31",
       "status_checked": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "id": "Orama-Interactive/Pixelorama",
@@ -2539,11 +2528,11 @@
       "language": "",
       "spdx_id": "CC-BY-4.0",
       "topics": [
-        "godot",
-        "godot-engine",
         "awesome",
         "awesome-list",
-        "game-development"
+        "game-development",
+        "godot",
+        "godot-engine"
       ],
       "pushed_at": "2026-11-09",
       "categories": [
@@ -2555,8 +2544,7 @@
       "id": "Calinou/awesome-godot",
       "raw_readme_url": "https://raw.githubusercontent.com/Calinou/awesome-godot/master/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "fogleman/Craft",
@@ -2596,7 +2584,7 @@
       ],
       "url": "https://github.com/arjun988/blender-skills",
       "raw_readme_url": "https://raw.githubusercontent.com/arjun988/blender-skills/main/README.md",
-      "stars": 10522,
+      "stars": 10523,
       "forks": 870,
       "language": "TypeScript",
       "spdx_id": "MIT",
@@ -2614,8 +2602,7 @@
       "tier": "popular_2000plus",
       "discovery_vertical": "blender_mcp_and_control",
       "status_checked": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "QianMo/Game-Programmer-Study-Notes",
@@ -2655,12 +2642,12 @@
       "language": "Python",
       "spdx_id": "GPL-3.0",
       "topics": [
-        "blender",
+        "3d",
+        "3d-map",
+        "3dgis",
         "addon",
-        "geospatial",
-        "gis",
-        "shapefile",
-        "delaunay-triangulation"
+        "basemap",
+        "blender"
       ],
       "pushed_at": "2025-12-20",
       "categories": [
@@ -2672,8 +2659,7 @@
       "id": "domlysz/BlenderGIS",
       "raw_readme_url": "https://raw.githubusercontent.com/domlysz/BlenderGIS/master/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "xorbitsai/inference",
@@ -2815,8 +2801,7 @@
       "tier": "popular_2000plus",
       "discovery_vertical": "animation_and_video_as_code",
       "status_checked": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "carson-katri/dream-textures",
@@ -2843,8 +2828,7 @@
       "id": "carson-katri/dream-textures",
       "raw_readme_url": "https://raw.githubusercontent.com/carson-katri/dream-textures/main/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "id": "agmmnn/awesome-blender",
@@ -2861,20 +2845,19 @@
       "spdx_id": "CC0-1.0",
       "pushed_at": "2026-12-31",
       "topics": [
-        "blender",
-        "awesome",
-        "awesome-list",
-        "blender-addon",
         "3d",
-        "3d-models"
+        "3d-assets",
+        "3d-modeling",
+        "3d-models",
+        "awesome",
+        "awesome-list"
       ],
       "description": "\ud83d\udc35 A curated list of awesome Blender add-ons, 3D assets, tutorials, and AI/MCP tools - with a web app & MCP server.",
       "verified_date": "2026-12-31",
       "tier": "popular_2000plus",
       "discovery_vertical": "blender_mcp_and_control",
       "status_checked": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "id": "htdt/godogen",
@@ -2940,11 +2923,11 @@
       "language": "ShaderLab",
       "spdx_id": "MIT",
       "topics": [
-        "outline",
         "character",
-        "urp",
-        "shader",
         "hlsl",
+        "lit",
+        "outline",
+        "shader",
         "toon"
       ],
       "pushed_at": "2026-07-02",
@@ -2957,8 +2940,7 @@
       "id": "ColinLeung-NiloCat/UnityURPToonLitShaderExample",
       "raw_readme_url": "https://raw.githubusercontent.com/ColinLeung-NiloCat/UnityURPToonLitShaderExample/master/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "a1studmuffin/SpaceshipGenerator",
@@ -2969,12 +2951,12 @@
       "language": "Python",
       "spdx_id": "NOASSERTION",
       "topics": [
-        "python",
+        "3d",
         "blender-scripts",
-        "spaceship",
-        "procedural-generation",
         "game-development",
-        "3d"
+        "procedural-generation",
+        "python",
+        "spaceship"
       ],
       "pushed_at": "2024-05-25",
       "categories": [
@@ -2986,8 +2968,7 @@
       "id": "a1studmuffin/SpaceshipGenerator",
       "raw_readme_url": "https://raw.githubusercontent.com/a1studmuffin/SpaceshipGenerator/master/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "mob-sakai/UIEffect",
@@ -3066,8 +3047,7 @@
       "id": "ddean2009/MoneyPrinterPlus",
       "raw_readme_url": "https://raw.githubusercontent.com/ddean2009/MoneyPrinterPlus/main/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "id": "Coding-Solo/godot-mcp",
@@ -3191,12 +3171,12 @@
       "language": "Python",
       "spdx_id": "MIT",
       "topics": [
-        "video-editing",
-        "youtube-shorts",
-        "shorts-maker",
+        "2short-ai-alternative",
         "ai-clip-generator",
         "ai-clipping",
-        "auto-clip"
+        "auto-clip",
+        "auto-crop",
+        "highlight-detection"
       ],
       "pushed_at": "2026-12-18",
       "categories": [
@@ -3208,8 +3188,7 @@
       "id": "Anil-matcha/AI-Youtube-Shorts-Generator",
       "raw_readme_url": "https://raw.githubusercontent.com/Anil-matcha/AI-Youtube-Shorts-Generator/main/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "id": "RodZill4/material-maker",
@@ -3219,7 +3198,7 @@
       ],
       "url": "https://github.com/RodZill4/material-maker",
       "raw_readme_url": "https://raw.githubusercontent.com/RodZill4/material-maker/master/README.md",
-      "stars": 6910,
+      "stars": 6911,
       "forks": 531,
       "language": "GDScript",
       "spdx_id": "MIT",
@@ -3332,12 +3311,12 @@
       "language": "TypeScript",
       "spdx_id": "MIT",
       "topics": [
-        "subtitle",
-        "translate",
-        "whisper",
-        "whisper-cpp",
         "deepseek",
-        "ollama"
+        "faster-whisper",
+        "fireredasr",
+        "funasr",
+        "ollama",
+        "openai"
       ],
       "pushed_at": "2026-12-31",
       "categories": [
@@ -3349,8 +3328,7 @@
       "id": "buxuku/SmartSub",
       "raw_readme_url": "https://raw.githubusercontent.com/buxuku/SmartSub/main/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "id": "JannisX11/blockbench",
@@ -3533,11 +3511,11 @@
       "spdx_id": "NOASSERTION",
       "topics": [
         "3d",
-        "tool",
-        "texturing",
-        "painting",
+        "animation",
         "armorpaint",
-        "animation"
+        "modeling",
+        "painting",
+        "pbr"
       ],
       "pushed_at": "2026-12-30",
       "categories": [
@@ -3549,8 +3527,7 @@
       "id": "armory3d/armory",
       "raw_readme_url": "https://raw.githubusercontent.com/armory3d/armory/main/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "id": "patriciogonzalezvivo/glslViewer",
@@ -3597,20 +3574,19 @@
       "spdx_id": "MIT",
       "pushed_at": "2026-11-24",
       "topics": [
-        "level-editor",
         "2d",
+        "electron",
         "game-development",
         "haxe",
         "haxe-libs",
-        "electron"
+        "level-editor"
       ],
       "description": "Modern, lightweight and efficient 2D level editor",
       "verified_date": "2026-12-31",
       "tier": "popular_2000plus",
       "discovery_vertical": "other_game_engine_mcp",
       "status_checked": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "mmp/pbrt-v3",
@@ -3780,12 +3756,12 @@
       "language": "Batchfile",
       "spdx_id": "Apache-2.0",
       "topics": [
-        "gamedev",
-        "opengl",
-        "opengl-es",
-        "graphics-engine",
-        "vulkan",
-        "d3d11"
+        "3d-engine",
+        "d3d11",
+        "d3d12",
+        "directx",
+        "directx11",
+        "directx12"
       ],
       "pushed_at": "2026-12-25",
       "categories": [
@@ -3797,8 +3773,7 @@
       "id": "DiligentGraphics/DiligentEngine",
       "raw_readme_url": "https://raw.githubusercontent.com/DiligentGraphics/DiligentEngine/master/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "id": "hi-godot/godot-ai",
@@ -3955,20 +3930,19 @@
       "spdx_id": "MIT",
       "pushed_at": "2026-10-17",
       "topics": [
-        "noise-library",
-        "terrain-generation",
-        "noise-2d",
-        "noise-3d",
-        "noise-algorithms",
-        "noise-generator"
+        "cellular-noise",
+        "cubic-noise",
+        "fractal-algorithms",
+        "hacktoberfest",
+        "noise",
+        "noise-2d"
       ],
       "description": "Fast Portable Noise Library - C# C++ C Java HLSL GLSL JavaScript Rust Go",
       "verified_date": "2026-12-31",
       "tier": "popular_2000plus",
       "discovery_vertical": "procgen_and_shaders",
       "status_checked": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "dawdle-deer/awesome-learn-gamedev",
@@ -3983,8 +3957,8 @@
         "awesome-list",
         "education",
         "game-development",
-        "learning",
-        "list"
+        "gamedev",
+        "learn"
       ],
       "pushed_at": "2026-12-19",
       "categories": [
@@ -3996,8 +3970,7 @@
       "id": "dawdle-deer/awesome-learn-gamedev",
       "raw_readme_url": "https://raw.githubusercontent.com/dawdle-deer/awesome-learn-gamedev/main/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "id": "cloudhead/rx",
@@ -4014,10 +3987,10 @@
       "spdx_id": "GPL-3.0",
       "pushed_at": "2024-01-31",
       "topics": [
-        "pixel",
-        "gamedev",
-        "retro",
         "8bit",
+        "gamedev",
+        "graphics",
+        "pixel",
         "pixel-art",
         "pixel-art-editor"
       ],
@@ -4026,8 +3999,7 @@
       "tier": "popular_2000plus",
       "discovery_vertical": "cc0_game_assets_and_audio",
       "status_checked": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "id": "Rust-GPU/rust-gpu",
@@ -4154,12 +4126,12 @@
       "language": "Rust",
       "spdx_id": "Apache-2.0",
       "topics": [
-        "bevy",
-        "physics",
-        "physics-engine",
         "2d",
         "3d",
-        "rust"
+        "bevy",
+        "game-development",
+        "gamedev",
+        "physics"
       ],
       "pushed_at": "2026-11-30",
       "categories": [
@@ -4171,8 +4143,7 @@
       "id": "avianphysics/avian",
       "raw_readme_url": "https://raw.githubusercontent.com/avianphysics/avian/main/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "PanosK92/SpartanEngine",
@@ -4218,19 +4189,18 @@
       "pushed_at": "2026-12-31",
       "topics": [
         "agent-skills",
+        "aseprite",
+        "canvas",
         "claude-code",
         "codex",
-        "cursor",
-        "fake-3d",
-        "gamedev"
+        "cursor"
       ],
       "description": "ply2d: zero-WebGL 2.5D pixel-art engine (6.9 KiB gzip), model importers, React components, engine adapters, and coding-agent skill.",
       "verified_date": "2026-12-31",
       "tier": "popular_2000plus",
       "discovery_vertical": "web_html5_game_engines",
       "status_checked": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "Calinou/awesome-gamedev",
@@ -4241,11 +4211,11 @@
       "language": "",
       "spdx_id": "CC-BY-SA-4.0",
       "topics": [
+        "awesome",
+        "awesome-list",
         "game",
         "game-development",
-        "awesome",
-        "game-programming",
-        "awesome-list"
+        "game-programming"
       ],
       "pushed_at": "2026-08-25",
       "categories": [
@@ -4257,8 +4227,7 @@
       "id": "Calinou/awesome-gamedev",
       "raw_readme_url": "https://raw.githubusercontent.com/Calinou/awesome-gamedev/master/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "id": "guillaumechereau/goxel",
@@ -4358,18 +4327,17 @@
       "topics": [
         "browser-use",
         "browser-use-agent",
+        "codex",
         "computer-agent",
         "computer-use",
-        "ios-automation",
-        "linux-ai"
+        "computer-use-agent"
       ],
       "description": "CUA built for humans: a computer-use ecosystem for every OS to control your computer, phone, browser, write/debug code.",
       "verified_date": "2026-12-31",
       "tier": "popular_2000plus",
       "discovery_vertical": "browser_and_computer_use_mcp",
       "status_checked": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "id": "sixtysevenlf/dsh-blender-plugin",
@@ -4417,18 +4385,17 @@
       "topics": [
         "accessibility",
         "agent-skills",
-        "computer-use",
-        "desktop-automation",
-        "linux",
-        "mcp"
+        "browser-automation",
+        "claude-code",
+        "codex-cli",
+        "computer-use"
       ],
       "description": "Codex computer use, decoupled from the app, for usage inside any harness.",
       "verified_date": "2026-12-31",
       "tier": "popular_2000plus",
       "discovery_vertical": "browser_and_computer_use_mcp",
       "status_checked": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "Zaneris/passenger",
@@ -4577,8 +4544,7 @@
       "formerly": [
         "cayden970207/nb3-pixel-character-craft"
       ],
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "id": "chongdashu/unreal-mcp",
@@ -4596,16 +4562,15 @@
       "pushed_at": "2025-04-22",
       "topics": [
         "mcp-server",
-        "unreal-engine-5",
-        "modelcontextprotocol"
+        "modelcontextprotocol",
+        "unreal-engine-5"
       ],
       "description": "Enable AI assistant clients like Cursor, Windsurf and Claude Desktop to control Unreal Engine through natural language using the Model Context Protocol (MCP).",
       "verified_date": "2026-12-31",
       "tier": "popular_2000plus",
       "discovery_vertical": "other_game_engine_mcp",
       "status_checked": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "id": "scenario-labs/blender-plugin",
@@ -4757,20 +4722,19 @@
       "spdx_id": "MIT",
       "pushed_at": "2026-10-11",
       "topics": [
-        "cursor",
-        "unity",
-        "unity-package",
-        "mcp",
+        "claudecode",
+        "codex-cli",
         "copilot",
-        "game-development"
+        "cursor",
+        "game-development",
+        "mcp"
       ],
       "description": "Model Context Protocol (MCP) plugin to connect with Unity Editor - designed for Cursor, Claude Code, Codex, Windsurf and other IDEs",
       "verified_date": "2026-12-31",
       "tier": "popular_2000plus",
       "discovery_vertical": "other_game_engine_mcp",
       "status_checked": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "BobbyAnguelov/Esoterica",
@@ -4798,8 +4762,7 @@
       "id": "BobbyAnguelov/Esoterica",
       "raw_readme_url": "https://raw.githubusercontent.com/BobbyAnguelov/Esoterica/main/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "id": "bootchk/resynthesizer",
@@ -4816,18 +4779,17 @@
       "spdx_id": "GPL-3.0",
       "pushed_at": "2026-04-14",
       "topics": [
-        "texture-synthesis",
         "gimp-plugin",
+        "inpainting",
         "style-transfer",
-        "inpainting"
+        "texture-synthesis"
       ],
       "description": "Suite of gimp plugins for texture synthesis",
       "verified_date": "2026-12-31",
       "tier": "rising_medium_100_1999",
       "discovery_vertical": "procedural_textures_and_pbr",
       "status_checked": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "id": "TubeLabHQ/youtube-research-skills",
@@ -5338,18 +5300,17 @@
       "topics": [
         "3d",
         "3d-engine",
+        "agentic-ai",
         "ai-agents",
-        "gltf",
-        "javascript",
-        "mcp"
+        "claude-code",
+        "gaussian-splatting"
       ],
       "description": "An open optimized 3D engine you run in your own pages",
       "verified_date": "2026-12-31",
       "tier": "rising_medium_100_1999",
       "discovery_vertical": "web_html5_game_engines",
       "status_checked": "2026-12-31",
-      "status": "archived",
-      "stale_preserved": true
+      "status": "archived"
     },
     {
       "repo": "paradigms-of-intelligence/swissgl",
@@ -5526,19 +5487,18 @@
       "pushed_at": "2026-12-30",
       "topics": [
         "3d",
+        "3d-resources",
         "animation",
         "awesome",
         "awesome-list",
-        "cgi",
-        "gamedev"
+        "blender"
       ],
       "description": "A searchable CC0 catalog with 5,000 entries across 12 sections for 3D, VFX and game development. Find tools, assets and tutorials, plus production and game studio directories.",
       "verified_date": "2026-12-31",
       "tier": "rising_medium_100_1999",
       "discovery_vertical": "cc0_game_assets_and_audio",
       "status_checked": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "hyperion-mc/hyperion",
@@ -5722,11 +5682,11 @@
       "spdx_id": "Apache-2.0",
       "topics": [
         "clips",
-        "youtube-shorts",
-        "twitch",
-        "youtube",
-        "social-media-automation",
-        "streamer-tools"
+        "content-automation",
+        "content-creator",
+        "creator-tools",
+        "esports",
+        "gta"
       ],
       "pushed_at": "2026-12-30",
       "categories": [
@@ -5738,8 +5698,7 @@
       "id": "ColinGPT9/clips-studio",
       "raw_readme_url": "https://raw.githubusercontent.com/ColinGPT9/clips-studio/main/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "id": "with-pebbly/aseprite-ai-artist",
@@ -6065,20 +6024,19 @@
       "spdx_id": "MIT",
       "pushed_at": "2025-02-13",
       "topics": [
-        "javascript",
-        "svg",
-        "webgl",
-        "html5",
+        "3d",
         "canvas",
-        "webaudio"
+        "html5",
+        "javascript",
+        "physics",
+        "svg"
       ],
       "description": "A lightweight 3D game engine for the web.",
       "verified_date": "2026-12-31",
       "tier": "rising_medium_100_1999",
       "discovery_vertical": "web_html5_game_engines",
       "status_checked": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "id": "ctoldigital/axuse",
@@ -6106,8 +6064,7 @@
       "tier": "rising_medium_100_1999",
       "discovery_vertical": "browser_and_computer_use_mcp",
       "status_checked": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "id": "WenyuChiou/ai-research-skills",
@@ -6199,12 +6156,12 @@
       "language": "Python",
       "spdx_id": "MIT",
       "topics": [
-        "twitch",
         "broadcast",
         "clip",
         "downloader",
         "gui",
-        "live"
+        "live",
+        "m3u8"
       ],
       "pushed_at": "2026-11-09",
       "categories": [
@@ -6216,8 +6173,7 @@
       "id": "devhotteok/TwitchLink",
       "raw_readme_url": "https://raw.githubusercontent.com/devhotteok/TwitchLink/main/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "FronkonGames/Awesome-Gamedev",
@@ -6274,8 +6230,7 @@
       "id": "artbyjazi/autoclip",
       "raw_readme_url": "https://raw.githubusercontent.com/artbyjazi/autoclip/main/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "fenomas/noa",
@@ -6464,8 +6419,7 @@
       "id": "AdamBankz/kick-viewbot",
       "raw_readme_url": "https://raw.githubusercontent.com/AdamBankz/kick-viewbot/main/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "id": "youichi-uda/godot-mcp-pro",
@@ -6648,8 +6602,7 @@
       "tier": "rising_medium_100_1999",
       "discovery_vertical": "procedural_textures_and_pbr",
       "status_checked": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "JaySpiffy/GameAssetStudio",
@@ -6726,16 +6679,15 @@
       "topics": [
         "javascript",
         "quickjs",
-        "webassembly",
-        "typescript"
+        "typescript",
+        "webassembly"
       ],
       "description": "An embeddable, lightweight, secure, high-performance JavaScript engine.",
       "verified_date": "2026-12-31",
       "tier": "rising_medium_100_1999",
       "discovery_vertical": "web_html5_game_engines",
       "status_checked": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "Aseiel/VideoHighlighter",
@@ -6746,12 +6698,12 @@
       "language": "Python",
       "spdx_id": "AGPL-3.0",
       "topics": [
+        "action-recognition-dataset",
         "cuda",
+        "highlight-generation",
+        "local-ai",
         "mac",
-        "openvino",
-        "windows",
-        "yolo",
-        "action-recognition-dataset"
+        "object-detection-pipelines"
       ],
       "pushed_at": "2026-12-23",
       "categories": [
@@ -6763,8 +6715,7 @@
       "id": "Aseiel/VideoHighlighter",
       "raw_readme_url": "https://raw.githubusercontent.com/Aseiel/VideoHighlighter/main/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "id": "AnkleBreaker-Studio/unity-mcp-server",
@@ -6793,8 +6744,7 @@
       "tier": "rising_medium_100_1999",
       "discovery_vertical": "other_game_engine_mcp",
       "status_checked": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "Garinmckayl/anima",
@@ -6857,12 +6807,12 @@
       "language": "GLSL",
       "spdx_id": "MIT",
       "topics": [
-        "shaders",
-        "unity",
-        "unity3d",
-        "unity-3d",
-        "vfx",
-        "gamedev"
+        "game-dev",
+        "gamedev",
+        "gamedevelopment",
+        "graphics",
+        "material",
+        "shaders"
       ],
       "pushed_at": "2018-12-07",
       "categories": [
@@ -6874,8 +6824,7 @@
       "id": "AdultLink/HoloShield",
       "raw_readme_url": "https://raw.githubusercontent.com/AdultLink/HoloShield/master/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "SamurAIGPT/AI-Faceless-Video-Generator",
@@ -6925,8 +6874,7 @@
       "id": "andydevacc/MentionEditText",
       "raw_readme_url": "https://raw.githubusercontent.com/andydevacc/MentionEditText/master/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "cth9191/blender-to-web",
@@ -6954,8 +6902,7 @@
       "id": "cth9191/blender-to-web",
       "raw_readme_url": "https://raw.githubusercontent.com/cth9191/blender-to-web/codex/blender-to-web-workflow/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "dvingerh/PyInstaLive",
@@ -7335,8 +7282,7 @@
       "id": "cosmicstack-labs/mercury-agent-skills",
       "raw_readme_url": "https://raw.githubusercontent.com/cosmicstack-labs/mercury-agent-skills/main/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "VisActor/skills",
@@ -7459,8 +7405,7 @@
       "id": "aj-geddes/claude-code-bmad-skills",
       "raw_readme_url": "https://raw.githubusercontent.com/aj-geddes/claude-code-bmad-skills/main/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "EvoScientist/EvoSkills",
@@ -7520,12 +7465,12 @@
       "language": "C",
       "spdx_id": "MIT",
       "topics": [
-        "game-engine",
-        "gamedev",
+        "alimer",
+        "cross-platform",
+        "direct3d12",
         "game-development",
-        "graphics",
-        "vulkan",
-        "direct3d12"
+        "game-engine",
+        "gamedev"
       ],
       "pushed_at": "2026-12-09",
       "categories": [
@@ -7537,8 +7482,7 @@
       "id": "amerkoleci/alimer",
       "raw_readme_url": "https://raw.githubusercontent.com/amerkoleci/alimer/main/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "LumaryLabsLLC/muxin",
@@ -7718,20 +7662,19 @@
       "spdx_id": "CC0-1.0",
       "pushed_at": "2026-12-29",
       "topics": [
+        "3d",
         "3d-graphics",
         "computer-graphics",
-        "physically-based-rendering",
-        "3d",
-        "rendering",
-        "gamedev"
+        "dataset",
+        "gamedev",
+        "materialx"
       ],
       "description": "A database of physically based values for CG artists.",
       "verified_date": "2026-12-31",
       "tier": "rising_medium_100_1999",
       "discovery_vertical": "procedural_textures_and_pbr",
       "status_checked": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "bnpr/Abnormal",
@@ -7752,8 +7695,7 @@
       "id": "bnpr/Abnormal",
       "raw_readme_url": "https://raw.githubusercontent.com/bnpr/Abnormal/master/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "falseeeeeeeeee/ShaderLibrary",
@@ -7809,11 +7751,11 @@
       "spdx_id": "GPL-3.0",
       "topics": [
         "allegro",
+        "allegro5",
         "android",
-        "gamedev",
         "c",
-        "opensurge",
-        "retro"
+        "engine",
+        "game"
       ],
       "pushed_at": "2026-12-13",
       "categories": [
@@ -7825,8 +7767,7 @@
       "id": "alemart/opensurge",
       "raw_readme_url": "https://raw.githubusercontent.com/alemart/opensurge/master/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "Argon4W/AcceleratedRendering",
@@ -7847,8 +7788,7 @@
       "id": "Argon4W/AcceleratedRendering",
       "raw_readme_url": "https://raw.githubusercontent.com/Argon4W/AcceleratedRendering/main/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "FreePeak/db-mcp-server",
@@ -7948,19 +7888,18 @@
       "pushed_at": "2026-12-26",
       "topics": [
         "agent-skills",
-        "ai-coding-assistant",
-        "claude-skills",
-        "robotics",
+        "agentic-robotics",
         "ai-agents",
-        "claude-code"
+        "ai-coding-assistant",
+        "claude-code",
+        "claude-code-plugin"
       ],
       "description": "Agent skills that make AI coding assistants write production-grade robotics software: ROS 2/ROS 1, perception, testing, bringup, security, LeRobot, imitation and reinforcement learning, MuJoCo and Isa",
       "verified_date": "2026-12-31",
       "tier": "rising_medium_100_1999",
       "discovery_vertical": "ai_skills_and_directories",
       "status_checked": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "InvadingOctopus/octopuskit",
@@ -8076,8 +8015,7 @@
       "id": "carbonengine/trinity",
       "raw_readme_url": "https://raw.githubusercontent.com/carbonengine/trinity/main/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "y4my4my4m/kde-shader-wallpaper",
@@ -8230,8 +8168,7 @@
       "id": "ammaarreshi/RedAlert2-Mac-iOS-iPad",
       "raw_readme_url": "https://raw.githubusercontent.com/ammaarreshi/RedAlert2-Mac-iOS-iPad/main/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "mut-ex/awesome-wm-nice",
@@ -8386,8 +8323,7 @@
       "id": "AcChosen/VR-Stage-Lighting",
       "raw_readme_url": "https://raw.githubusercontent.com/AcChosen/VR-Stage-Lighting/main/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "TripoGrowthLab/awesome-astra-prompts",
@@ -8615,8 +8551,7 @@
       "id": "curtisjamesholt/EasyBPY",
       "raw_readme_url": "https://raw.githubusercontent.com/curtisjamesholt/EasyBPY/master/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "addam/Export-Paper-Model-from-Blender",
@@ -8627,8 +8562,8 @@
       "language": "Python",
       "spdx_id": "UNKNOWN",
       "topics": [
-        "blender-addon",
-        "blender"
+        "blender",
+        "blender-addon"
       ],
       "pushed_at": "2026-05-26",
       "categories": [
@@ -8640,8 +8575,7 @@
       "id": "addam/Export-Paper-Model-from-Blender",
       "raw_readme_url": "https://raw.githubusercontent.com/addam/Export-Paper-Model-from-Blender/master/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "id": "mifsopo1/MifBlender",
@@ -8962,12 +8896,12 @@
       "language": "C++",
       "spdx_id": "BSD-3-Clause",
       "topics": [
-        "quake-engine",
+        "3d-game-engine",
+        "bsp",
         "c-plus-plus",
-        "game-engine",
-        "game-development",
-        "opengl",
-        "openal"
+        "cpp",
+        "fps-engine",
+        "game-development"
       ],
       "pushed_at": "2026-12-31",
       "categories": [
@@ -8979,8 +8913,7 @@
       "id": "DaemonEngine/Daemon",
       "raw_readme_url": "https://raw.githubusercontent.com/DaemonEngine/Daemon/master/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "zzzyuqing/DreamMat",
@@ -9291,12 +9224,12 @@
       "language": "Python",
       "spdx_id": "UNKNOWN",
       "topics": [
-        "retrieval-chatbot",
+        "bark",
+        "database-management",
+        "embedding-models",
         "embedding-vectors",
         "embeddings",
-        "embedding-models",
-        "database-management",
-        "python"
+        "gtts"
       ],
       "pushed_at": "2026-12-28",
       "categories": [
@@ -9308,8 +9241,7 @@
       "id": "BBC-Esq/VectorDB-Plugin",
       "raw_readme_url": "https://raw.githubusercontent.com/BBC-Esq/VectorDB-Plugin/main/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "id": "bubu-brain-com/skills",
@@ -9325,20 +9257,19 @@
       "spdx_id": "MIT",
       "pushed_at": "2026-12-28",
       "topics": [
+        "agent-memory",
         "agent-skills",
         "ai-agents",
-        "claude-skills",
-        "cursor-rules",
-        "mcp",
-        "codex"
+        "ai-memory",
+        "bubu-brain",
+        "claude-skills"
       ],
       "description": "Agent skills for BUBU Brain memory, BUBU DATA over MCP, and PIA-mRNA skill development. Each package includes a SKILL.md, task-specific references and a versioned integrity file. Browse the public cat",
       "verified_date": "2026-12-31",
       "tier": "rising_medium_100_1999",
       "discovery_vertical": "ai_skills_and_directories",
       "status_checked": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "diptools/dip",
@@ -9350,11 +9281,11 @@
       "spdx_id": "NOASSERTION",
       "topics": [
         "bevy-engine",
-        "desktop-app",
-        "dioxus",
-        "rust",
+        "bevy-plugin",
         "cross-platform",
-        "bevy-plugin"
+        "declarative-ui",
+        "desktop-app",
+        "dioxus"
       ],
       "pushed_at": "2026-04-13",
       "categories": [
@@ -9366,8 +9297,7 @@
       "id": "diptools/dip",
       "raw_readme_url": "https://raw.githubusercontent.com/diptools/dip/main/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "danilotpnta/Youtube-Whisper",
@@ -9388,8 +9318,7 @@
       "id": "danilotpnta/Youtube-Whisper",
       "raw_readme_url": "https://raw.githubusercontent.com/danilotpnta/Youtube-Whisper/main/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "leamsigc/ShortsGenerator",
@@ -9513,12 +9442,12 @@
       "language": "C",
       "spdx_id": "GPL-2.0",
       "topics": [
-        "ecs",
-        "flecs",
-        "entity-component-system",
+        "assimp",
         "bgfx",
-        "game-development",
-        "game-engine"
+        "cmake",
+        "data-oriented-design",
+        "ecs",
+        "editor"
       ],
       "pushed_at": "2025-09-02",
       "categories": [
@@ -9530,8 +9459,7 @@
       "id": "clibequilibrium/EquilibriumEngine",
       "raw_readme_url": "https://raw.githubusercontent.com/clibequilibrium/EquilibriumEngine/master/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "id": "neka-nat/cad3dify",
@@ -9572,12 +9500,12 @@
       "language": "",
       "spdx_id": "UNKNOWN",
       "topics": [
-        "youtube",
-        "twitch",
+        "axelchat",
         "broadcast",
-        "streaming",
+        "discord",
         "donation",
-        "axelchat"
+        "goodgame",
+        "kick"
       ],
       "pushed_at": "2026-12-26",
       "categories": [
@@ -9589,8 +9517,7 @@
       "id": "3dproger/AxelChat",
       "raw_readme_url": "https://raw.githubusercontent.com/3dproger/AxelChat/main/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "id": "FunplayAI/funplay-unity-mcp",
@@ -10155,8 +10082,7 @@
       "id": "bagidea/bagidea-office",
       "raw_readme_url": "https://raw.githubusercontent.com/bagidea/bagidea-office/main/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "ForgeAX/forgeax-engine",
@@ -10270,8 +10196,7 @@
       "tier": "rising_medium_100_1999",
       "discovery_vertical": "other_game_engine_mcp",
       "status_checked": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "id": "alphadl/mesh-repair-mcp",
@@ -10288,20 +10213,19 @@
       "spdx_id": "MIT",
       "pushed_at": "2026-12-31",
       "topics": [
+        "3d-modeling",
+        "3d-printing",
+        "ai-agents",
         "blender",
-        "geometry-processing",
-        "mcp-server",
-        "mesh-repair",
-        "python",
-        "triangle-mesh"
+        "build123d",
+        "cad"
       ],
       "description": "A verification and repair layer for AI-generated 3D geometry. Check CAD exports against drawing tolerances, repair mesh defects on a copy, and verify the saved file locally via MCP, CLI, or Python.",
       "verified_date": "2026-12-31",
       "tier": "rising_medium_100_1999",
       "discovery_vertical": "blender_mcp_and_control",
       "status_checked": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "LucasJRamos/spritekiln",
@@ -10376,20 +10300,19 @@
       "spdx_id": "MIT",
       "pushed_at": "2026-12-10",
       "topics": [
-        "glsl",
-        "tonemapping",
-        "tone-mapping",
-        "tone",
         "aces",
-        "uncharted"
+        "agx",
+        "filmic",
+        "filmic-tone-mapping",
+        "glsl",
+        "lottes"
       ],
       "description": "Thirteen tone mapping operators for GLSL and WGSL, as ES module strings and as plain shader files.",
       "verified_date": "2026-12-31",
       "tier": "rising_medium_100_1999",
       "discovery_vertical": "procgen_and_shaders",
       "status_checked": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "id": "HypoX64/Deep3D",
@@ -10488,8 +10411,7 @@
       "tier": "rising_medium_100_1999",
       "discovery_vertical": "ai_skills_and_directories",
       "status_checked": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "Hugobros3/chunkstories",
@@ -10694,20 +10616,19 @@
       "spdx_id": "MIT",
       "pushed_at": "2026-12-16",
       "topics": [
+        "ai-agents",
         "crawl4ai",
-        "llm-tools",
-        "mcp",
-        "mcp-server",
-        "python",
-        "searxng"
+        "crawler",
+        "firecrawl-alternative",
+        "llm",
+        "llm-tools"
       ],
       "description": "Open-source MCP server that gives AI agents web search (SearXNG) and clean Markdown crawling of pages, whole sites and logged-in areas. Self-hosted, no API key. Firecrawl-compatible API planned.",
       "verified_date": "2026-12-31",
       "tier": "rising_medium_100_1999",
       "discovery_vertical": "browser_and_computer_use_mcp",
       "status_checked": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "id": "open-agent-kernel/agent-kernel",
@@ -10925,12 +10846,12 @@
       "language": "Go",
       "spdx_id": "MIT",
       "topics": [
+        "android",
         "bilibili",
         "bilibili-live",
-        "livestream",
-        "recorder",
         "flv",
-        "hls"
+        "hls",
+        "livestream"
       ],
       "pushed_at": "2026-12-31",
       "categories": [
@@ -10942,8 +10863,7 @@
       "id": "bilirec/bilirec",
       "raw_readme_url": "https://raw.githubusercontent.com/bilirec/bilirec/main/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "id": "seehiong/blender-mcp-bridge",
@@ -10984,12 +10904,12 @@
       "language": "Python",
       "spdx_id": "MIT",
       "topics": [
-        "youtube-shorts",
-        "youtube-automation",
-        "faceless-youtube",
-        "shorts-automation",
         "ai-video-generator",
-        "video-automation"
+        "faceless",
+        "faceless-video",
+        "faceless-video-generator",
+        "faceless-youtube",
+        "mcp-server"
       ],
       "pushed_at": "2026-12-08",
       "categories": [
@@ -11001,8 +10921,7 @@
       "id": "Chamanrajragu/purffle-shorts",
       "raw_readme_url": "https://raw.githubusercontent.com/Chamanrajragu/purffle-shorts/main/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "id": "shun126/DungeonGenerator",
@@ -11208,8 +11127,7 @@
       "id": "aveniridm/envion",
       "raw_readme_url": "https://raw.githubusercontent.com/aveniridm/envion/main/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "id": "Tthanh2k6/turbo-browser-mcp",
@@ -11254,20 +11172,19 @@
       "spdx_id": "MIT",
       "pushed_at": "2026-04-16",
       "topics": [
+        "ai",
         "ai-agent",
         "browser-automation",
+        "claude",
         "claude-code",
-        "e2e-testing",
-        "mcp",
-        "playwright"
+        "debugbase"
       ],
       "description": "AI-powered browser automation MCP server for Claude Code. Navigate, click, screenshot, test - all from your terminal.",
       "verified_date": "2026-12-31",
       "tier": "rising_medium_100_1999",
       "discovery_vertical": "browser_and_computer_use_mcp",
       "status_checked": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "id": "jangtrinh/design-os-3d-blender",
@@ -11472,8 +11389,7 @@
       "tier": "rising_medium_100_1999",
       "discovery_vertical": "cc0_game_assets_and_audio",
       "status_checked": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "id": "LukyVj/GSS",
@@ -11554,8 +11470,7 @@
       "tier": "rising_medium_100_1999",
       "discovery_vertical": "animation_and_video_as_code",
       "status_checked": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "pardeike/DecompilerServer",
@@ -11886,8 +11801,7 @@
       "tier": "rising_medium_100_1999",
       "discovery_vertical": "animation_and_video_as_code",
       "status_checked": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "id": "noisefactorllc/noisemaker",
@@ -12175,8 +12089,8 @@
       "spdx_id": "MIT",
       "pushed_at": "2026-12-10",
       "topics": [
-        "glsl",
         "antialiasing",
+        "glsl",
         "smaa",
         "webgl",
         "webgpu",
@@ -12187,8 +12101,7 @@
       "tier": "rising_medium_100_1999",
       "discovery_vertical": "procgen_and_shaders",
       "status_checked": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "id": "Sagargupta16/awesome-skills",
@@ -12366,9 +12279,9 @@
       "language": "Python",
       "spdx_id": "Apache-2.0",
       "topics": [
+        "3d-detection",
         "mamba",
-        "mamba-fusion",
-        "3d-detection"
+        "mamba-fusion"
       ],
       "pushed_at": "2025-08-04",
       "categories": [
@@ -12380,8 +12293,7 @@
       "id": "AutoLab-SAI-SJTU/MambaFusion",
       "raw_readme_url": "https://raw.githubusercontent.com/AutoLab-SAI-SJTU/MambaFusion/main/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "GameDevTecnico/cubos",
@@ -12465,8 +12377,7 @@
       "tier": "rising_medium_100_1999",
       "discovery_vertical": "godot_mcp_and_control",
       "status_checked": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "Brisppy/twitch-archiver",
@@ -12477,10 +12388,10 @@
       "language": "Python",
       "spdx_id": "AGPL-3.0",
       "topics": [
-        "twitch",
         "archiving",
         "downloader",
-        "python"
+        "python",
+        "twitch"
       ],
       "pushed_at": "2026-06-24",
       "categories": [
@@ -12492,8 +12403,7 @@
       "id": "Brisppy/twitch-archiver",
       "raw_readme_url": "https://raw.githubusercontent.com/Brisppy/twitch-archiver/master/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "zhuduowang/Change3D",
@@ -12533,19 +12443,18 @@
       "pushed_at": "2026-12-31",
       "topics": [
         "3d",
-        "blender",
-        "blender-addon",
-        "dcc",
-        "mcp",
-        "model-context-protocol"
+        "3d-modeling",
+        "ai-agents",
+        "animation",
+        "automation",
+        "blender"
       ],
       "description": "Model, unwrap, rig, shade, and render in a live Blender session using typed MCP tools. Inspect and edit Blender scenes directly.",
       "verified_date": "2026-12-31",
       "tier": "novel_low_5_99",
       "discovery_vertical": "blender_mcp_and_control",
       "status_checked": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "id": "TMHSDigital/Free-Game-Dev-Assets",
@@ -12856,20 +12765,19 @@
       "spdx_id": "MIT",
       "pushed_at": "2026-12-10",
       "topics": [
-        "mcp",
-        "mcp-server",
-        "mcp-tools",
         "ai-agent",
         "automation",
-        "browser-automation"
+        "browser-automation",
+        "headless-browser",
+        "headless-chrome",
+        "llm"
       ],
       "description": "This web browser has been designed to help your agent debug and develop complex web applications. (MCP Server)",
       "verified_date": "2026-12-31",
       "tier": "novel_low_5_99",
       "discovery_vertical": "browser_and_computer_use_mcp",
       "status_checked": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "mohad12211/twitch-downloader-gui",
@@ -12997,8 +12905,7 @@
       "tier": "novel_low_5_99",
       "discovery_vertical": "procgen_and_shaders",
       "status_checked": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "orphu/mcdungeon",
@@ -13177,8 +13084,7 @@
       "id": "Boyquotes/awesome_Godot4",
       "raw_readme_url": "https://raw.githubusercontent.com/Boyquotes/awesome_Godot4/main/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "id": "saiedpod-bot/Stickman-Studio",
@@ -13216,11 +13122,11 @@
       "spdx_id": "MIT",
       "topics": [
         "artificial-intelligence",
+        "clip-generator",
         "clips-kitty",
         "gaming",
         "gaming-highlights",
-        "grand-theft-auto",
-        "grand-theft-auto-v"
+        "grand-theft-auto"
       ],
       "pushed_at": "2026-12-27",
       "categories": [
@@ -13232,8 +13138,7 @@
       "id": "ColinGPT9/Grand-Theft-Auto-6-Clips-Kitty-Plugin",
       "raw_readme_url": "https://raw.githubusercontent.com/ColinGPT9/Grand-Theft-Auto-6-Clips-Kitty-Plugin/main/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "id": "regiellis/godot-mcp-go",
@@ -13363,11 +13268,11 @@
       "spdx_id": "UNKNOWN",
       "topics": [
         "ecs",
+        "game-engine",
+        "maui",
         "memory-management",
         "multithreading",
-        "rendering-engine",
-        "vulkan-game-engine",
-        "game-engine"
+        "rendering-engine"
       ],
       "pushed_at": "2026-12-29",
       "categories": [
@@ -13379,8 +13284,7 @@
       "id": "aantropov/sailor",
       "raw_readme_url": "https://raw.githubusercontent.com/aantropov/sailor/main/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "id": "aigengame/godot-agent",
@@ -13397,20 +13301,19 @@
       "spdx_id": "MIT",
       "pushed_at": "2026-12-22",
       "topics": [
-        "godot",
-        "mcp",
-        "structured-output",
+        "ai-game-development",
         "cli",
-        "headless",
-        "godot-ai"
+        "game-development",
+        "gdscript",
+        "godot",
+        "godot-agent"
       ],
       "description": "Godot automation for AI agents to build and verify projects through a CLI, Agent Skill, or MCP server, with structured results, headless operations, and live runtime control.",
       "verified_date": "2026-12-31",
       "tier": "novel_low_5_99",
       "discovery_vertical": "godot_mcp_and_control",
       "status_checked": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "id": "chanx88/cogflo",
@@ -13427,11 +13330,11 @@
       "pushed_at": "2026-12-31",
       "topics": [
         "ai-agent",
+        "ai-automation",
+        "automation",
+        "browser-agent",
         "browser-automation",
-        "chrome-extension",
-        "llm",
-        "mcp",
-        "playwright"
+        "browser-copilot"
       ],
       "description": "Formerly dcc123456/browser-copilot. Cogflo is an AI browser-automation extension for Chrome and Firefox with a side-panel agent, visual workflows, scheduled runs, skills, and an MCP bridge.",
       "verified_date": "2026-12-31",
@@ -13441,8 +13344,7 @@
       "formerly": [
         "dcc123456/browser-copilot"
       ],
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "id": "duykhanhit/stickman-video-studio",
@@ -13651,20 +13553,19 @@
       "spdx_id": "MIT",
       "pushed_at": "2026-12-13",
       "topics": [
+        "accessibility-testing",
+        "ai-agents",
+        "automated-testing",
         "claude-code",
         "cursor",
-        "headless-browser",
-        "qa-automation",
-        "accessibility-testing",
-        "ai-agents"
+        "e2e-testing"
       ],
       "description": "Playwright QA for local and staging apps. Catch broken flows, console errors and layout bugs across desktop, tablet and mobile. CLI, MCP server and agent skill. Grok Build (manual skill), Claude Code,",
       "verified_date": "2026-12-31",
       "tier": "novel_low_5_99",
       "discovery_vertical": "browser_and_computer_use_mcp",
       "status_checked": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "id": "riponcm/CharAI",
@@ -13711,8 +13612,7 @@
       "id": "benjcooley/dungeongen",
       "raw_readme_url": "https://raw.githubusercontent.com/benjcooley/dungeongen/main/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "id": "antaalt/shader-sense",
@@ -13729,20 +13629,19 @@
       "spdx_id": "MIT",
       "pushed_at": "2026-12-23",
       "topics": [
+        "bevy",
+        "dxc",
         "glsl",
+        "glslang",
         "hlsl",
-        "language-server-protocol",
-        "rust",
-        "shader",
-        "wgsl"
+        "language-server-protocol"
       ],
       "description": "Shader tools for HLSL / GLSL / WGSL",
       "verified_date": "2026-12-31",
       "tier": "novel_low_5_99",
       "discovery_vertical": "procgen_and_shaders",
       "status_checked": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "Avnsx/twitch-stream",
@@ -13753,12 +13652,12 @@
       "language": "Python",
       "spdx_id": "MIT",
       "topics": [
+        "download",
         "ffmpeg",
         "live",
+        "live-stream",
         "livestream",
-        "python",
-        "record",
-        "recorder"
+        "python"
       ],
       "pushed_at": "2025-06-25",
       "categories": [
@@ -13770,8 +13669,7 @@
       "id": "Avnsx/twitch-stream",
       "raw_readme_url": "https://raw.githubusercontent.com/Avnsx/twitch-stream/main/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "id": "beckettlab/beckett-godot-mcp",
@@ -13800,8 +13698,7 @@
       "tier": "novel_low_5_99",
       "discovery_vertical": "godot_mcp_and_control",
       "status_checked": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "id": "j4flmao/agent-skills",
@@ -13859,8 +13756,7 @@
       "tier": "novel_low_5_99",
       "discovery_vertical": "other_game_engine_mcp",
       "status_checked": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "generatives/Wrecker",
@@ -14304,12 +14200,12 @@
       "language": "GDScript",
       "spdx_id": "MIT",
       "topics": [
-        "pimple",
-        "pop",
-        "popping",
-        "lipoma",
+        "blackhead",
+        "crowdin",
         "cyst",
-        "blackhead"
+        "game",
+        "godot",
+        "godot-engine"
       ],
       "pushed_at": "2026-08-01",
       "categories": [
@@ -14321,8 +14217,7 @@
       "id": "Crazy-Marvin/PimplePopper",
       "raw_readme_url": "https://raw.githubusercontent.com/Crazy-Marvin/PimplePopper/development/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "IbnkbarProject/RustKam",
@@ -14391,12 +14286,12 @@
       "language": "Rust",
       "spdx_id": "MPL-2.0",
       "topics": [
-        "game-engine",
-        "graphics-engine",
-        "rust",
-        "rust-game-engine",
+        "3d",
+        "3d-engine",
+        "aeon",
         "cross-platform",
-        "ecs"
+        "ecs",
+        "engine"
       ],
       "pushed_at": "2026-12-31",
       "categories": [
@@ -14408,8 +14303,7 @@
       "id": "aethelisdev/aeon-engine",
       "raw_readme_url": "https://raw.githubusercontent.com/aethelisdev/aeon-engine/main/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "bhabanisoren16-ship-it/ai-bug-detection",
@@ -14430,8 +14324,7 @@
       "id": "bhabanisoren16-ship-it/ai-bug-detection",
       "raw_readme_url": "https://raw.githubusercontent.com/bhabanisoren16-ship-it/ai-bug-detection/main/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "id": "kitwright/unity-mcp",
@@ -14857,8 +14750,7 @@
       "id": "Choonholic/ChzzkDownloader",
       "raw_readme_url": "https://raw.githubusercontent.com/Choonholic/ChzzkDownloader/main/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "id": "ig-shadow-walker/BlenderXAlpha-3DGenSkill",
@@ -14960,8 +14852,7 @@
       "id": "akhilm2223/unity-codex-astra-games",
       "raw_readme_url": "https://raw.githubusercontent.com/akhilm2223/unity-codex-astra-games/main/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "id": "german-krasnikov/unity-biome-mcp",
@@ -15185,8 +15076,7 @@
       "tier": "novel_low_5_99",
       "discovery_vertical": "procedural_textures_and_pbr",
       "status_checked": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "leogaudin/opencaptions",
@@ -15449,11 +15339,11 @@
       "language": "Java",
       "spdx_id": "MIT",
       "topics": [
-        "mod",
-        "procedural-generation",
-        "minecraft-forge-mod",
         "dungeon-generator",
-        "procedural-content-generation"
+        "minecraft-forge-mod",
+        "mod",
+        "procedural-content-generation",
+        "procedural-generation"
       ],
       "pushed_at": "2026-12-26",
       "categories": [
@@ -15465,8 +15355,7 @@
       "id": "BlackJar72/DoomlikeDungeons",
       "raw_readme_url": "https://raw.githubusercontent.com/BlackJar72/DoomlikeDungeons/MC1.20.1/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "id": "TheArcForge/Hades",
@@ -15567,11 +15456,11 @@
       "spdx_id": "MIT",
       "topics": [
         "ai",
+        "ai-dubbing",
+        "dubbing",
+        "faster-whisper",
         "ffmpeg",
-        "localization",
-        "python",
-        "speech-to-text",
-        "text-to-speech"
+        "localization"
       ],
       "pushed_at": "2026-12-25",
       "categories": [
@@ -15583,8 +15472,7 @@
       "id": "akshinmrv/Voxa",
       "raw_readme_url": "https://raw.githubusercontent.com/akshinmrv/Voxa/main/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "SuperAnt30/Vge",
@@ -15713,9 +15601,9 @@
         "agent",
         "ai",
         "claude",
+        "codex",
         "gamedev",
-        "mcp",
-        "opencode"
+        "mcp"
       ],
       "pushed_at": "2026-12-26",
       "categories": [
@@ -15727,8 +15615,7 @@
       "id": "AlexeyPerov/Unity-Open-MCP",
       "raw_readme_url": "https://raw.githubusercontent.com/AlexeyPerov/Unity-Open-MCP/master/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "jutsuhq/content-factory",
@@ -16009,8 +15896,7 @@
       "id": "andyed/muriel",
       "raw_readme_url": "https://raw.githubusercontent.com/andyed/muriel/main/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "id": "DCFApixels/WhimTex",
@@ -16027,20 +15913,19 @@
       "spdx_id": "MIT",
       "pushed_at": "2026-12-30",
       "topics": [
+        "noise",
+        "pixel-art",
+        "procedural-textures",
         "sdf",
-        "sprite-editor",
-        "unity",
-        "unity-editor",
-        "texture-compositor",
-        "noise"
+        "seamless-textures",
+        "sprite-editor"
       ],
       "description": "WhimTex - Unity Sprite Editor & Texture Editor for quick touch-ups, VFX masks, procedural noise and layered painting. Free, open source, with live texture updates.",
       "verified_date": "2026-12-31",
       "tier": "novel_low_5_99",
       "discovery_vertical": "procedural_textures_and_pbr",
       "status_checked": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "id": "drftrun/driftengine",
@@ -16193,10 +16078,10 @@
       "topics": [
         "downloader",
         "kick",
-        "stream",
-        "vod-downloader",
         "kick-vod",
-        "kick-vod-downloader"
+        "kick-vod-downloader",
+        "stream",
+        "vod-downloader"
       ],
       "pushed_at": "2026-04-04",
       "categories": [
@@ -16208,8 +16093,7 @@
       "id": "CrawLeyYou/kick-vod-downloader",
       "raw_readme_url": "https://raw.githubusercontent.com/CrawLeyYou/kick-vod-downloader/main/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "jakethakur/antorax",
@@ -16326,8 +16210,7 @@
       "id": "Adrian104/Dungeon-Generator",
       "raw_readme_url": "https://raw.githubusercontent.com/Adrian104/Dungeon-Generator/master/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "ajsuper/ProjectV",
@@ -16348,8 +16231,7 @@
       "id": "ajsuper/ProjectV",
       "raw_readme_url": "https://raw.githubusercontent.com/ajsuper/ProjectV/main/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "GameDev-Toolkit/awesome-GameDev-tool",
@@ -16435,8 +16317,7 @@
       "id": "aredwan-xyz/video-autopilot",
       "raw_readme_url": "https://raw.githubusercontent.com/aredwan-xyz/video-autopilot/main/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "bendawg2010/Auto-clipper",
@@ -16464,8 +16345,7 @@
       "id": "bendawg2010/Auto-clipper",
       "raw_readme_url": "https://raw.githubusercontent.com/bendawg2010/Auto-clipper/claude/twitch-clip-analyzer-MPT08/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "dropecho/dungen",
@@ -16545,8 +16425,7 @@
       "id": "chadvik88/GoalHighlighter.AI",
       "raw_readme_url": "https://raw.githubusercontent.com/chadvik88/GoalHighlighter.AI/main/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "holoduke/Vibe",
@@ -16770,8 +16649,7 @@
       "tier": "novel_low_5_99",
       "discovery_vertical": "web_html5_game_engines",
       "status_checked": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "hackclub/spaces",
@@ -16806,12 +16684,12 @@
       "language": "JavaScript",
       "spdx_id": "ISC",
       "topics": [
+        "2d-game-engine",
+        "box2d",
+        "data-oriented-design",
+        "ecs",
         "game",
-        "game-engine",
-        "game-engine-2d",
-        "gamedev",
-        "multithread",
-        "multithreading"
+        "game-engine"
       ],
       "pushed_at": "2026-12-30",
       "categories": [
@@ -16823,8 +16701,7 @@
       "id": "brotochola/Web-Engine-for-Enhanced-Dynamics",
       "raw_readme_url": "https://raw.githubusercontent.com/brotochola/Web-Engine-for-Enhanced-Dynamics/main/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "id": "capybala18/capybala-bpy-skill",
@@ -16853,8 +16730,7 @@
       "tier": "novel_low_5_99",
       "discovery_vertical": "blender_mcp_and_control",
       "status_checked": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "ext-sakamoro/ALICE-SDF",
@@ -17200,8 +17076,7 @@
       "id": "Adri1714/chat-downloader",
       "raw_readme_url": "https://raw.githubusercontent.com/Adri1714/chat-downloader/main/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "Alia5/awesome-godot-csharp",
@@ -17222,8 +17097,7 @@
       "id": "Alia5/awesome-godot-csharp",
       "raw_readme_url": "https://raw.githubusercontent.com/Alia5/awesome-godot-csharp/main/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "id": "johanokl/procedural-texture-maker",
@@ -17441,10 +17315,10 @@
       "topics": [
         "2d",
         "3d",
+        "agentic",
         "ai-agents",
         "android",
-        "cli",
-        "coding-agents"
+        "cli"
       ],
       "pushed_at": "2026-12-30",
       "categories": [
@@ -17456,8 +17330,7 @@
       "id": "AhmedAlDiab/MindPalace-The-Open-Game-Engine",
       "raw_readme_url": "https://raw.githubusercontent.com/AhmedAlDiab/MindPalace-The-Open-Game-Engine/main/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "J-CITY/IkigaiEngine",
@@ -17585,12 +17458,12 @@
       "language": "GDShader",
       "spdx_id": "MIT",
       "topics": [
+        "3d",
+        "3d-graphics",
+        "glsl",
         "godot",
         "godot-shader",
-        "glsl",
-        "raymarching",
-        "visualization",
-        "3d"
+        "raymarching"
       ],
       "pushed_at": "2026-12-22",
       "categories": [
@@ -17602,8 +17475,7 @@
       "id": "1hue/godot-texture3d-visualizer",
       "raw_readme_url": "https://raw.githubusercontent.com/1hue/godot-texture3d-visualizer/main/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "ADITYATALEKAR/AI-Video-Editor-and-Clipper-with-Auto-Captions",
@@ -17624,8 +17496,7 @@
       "id": "ADITYATALEKAR/AI-Video-Editor-and-Clipper-with-Auto-Captions",
       "raw_readme_url": "https://raw.githubusercontent.com/ADITYATALEKAR/AI-Video-Editor-and-Clipper-with-Auto-Captions/main/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "alex09x/xref",
@@ -17636,12 +17507,12 @@
       "language": "Rust",
       "spdx_id": "Apache-2.0",
       "topics": [
+        "ai-agents",
+        "arm64",
         "binary-analysis",
-        "decompiler",
-        "disassembler",
-        "elf",
-        "program-slicing",
-        "reverse-engineering"
+        "binary-diffing",
+        "control-flow-graph",
+        "decompiler"
       ],
       "pushed_at": "2026-12-31",
       "categories": [
@@ -17653,8 +17524,7 @@
       "id": "alex09x/xref",
       "raw_readme_url": "https://raw.githubusercontent.com/alex09x/xref/main/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "bgrut/fantasy-studio",
@@ -17682,8 +17552,7 @@
       "id": "bgrut/fantasy-studio",
       "raw_readme_url": "https://raw.githubusercontent.com/bgrut/fantasy-studio/main/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "id": "danielsobrado/drusniel-procedural-textures",
@@ -17700,20 +17569,19 @@
       "spdx_id": "NOASSERTION",
       "pushed_at": "2026-12-30",
       "topics": [
+        "agentic-first",
+        "drusniel",
+        "mcp",
+        "pbr-materials",
         "procedural-generation",
-        "procedural-textures",
-        "substance-designer",
-        "substance-designer-allegorithmic",
-        "texture-generation",
-        "textures"
+        "procedural-textures"
       ],
       "description": "Material laboratory for building layered procedural textures",
       "verified_date": "2026-12-31",
       "tier": "novel_low_5_99",
       "discovery_vertical": "procedural_textures_and_pbr",
       "status_checked": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "gdfsdjj145/awesome-game-skill",
@@ -17916,12 +17784,12 @@
       "language": "Python",
       "spdx_id": "MIT",
       "topics": [
+        "agent-tracing",
         "ai-agents",
+        "ai-debugging",
         "crewai",
         "debugging",
-        "fastapi",
-        "langchain",
-        "pydantic-ai"
+        "developer-tools"
       ],
       "pushed_at": "2026-12-16",
       "categories": [
@@ -17933,8 +17801,7 @@
       "id": "acailic/agent_debugger",
       "raw_readme_url": "https://raw.githubusercontent.com/acailic/agent_debugger/main/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "id": "angry-pixel-studio/angry-pixel-engine",
@@ -17950,20 +17817,19 @@
       "spdx_id": "MIT",
       "pushed_at": "2026-11-19",
       "topics": [
-        "game-engine",
-        "typescript",
-        "webgl",
-        "javascript",
         "2d-engine",
-        "entity-component-system"
+        "ecs",
+        "entity-component-system",
+        "game-engine",
+        "gamedev",
+        "javascript"
       ],
       "description": "Lightweight 2D game engine made with TypeScript.",
       "verified_date": "2026-12-31",
       "tier": "novel_low_5_99",
       "discovery_vertical": "web_html5_game_engines",
       "status_checked": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "bilirec/bilirec-mobile",
@@ -17976,10 +17842,10 @@
       "topics": [
         "android",
         "bilibili-live",
-        "flutter-apps",
         "blibili",
         "flutter",
-        "recorder"
+        "flutter-apps",
+        "flv"
       ],
       "pushed_at": "2026-12-31",
       "categories": [
@@ -17991,8 +17857,7 @@
       "id": "bilirec/bilirec-mobile",
       "raw_readme_url": "https://raw.githubusercontent.com/bilirec/bilirec-mobile/master/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "castle-engine/castle-game",
@@ -18015,8 +17880,7 @@
       "id": "castle-engine/castle-game",
       "raw_readme_url": "https://raw.githubusercontent.com/castle-engine/castle-game/master/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "dankcellar/better-dungeons",
@@ -18027,11 +17891,11 @@
       "language": "JavaScript",
       "spdx_id": "MIT",
       "topics": [
-        "procedural-generation",
-        "rougelike",
-        "game-development",
         "dungeon",
-        "javascript"
+        "game-development",
+        "javascript",
+        "procedural-generation",
+        "rougelike"
       ],
       "pushed_at": "2026-12-27",
       "categories": [
@@ -18043,8 +17907,7 @@
       "id": "dankcellar/better-dungeons",
       "raw_readme_url": "https://raw.githubusercontent.com/dankcellar/better-dungeons/master/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "FlyingFathead/amiwind",
@@ -18266,8 +18129,8 @@
         "bevy-ecs",
         "bevy-engine",
         "bevy-plugin",
-        "engine",
-        "game-2d"
+        "cross-platform",
+        "csharp"
       ],
       "pushed_at": "2026-12-31",
       "categories": [
@@ -18279,8 +18142,7 @@
       "id": "abyssengine-net/AbyssEngine",
       "raw_readme_url": "https://raw.githubusercontent.com/abyssengine-net/AbyssEngine/main/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "Beneking102/bene-proggen-maps",
@@ -18308,8 +18170,7 @@
       "id": "Beneking102/bene-proggen-maps",
       "raw_readme_url": "https://raw.githubusercontent.com/Beneking102/bene-proggen-maps/main/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "cconsta1/christmas-scene",
@@ -18320,12 +18181,12 @@
       "language": "JavaScript",
       "spdx_id": "MIT",
       "topics": [
-        "javascript",
-        "particle-system",
-        "shaders",
-        "threejs",
-        "webgl",
-        "3d"
+        "3d",
+        "blender",
+        "browser-game",
+        "christmas",
+        "creative-coding",
+        "driving-game"
       ],
       "pushed_at": "2026-12-24",
       "categories": [
@@ -18337,8 +18198,7 @@
       "id": "cconsta1/christmas-scene",
       "raw_readme_url": "https://raw.githubusercontent.com/cconsta1/christmas-scene/main/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "crashahotrod/docker-better-streamlink-recorder",
@@ -18365,8 +18225,7 @@
       "id": "crashahotrod/docker-better-streamlink-recorder",
       "raw_readme_url": "https://raw.githubusercontent.com/crashahotrod/docker-better-streamlink-recorder/master/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "id": "lovecatisgood-sudo/3d-asset-generation-blender-unity-game-development-skills",
@@ -18605,9 +18464,9 @@
       "language": "JavaScript",
       "spdx_id": "UNKNOWN",
       "topics": [
+        "faceless-youtube-shorts",
         "viral-shorts",
-        "youtube-shorts",
-        "faceless-youtube-shorts"
+        "youtube-shorts"
       ],
       "pushed_at": "2026-11-26",
       "categories": [
@@ -18619,8 +18478,7 @@
       "id": "bilalnaseer/faceless-youtube-shorts",
       "raw_readme_url": "https://raw.githubusercontent.com/bilalnaseer/faceless-youtube-shorts/main/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "BredaUniversityGames/thermite",
@@ -18631,10 +18489,10 @@
       "language": "C++",
       "spdx_id": "MIT",
       "topics": [
+        "destruction-physics",
         "game-engine",
         "ray-tracing",
-        "voxel",
-        "destruction-physics"
+        "voxel"
       ],
       "pushed_at": "2026-11-12",
       "categories": [
@@ -18646,8 +18504,7 @@
       "id": "BredaUniversityGames/thermite",
       "raw_readme_url": "https://raw.githubusercontent.com/BredaUniversityGames/thermite/main/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "FlowerSea111222/obsidian-video-note-studio",
@@ -19259,12 +19116,12 @@
       "language": "C",
       "spdx_id": "GPL-2.0",
       "topics": [
+        "3d-engine",
+        "bge",
         "blender",
-        "game-development",
-        "game-engine",
-        "imgui",
-        "opengl",
-        "range-engine"
+        "blender-game-engine",
+        "cycles",
+        "game-development"
       ],
       "pushed_at": "2026-12-27",
       "categories": [
@@ -19276,8 +19133,7 @@
       "id": "AnastacioGames/AnastacioEngine",
       "raw_readme_url": "https://raw.githubusercontent.com/AnastacioGames/AnastacioEngine/main/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "bitnormie01/build-system",
@@ -19305,8 +19161,7 @@
       "id": "bitnormie01/build-system",
       "raw_readme_url": "https://raw.githubusercontent.com/bitnormie01/build-system/main/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "dcc-mcp/dcc-mcp-godot",
@@ -19317,12 +19172,12 @@
       "language": "Python",
       "spdx_id": "MIT",
       "topics": [
+        "2d-games",
         "ai-agents",
-        "game-development",
-        "godot",
-        "mcp",
-        "model-context-protocol",
-        "dcc-mcp"
+        "dcc",
+        "dcc-mcp",
+        "editor-plugin",
+        "game-development"
       ],
       "pushed_at": "2026-12-26",
       "categories": [
@@ -19334,8 +19189,7 @@
       "id": "dcc-mcp/dcc-mcp-godot",
       "raw_readme_url": "https://raw.githubusercontent.com/dcc-mcp/dcc-mcp-godot/main/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "id": "deanfra/voxelcraft",
@@ -19352,19 +19206,18 @@
       "spdx_id": "MIT",
       "pushed_at": "2026-09-19",
       "topics": [
-        "voxel",
-        "minecraft",
-        "threejs",
         "3d",
-        "rollup"
+        "minecraft",
+        "rollup",
+        "threejs",
+        "voxel"
       ],
       "description": "A three.js voxel painter / generator that outputs to a Minecraft command block code",
       "verified_date": "2026-12-31",
       "tier": "novel_low_5_99",
       "discovery_vertical": "cc0_game_assets_and_audio",
       "status_checked": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "repo": "hikashop-nicolas/subedit",
@@ -19735,8 +19588,7 @@
       "id": "agentproto/ts",
       "raw_readme_url": "https://raw.githubusercontent.com/agentproto/ts/main/README.md",
       "verified_date": "2026-12-31",
-      "status": "active",
-      "stale_preserved": true
+      "status": "active"
     },
     {
       "id": "Noisemaker111/jgengine",

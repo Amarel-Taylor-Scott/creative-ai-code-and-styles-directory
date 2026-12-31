@@ -12,7 +12,7 @@ All 42 repositories of this group, sorted by stars. Refreshed on `2026-12-31`. [
 | [remotion-dev/remotion](https://github.com/remotion-dev/remotion) | 82,746 | `TypeScript` | `NOASSERTION` | `2026-12-31` | 🎥      Make videos programmatically with React |
 | [juliangarnier/anime](https://github.com/juliangarnier/anime) | 76,801 | `JavaScript` | `MIT` | `2026-12-16` | JavaScript animation engine |
 | [MisterBooo/LeetCodeAnimation](https://github.com/MisterBooo/LeetCodeAnimation) | 76,717 | `Java` | `UNKNOWN` | `2026-12-22` | Demonstrate all the questions on LeetCode in the form of animation.（用动画的形式呈现解LeetCode题目的思路,完整单步/回看/变速/语音讲解在 algomooc.com） |
-| [emilkowalski/skills](https://github.com/emilkowalski/skills) | 69,678 | `Markdown` | `MIT` | `2026-12-28` | Skills for Designers and Engineers. |
+| [emilkowalski/skills](https://github.com/emilkowalski/skills) | 69,679 | `Markdown` | `MIT` | `2026-12-28` | Skills for Designers and Engineers. |
 | [algorithm-visualizer/algorithm-visualizer](https://github.com/algorithm-visualizer/algorithm-visualizer) | 49,932 | `JavaScript` | `MIT` | `2024-06-09` | :fireworks:Interactive Online Platform that Visualizes Algorithms from Code |
 | [ManimCommunity/manim](https://github.com/ManimCommunity/manim) | 45,267 | `Python` | `MIT` | `2026-12-30` | A community-maintained Python framework for creating mathematical animations. |
 | [aseprite/aseprite](https://github.com/aseprite/aseprite) | 41,947 | `C++` | `UNKNOWN` | `2026-12-30` | Animated sprite editor & pixel art tool (Windows, macOS, Linux) |
