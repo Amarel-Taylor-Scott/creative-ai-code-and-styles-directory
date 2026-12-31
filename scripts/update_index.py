@@ -172,7 +172,8 @@ def build_directory(root_dir: Path, grid: Dict[str, Any]) -> Dict[str, Any]:
         "# Creative AI Code, Animation, Videos-as-Code, Stick-Figure & Game Design Directory",
         "",
         f"Continuously updated open index (**`{len(entries)}`** repositories verified via GitHub Search API on `{today}`).",
-        "Machine-readable JSON for zero-credential RAG/agents: `index.json` | Flat export: `catalog.csv`.",
+        "Open-source projects for making games, animation and video with code, sorted by stars. Each section shows the top entries; the full list is in [`index.json`](index.json) (for programs and agents) and [`catalog.csv`](catalog.csv) (for a spreadsheet).",
+        "Search it without an account: `python3 scripts/query_directory.py --help`.",
         "",
     ]
     for cat in grid["categories"]:
@@ -197,6 +198,8 @@ def build_directory(root_dir: Path, grid: Dict[str, Any]) -> Dict[str, Any]:
         "- [AI Image & Video Models Directory](https://github.com/Amarel-Taylor-Scott/ai-image-video-models-directory)",
         "- [GitHub Radar](https://github.com/Amarel-Taylor-Scott/github-radar)",
         "- Teleion Labs Org Brain: [teleionlabs.com](https://teleionlabs.com/) | Benchmarks: [benchmarks.teleionlabs.com/portfolio/](https://benchmarks.teleionlabs.com/portfolio/)",
+        "",
+        "More of this at https://intel.teleionlabs.com",
     ]
     (root_dir / "README.md").write_text("\n".join(md) + "\n", encoding="utf-8")
     return {

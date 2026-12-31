@@ -1,7 +1,8 @@
 # Creative AI Code, Animation, Videos-as-Code, Stick-Figure & Game Design Directory
 
 Continuously updated open index (**`89`** repositories verified via GitHub Search API on `2026-12-31`).
-Machine-readable JSON for zero-credential RAG/agents: `index.json` | Flat export: `catalog.csv`.
+Open-source projects for making games, animation and video with code, sorted by stars. Each section shows the top entries; the full list is in [`index.json`](index.json) (for programs and agents) and [`catalog.csv`](catalog.csv) (for a spreadsheet).
+Search it without an account: `python3 scripts/query_directory.py --help`.
 
 ## Game Design & Engines (12 total)
 | Repository | Stars | Language | License | Last Push | Description |
@@ -106,3 +107,5 @@ Machine-readable JSON for zero-credential RAG/agents: `index.json` | Flat export
 - [AI Image & Video Models Directory](https://github.com/Amarel-Taylor-Scott/ai-image-video-models-directory)
 - [GitHub Radar](https://github.com/Amarel-Taylor-Scott/github-radar)
 - Teleion Labs Org Brain: [teleionlabs.com](https://teleionlabs.com/) | Benchmarks: [benchmarks.teleionlabs.com/portfolio/](https://benchmarks.teleionlabs.com/portfolio/)
+
+More of this at https://intel.teleionlabs.com
